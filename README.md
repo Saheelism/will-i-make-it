@@ -36,7 +36,7 @@ When the tool said about 75 of 100 while planning, it was 80 in reality; at 94 i
 4. **Combine, in the browser** ([`odds.ts`](src/odds.ts)). The chance that the second train leaves after you have reached its platform, summed over all delays of both trains. Two numbers learned from earlier months correct for late trains often meeting late trains.
 5. **Check.** The browser calculation is compared with the Python one, and a visitor's whole path is tested in Chrome in eight combinations of language and screen size before anything goes online.
 
-The daily game has its own opponent, a gradient boosting model (scikit-learn, [`run.py`](pipeline/run.py)). It is right in 91.9% of 354,552 unseen changes; a rule of thumb reaches 89.2%.
+The daily game has its own opponent, a gradient boosting model (scikit-learn, [`run.py`](pipeline/run.py)). It is right in 92% of 354,552 unseen changes; a rule of thumb reaches 89.2%.
 
 Built with SQL, Python, TypeScript and Vite. It runs on GitHub Pages: no server, no paid services, no cookies, no tracking. Saved changes stay on your device.
 
