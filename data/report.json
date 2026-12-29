@@ -95,10 +95,10 @@
  "tested_n": 354552,
  "made": 0.8501,
  "model": {
-  "right": 0.9193,
+  "right": 0.9192,
   "brier": 0.0631
  },
- "auc": 0.9041,
+ "auc": 0.9035,
  "timetable": {
   "right": 0.8501,
   "brier": 0.1499
@@ -110,53 +110,53 @@
  "calibration": [
   {
    "said": 0.055,
-   "happened": 0.051,
-   "n": 12932
+   "happened": 0.053,
+   "n": 13043
   },
   {
    "said": 0.147,
-   "happened": 0.157,
-   "n": 10422
+   "happened": 0.156,
+   "n": 10302
   },
   {
-   "said": 0.249,
-   "happened": 0.256,
-   "n": 7731
+   "said": 0.248,
+   "happened": 0.255,
+   "n": 7800
   },
   {
-   "said": 0.348,
-   "happened": 0.374,
-   "n": 6487
+   "said": 0.349,
+   "happened": 0.38,
+   "n": 6359
   },
   {
-   "said": 0.45,
-   "happened": 0.472,
-   "n": 6178
+   "said": 0.451,
+   "happened": 0.468,
+   "n": 6115
   },
   {
    "said": 0.551,
-   "happened": 0.565,
-   "n": 5909
+   "happened": 0.563,
+   "n": 5977
   },
   {
-   "said": 0.651,
-   "happened": 0.673,
-   "n": 7022
+   "said": 0.652,
+   "happened": 0.679,
+   "n": 7086
   },
   {
    "said": 0.752,
-   "happened": 0.763,
-   "n": 8720
+   "happened": 0.762,
+   "n": 8945
   },
   {
    "said": 0.859,
-   "happened": 0.867,
-   "n": 16275
+   "happened": 0.865,
+   "n": 16066
   },
   {
    "said": 0.962,
    "happened": 0.964,
-   "n": 272876
+   "n": 272859
   }
  ],
  "outcomes": {
@@ -567,26 +567,26 @@
   {
    "arriving": "long-distance",
    "departing": "long-distance",
-   "n": 37413,
-   "made": 0.7359
+   "n": 38195,
+   "made": 0.7376
   },
   {
    "arriving": "long-distance",
    "departing": "regional",
-   "n": 161531,
-   "made": 0.6779
+   "n": 162712,
+   "made": 0.6782
   },
   {
    "arriving": "regional",
    "departing": "long-distance",
-   "n": 170783,
-   "made": 0.8516
+   "n": 172303,
+   "made": 0.8519
   },
   {
    "arriving": "regional",
    "departing": "regional",
-   "n": 1765956,
-   "made": 0.8701
+   "n": 1762473,
+   "made": 0.8702
   }
  ],
  "by_station": [
