@@ -56,7 +56,8 @@ export function axis(r: Round, open: boolean) {
   const arrReal = open && r.arrReal ? minutes(r.arr, r.arrReal) : null;
   const depReal = open && r.depReal ? minutes(r.arr, r.depReal) : null;
   const all = [0, dep, expected + r.walk, ...(arrReal === null ? [] : [arrReal, arrReal + r.walk]), ...(depReal === null ? [] : [depReal])];
-  const from = Math.min(...all) - 2, to = Math.max(...all) + 3;
+  const low = Math.min(...all), high = Math.max(...all), edge = Math.max(4, (high - low) * 0.42); // room for the times
+  const from = low - edge, to = high + edge;
   const x = (m: number) => ((m - from) / (to - from)) * 100;
   return { dep, expected, arrReal, depReal, from, to, x };
 }

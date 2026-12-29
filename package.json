@@ -1,0 +1,21 @@
+{
+  "name": "will-i-make-it",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Would you catch your connecting train? A game with real German train data, played against a prediction model",
+  "author": "Saheel Khirodkar",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-transform-types --no-warnings --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6"
+  }
+}
