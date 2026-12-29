@@ -41,13 +41,14 @@ const hourly = (h: number) => hours.find(x => x.x === h)!.value;
 const stations = r.by_station.map(s => ({ label: nice(s.station), value: s.made, n: s.n }));
 const worst = stations.slice(0, 8), best = stations.slice(-8).reverse();
 const cal = r.calibration.map(c => ({ x: c.said, value: c.happened, n: c.n, label: t(`Model said ${percent(c.said)}`, `Modell sagte ${percent(c.said)}`) }));
+const toolCal = r.tool.planning.calibration.map(c => ({ x: c.said, value: c.happened, n: c.n, label: t(`Tool said ${percent(c.said)}`, `Werkzeug sagte ${percent(c.said)}`) }));
 const mil = number(r.connections / 1e6, 1), left = r.info.reduce((a, b) => a + b.hours_left_out, 0), stops = r.info.reduce((a, b) => a + b.stops, 0);
 const missed = 1 - r.made, share = (k: keyof typeof r.outcomes) => percent(r.outcomes[k] / r.tested_n, 1);
 const type = (a: string, d: string) => percent(r.by_type.find(x => x.arriving === a && x.departing === d)!.made);
 const table3 = [[t('This model', 'Dieses Modell'), r.model], [t('Rule of thumb: enough time if the delay stays the same?', 'Faustregel: Reicht die Zeit, wenn die Verspätung bleibt?'), r.simple_rule], [t('Trust the timetable: every change works', 'Fahrplan glauben: Jeder Umstieg klappt'), r.timetable]] as const;
 const range = `${monthName(r.months[0])} ${t('to', 'bis')} ${monthName(r.months[r.months.length - 1])}`, tested = monthRange(r.tested);
 
-document.getElementById('app')!.innerHTML = `<header><div><a href="./">${t('Back to the game', 'Zurück zum Spiel')}</a>
+document.getElementById('app')!.innerHTML = `<header><div><a href="./">${t('Back to the tool', 'Zurück zum Werkzeug')}</a>
   <h1>${t(`One change in ${Math.round(1 / missed)} fails`, `Jeder ${Math.round(1 / missed)}. Umstieg scheitert`)}</h1>
   <p class="lead">${t(`${mil} million changes between trains in Germany, ${range}, rebuilt from public railway records.`, `${mil} Millionen Umstiege zwischen Zügen in Deutschland, ${range}, nachgebaut aus öffentlichen Zugdaten.`)}</p></div></header>
 <main>
@@ -64,8 +65,12 @@ document.getElementById('app')!.innerHTML = `<header><div><a href="./">${t('Back
   <p>${t(`Only changes with 5 to 11 planned minutes to spare are compared, at ${stations.length} of the busiest stations. That way a station does not look bad only because its timetable is tight.`, `Verglichen werden nur Umstiege mit 5 bis 11 Minuten geplanter Reserve, an ${stations.length} der meistbefahrenen Bahnhöfe. So wirkt ein Bahnhof nicht nur deshalb schlecht, weil sein Fahrplan knapp ist.`)}</p>
   <h3>${t('Fails most often', 'Scheitert am häufigsten')}</h3>${bars(worst, t('Eight stations with the lowest share', 'Acht Bahnhöfe mit dem niedrigsten Anteil'), [...worst, ...best])}
   <h3>${t('Works most often', 'Klappt am häufigsten')}</h3>${bars(best, t('Eight stations with the highest share', 'Acht Bahnhöfe mit dem höchsten Anteil'), [...worst, ...best])}${table(t('Station', 'Bahnhof'), stations)}</section>
-<section><h2>${t('How good is the model?', 'Wie gut ist das Modell?')}</h2>
-  <p>${t(`It learned from the earlier months and was tested on ${number(r.tested_n)} changes from ${tested}, which it had never seen.`, `Es lernte aus den früheren Monaten und wurde an ${number(r.tested_n)} Umstiegen aus ${tested} geprüft, die es nie gesehen hatte.`)}</p>
+<section><h2>${t('How good is the tool?', 'Wie gut ist das Werkzeug?')}</h2>
+  <p>${t(`It was tested on ${number(r.tool.n)} real changes from ${tested}, using only records from the months before. Planning ahead, it is right in ${percent(r.tool.planning.right)} of cases; on the train, when the current delay is known, in ${percent(r.tool.on_the_way.right)}. Always answering “it works” is right in ${percent(1 - r.tool.always)}.`, `Es wurde an ${number(r.tool.n)} echten Umstiegen aus ${tested} geprüft, nur mit Daten aus den Monaten davor. Bei der Planung liegt es in ${percent(r.tool.planning.right)} der Fälle richtig; im Zug, wenn die aktuelle Verspätung bekannt ist, in ${percent(r.tool.on_the_way.right)}. Wer immer „klappt“ sagt, liegt in ${percent(1 - r.tool.always)} richtig.`)}</p>
+  <p>${t('More important for planning: does “80 of 100” really mean 80? The closer the points are to the dashed line, the better.', 'Wichtiger für die Planung: Heißt „80 von 100“ wirklich 80? Je näher die Punkte an der gestrichelten Linie, desto besser.')}</p>
+  ${line(toolCal, { alt: t('What the tool said against what happened', 'Was das Werkzeug sagte und was geschah'), xTitle: t('What the tool said when planning ahead', 'Was das Werkzeug bei der Planung sagte'), ticks: [0, .25, .5, .75, 1], tick: v => percent(v), diagonal: '1' })}${table(t('Said', 'Gesagt'), toolCal, t('Came true', 'Eingetreten'))}</section>
+<section><h2>${t('The opponent in the daily ten', 'Der Gegner bei den täglichen zehn')}</h2>
+  <p>${t(`This second model also uses the hour, the weekday and more. It learned from the earlier months and was tested on ${number(r.tested_n)} changes from ${tested}, which it had never seen.`, `Dieses zweite Modell nutzt auch Uhrzeit, Wochentag und mehr. Es lernte aus den früheren Monaten und wurde an ${number(r.tested_n)} Umstiegen aus ${tested} geprüft, die es nie gesehen hatte.`)}</p>
   <div class="scroll"><table><thead><tr><th scope="col">${t('Method', 'Methode')}</th><th scope="col" class="n">${t('Right', 'Richtig')}</th><th scope="col" class="n">${t('Brier score', 'Brier-Score')}</th></tr></thead><tbody>${table3.map(([n, s]) => `<tr><td>${n}</td><td class="n">${percent(s.right, 1)}</td><td class="n">${number(s.brier, 3)}</td></tr>`).join('')}</tbody></table></div>
   <p class="small">${t('Brier score: average squared error of the stated chance, lower is better.', 'Brier-Score: mittlerer quadrierter Fehler der genannten Chance, kleiner ist besser.')}</p>
   <h3>${t('Its percentages can be taken at face value', 'Seine Prozentzahlen stimmen')}</h3>
@@ -74,11 +79,11 @@ document.getElementById('app')!.innerHTML = `<header><div><a href="./">${t('Back
 <section><h2>${t('How it was made, and what to be careful with', 'Wie es gemacht ist und wo Vorsicht gilt')}</h2><ul>
   <li>${t(`${number(stops / 1e6, 0)} million train stops were cleaned with SQL. ${left} hours in which the collector was down are left out, because they look perfectly punctual in the source.`, `${number(stops / 1e6, 0)} Millionen Zughalte wurden mit SQL bereinigt. ${left} Stunden, in denen die Sammlung ausfiel, fehlen, weil sie in der Quelle wie perfekt pünktlich aussehen.`)}</li>
   <li>${t('A single train without any report counts as on time, as in the source. Real delays can be slightly higher.', 'Ein einzelner Zug ohne Meldung gilt wie in der Quelle als pünktlich. Die echten Verspätungen können etwas höher sein.')}</li>
-  <li>${t('The walk between trains is my assumption: 5 minutes at the 30 busiest stations, 3 minutes elsewhere. Real walks depend on the platforms.', 'Der Weg zwischen den Zügen ist meine Annahme: 5 Minuten an den 30 meistbefahrenen Bahnhöfen, sonst 3. Der echte Weg hängt von den Gleisen ab.')}</li>
-  <li>${t('Changes are possible pairs of trains, not journeys people really made, and each counts the same. S‑Bahn trains are left out.', 'Die Umstiege sind mögliche Zugpaare, keine echten Reisen, und jedes zählt gleich. S‑Bahnen fehlen.')}</li>
-  <li>${t('The model knows the timetable, the delay at the previous stop, the hour, the weekday, the kind of trains and the usual delays at the station. It does not know the weather or roadworks.', 'Das Modell kennt den Fahrplan, die Verspätung am Halt davor, Uhrzeit, Wochentag, Zugart und die üblichen Verspätungen am Bahnhof. Wetter und Baustellen kennt es nicht.')}</li></ul>
+  <li>${t('The walk between trains is my assumption: 5 minutes at the 30 busiest stations, 3 minutes elsewhere. Real walks depend on the platforms. In the tool you can set your own.', 'Der Weg zwischen den Zügen ist meine Annahme: 5 Minuten an den 30 meistbefahrenen Bahnhöfen, sonst 3. Der echte Weg hängt von den Gleisen ab. Im Werkzeug kannst du deinen eigenen einstellen.')}</li>
+  <li>${t('Changes are possible pairs of trains, not journeys people really made, and each counts the same. S‑Bahn trains are left out here, but the tool has them.', 'Die Umstiege sind mögliche Zugpaare, keine echten Reisen, und jedes zählt gleich. S‑Bahnen fehlen hier, sind im Werkzeug aber dabei.')}</li>
+  <li>${t('The second model knows the timetable, the delay at the previous stop, the hour, the weekday, the kind of trains and the usual delays at the station. It does not know the weather or roadworks.', 'Das zweite Modell kennt den Fahrplan, die Verspätung am Halt davor, Uhrzeit, Wochentag, Zugart und die üblichen Verspätungen am Bahnhof. Wetter und Baustellen kennt es nicht.')}</li></ul>
   <p><a href="https://github.com/Saheelism/will-i-make-it/blob/main/data/connections_for_powerbi.csv">${t('Download the table for Excel or Power BI', 'Tabelle für Excel oder Power BI herunterladen')}</a></p></section>
-</main>${footer(`<a href="./">${t('Play the game', 'Spiel starten')}</a>`)}`;
+</main>${footer(`<a href="./">${t('Check your change', 'Deinen Umstieg prüfen')}</a>`)}`;
 wireFooter();
 
 document.querySelectorAll<HTMLElement>('.chart').forEach(c => {

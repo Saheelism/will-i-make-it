@@ -1,57 +1,66 @@
 # Will I make it?
 
-**A game about changing trains: [play it here](https://saheelism.github.io/will-i-make-it/)** (English and German, two minutes, works on a phone)
+**Will you catch your connecting train? 100 little travellers try it for you: [open the tool](https://saheelism.github.io/will-i-make-it/)**
+(Germany, all stations, English and German, free, no account)
 
-Your train is late. Do you still catch the next one? Every round is a change of trains that really happened in Germany. You decide with the same information as a prediction model, then you see what happened, and who was right.
+<img src="docs/tool.gif" alt="100 travellers change trains at München Hbf; most board the yellow train, some are left on the platform" width="300">
 
-[What the data shows](https://saheelism.github.io/will-i-make-it/data.html): one change in seven fails, and with two minutes too few on paper most people still catch the train.
+Pick your station and your two trains, set the minutes between them, and watch how many of 100 travellers make it. The chances come from a year of real German train records.
 
-![A round of the game on a phone, before and after the answer](docs/game.png)
+It answers the questions people have about a change of trains:
 
-## Results
+- **Booking:** is 8 minutes enough here, and how many would be sensible?
+- **On the train:** I'm 9 minutes late and arrive in 20. Stay seated or run?
+- **If it goes wrong:** how long is the usual gap until the next train of that line?
+- **Commuting:** save a change, open it later with one tap, also without internet. How many do I miss in a month?
 
-Tested on 354,552 changes from October and November 2026, which the model had never seen:
+There is a small daily game too: ten changes that really happened, and a prediction model to beat. And a page about [what the data shows](https://saheelism.github.io/will-i-make-it/data.html).
 
-| Method | Right | Brier score (lower is better) |
+## Can you trust the number?
+
+Tested on 200,000 real changes from October and November 2026, using only records from the ten months before:
+
+| | Right | Brier score (lower is better) |
 |---|---|---|
-| **This model** | **91.9%** | **0.063** |
-| Rule of thumb: is there enough time if the delay stays the same? | 89.2% | 0.108 |
-| Trust the timetable | 85.0% | 0.150 |
+| **On the train, current delay known** | **90.7%** | **0.071** |
+| **Planning ahead** | **84.8%** | **0.116** |
+| Always answering "it works" | 79.3% | 0.207 |
 
-The stated chances are reliable: changes given about 75% worked in 76% of cases. The data is updated every month, so the numbers on the website can be newer than this table.
+When the tool said about 75 of 100 while planning, it was 80 in reality; at 94 it was 95. It is slightly careful rather than too hopeful. It is not live information.
 
 ## How it works
 
-1. **Collect.** A monthly job downloads up to 13 complete months of train records, about 93 million stops at all stations.
-2. **Clean, in SQL** ([`clean.sql`](pipeline/clean.sql)). Two traps in the source are handled: ride numbers repeat every day, and hours in which the collector was down look perfectly punctual.
-3. **Find changes, in SQL** ([`connections.sql`](pipeline/connections.sql)). A fixed random sample of arriving trains is paired with a train that leaves 3 to 25 minutes later to another place, about 2.1 million pairs.
-4. **Predict, in Python** ([`run.py`](pipeline/run.py)). Gradient boosting (scikit-learn) uses only what a passenger could know: timetable, delay at the previous stop, hour, weekday, kind of trains, usual delays at the station.
-5. **Test.** The last two months are kept apart. The game's rounds come only from them, and are chosen by predicted chance, never by the result, so the match is fair.
-6. **Publish.** GitHub Actions runs the unit tests, plays the whole game in Chrome in eight combinations of language and screen size, and only then puts the site online.
+1. **Collect.** A monthly GitHub Actions job downloads up to 13 complete months of train records from all stations.
+2. **Clean, in SQL with DuckDB** ([`clean.sql`](pipeline/clean.sql)). Ride numbers repeat every day, and hours in which the collector was down look perfectly punctual. Both are handled.
+3. **Delay profiles** ([`profiles.sql`](pipeline/profiles.sql), [`profiles.py`](pipeline/profiles.py)). For about 5,150 stations and all their lines: how late trains arrive and leave and how often they are cancelled. Lines with few trains lean towards the average of their kind. Another table says how a delay develops during the journey.
+4. **Combine, in the browser** ([`odds.ts`](src/odds.ts)). The chance that the second train leaves after you have reached its platform, summed over all delays of both trains. Two numbers learned from earlier months correct for late trains often meeting late trains.
+5. **Check.** The browser calculation is compared with the Python one, and a visitor's whole path is tested in Chrome in eight combinations of language and screen size before anything goes online.
 
-Built with DuckDB, pandas, scikit-learn, TypeScript and Vite. No server, no accounts, no cookies, no tracking.
+The daily game has its own opponent, a gradient boosting model (scikit-learn, [`run.py`](pipeline/run.py)). It is right in 91.9% of 354,552 unseen changes; a rule of thumb reaches 89.2%.
+
+Built with SQL, Python, TypeScript and Vite. It runs on GitHub Pages: no server, no paid services, no cookies, no tracking. Saved changes stay on your device.
 
 ## For Power BI or Excel
 
-[`data/connections_for_powerbi.csv`](data/connections_for_powerbi.csv) has one row per month, station, kind of trains and minutes to spare, with the number of changes and how many worked. Share of successful changes = sum of `made` / sum of `connections`.
+[`data/connections_for_powerbi.csv`](data/connections_for_powerbi.csv) has one row per month, station, kind of trains and minutes to spare. Share of successful changes = sum of `made` / sum of `connections`.
 
 ## Limits
 
-- The walk between trains is an assumption: 5 minutes at the 30 busiest stations, 3 minutes elsewhere.
+- The walking time is a guess (5 minutes at big stations, 3 elsewhere, 2 more between S-Bahn and other trains at divided stations). You can set your own.
 - A train without any report counts as on time, as in the source, so real delays can be slightly higher.
-- Changes are possible pairs of trains, not journeys people really made. S-Bahn trains are left out.
-- Weather and roadworks are not in the model.
+- The records are from before the newest timetable change. Lines and gaps can differ.
+- Weather and roadworks are not included.
 
 ## Run it yourself
 
 ```bash
-npm ci && npm test && npm run dev            # the game
+npm ci && npm test && npm run dev            # the website
 pip install -r pipeline/requirements.txt     # the data, several GB of downloads
 python pipeline/download.py raw && python pipeline/run.py raw/monthly_processed_data data
 ```
 
 ## Sources and credits
 
-Train data: Deutsche Bahn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), collected by [piebro/deutsche-bahn-data](https://github.com/piebro/deutsche-bahn-data); cleaned, sampled and combined here. Typeface: Archivo (OFL). Code: MIT.
+Train data: Deutsche Bahn, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), collected by [piebro/deutsche-bahn-data](https://github.com/piebro/deutsche-bahn-data); cleaned, summarised and combined here. Typeface: Archivo (OFL). Code: MIT.
 
 A student project by Saheel Khirodkar (M.Sc. Transportation Systems, TU Munich), built with the help of an AI assistant (Claude). Not connected with Deutsche Bahn.

@@ -1,0 +1,1 @@
+{ "name": "Will I make it?", "short_name": "Will I make it?", "start_url": "./#mine", "scope": "./", "display": "standalone", "background_color": "#1c2f78", "theme_color": "#1c2f78", "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }, { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

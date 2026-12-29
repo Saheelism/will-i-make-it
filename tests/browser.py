@@ -1,4 +1,4 @@
-"""Plays the built game in Chrome, in both languages and several screen sizes. Usage: python tests/browser.py <address>"""
+"""Uses the built tool in Chrome like a visitor, in both languages and several screen sizes. Usage: python tests/browser.py <address>"""
 import re, sys
 from playwright.sync_api import sync_playwright
 URL = sys.argv[1]
@@ -15,12 +15,34 @@ with sync_playwright() as p:
             c = b.new_context(viewport=dict(width=w, height=h), locale=lang); pg = c.new_page(); errors = []
             pg.on('pageerror', lambda e: errors.append(str(e)))
             wide = lambda: pg.evaluate('document.documentElement.scrollWidth - document.documentElement.clientWidth')
-            pg.goto(f'{URL}?lang={lang}'); pg.wait_for_selector('#go'); over = [wide()]
+            # the tool
+            number = lambda: int(pg.inner_text('#n'))
+            def settled(): pg.wait_for_function("document.querySelector('#n').textContent !== '–' && !document.querySelector('.waiting')"); pg.wait_for_timeout(60)
+            aboard = lambda: (pg.wait_for_timeout(2100), pg.locator('.p.on').count())[1]
+            pg.goto(f'{URL}?lang={lang}'); settled(); over = [wide()]; check(aboard() == number(), f'{lang} {w}: travellers on the train = number shown')
+            seen = []
+            for m in (1, 5, 10, 20, 40): pg.fill('#r-change', str(m)); seen.append(number())
+            check(seen == sorted(seen) and seen[0] < seen[-1], f'{lang} {w}: more time helps {seen}'); check(pg.locator('.p.on').count() == seen[-1], f'{lang} {w}: travellers follow the slider')
+            pg.click('#place'); pg.fill('#find', 'koln hbf'); pg.wait_for_selector('.results button'); over.append(wide()); pg.keyboard.press('Enter'); settled(); check(pg.inner_text('#place b') == 'Köln Hbf', f'{lang} {w}: finds Köln Hbf without the umlaut')
+            pg.click('#onto'); pg.click('[data-n="RE1"]'); pg.fill('#r-change', '4'); low = number(); pg.click('#tips [data-set^=change]'); check(number() > low and number() >= 85, f'{lang} {w}: the suggested time is safe ({low} to {number()})')
+            pg.click('[data-way="1"]'); pg.fill('#r-late', '0'); on_time = number(); pg.fill('#r-late', '30'); check(number() < on_time, f'{lang} {w}: being late hurts ({on_time} to {number()})'); over.append(wide())
+            pg.fill('#r-late', '6'); pg.fill('#r-change', '9'); here = number()
+            link = pg.evaluate("new URLSearchParams({s:JSON.parse(localStorage.last).eva,n:'x',a:JSON.parse(localStorage.last).a,d:'RE1',c:'9',l:'6',h:'20'}).toString()")
+            other = c.new_page(); other.goto(f'{URL}?lang={lang}#{link}'); other.wait_for_function("document.querySelector('#n').textContent !== '–'"); check(int(other.inner_text('#n')) == here, f'{lang} {w}: a shared link shows the same number'); other.close()
+            pg.click('#save'); pg.click('[data-tab=mine]'); pg.wait_for_selector('.cards li[data-mood]'); usual = int(pg.inner_text('.num')); over.append(wide())
+            for _ in range(12): pg.click('[data-late="1"]')
+            check(int(pg.inner_text('.num')) < usual, f'{lang} {w}: saved change reacts to today’s delay')
+            pg.reload(); pg.wait_for_selector('.cards li[data-mood]'); check(int(pg.inner_text('.num')) == usual, f'{lang} {w}: saved change stays, the delay does not')
+            if w == 390:
+                pg.evaluate('navigator.serviceWorker.ready'); pg.wait_for_timeout(500); pg.reload(); pg.wait_for_selector('.cards li[data-mood]'); pg.wait_for_timeout(500)
+                c.set_offline(True); pg.reload(); pg.wait_for_selector('.cards li[data-mood]', timeout=8000); check(int(pg.inner_text('.num')) == usual, f'{lang}: a saved change works without internet'); c.set_offline(False)
+            # the daily ten
+            pg.click('[data-tab=play]'); pg.wait_for_selector('#go'); over.append(wide())
             pg.click('#go'); names = []; fits = True
             for i in range(10):
                 names.append(pg.inner_text('.round h2') + pg.inner_text('.posters')); over.append(wide())
                 box = pg.locator('[data-said="0"]').bounding_box()
-                if w == 390: fits &= box['y'] + box['height'] <= h
+                if w == 390: fits &= box['y'] + box['height'] <= h - 60
                 before = pg.inner_text('.board .row:first-child b')
                 pg.click(f'[data-said="{i % 2}"]'); over.append(wide())
                 right = pg.locator('.verdict li').first.get_attribute('class') == 'ok'
@@ -37,10 +59,11 @@ with sync_playwright() as p:
             pg.reload(); check(pg.locator('.end tbody tr').count() == 10, f'{lang} {w}: finished game is remembered')
             pg.click('#more'); check(pg.locator('[data-said]').count() == 2 and pg.inner_text('.round h2') + pg.inner_text('.posters') not in names, f'{lang} {w}: another game has new changes')
             pg.goto(f'{URL}data.html?lang={lang}'); pg.wait_for_selector('.chart svg'); over.append(wide())
-            text = pg.inner_text('body'); check(not re.search(r'NaN|undefined|Infinity', text), f'{lang} {w}: report has no broken numbers'); check(pg.locator('.chart svg').count() == 6, f'{lang} {w}: six charts')
+            text = pg.inner_text('body'); check(not re.search(r'NaN|undefined|Infinity', text), f'{lang} {w}: report has no broken numbers'); check(pg.locator('.chart svg').count() == 7, f'{lang} {w}: seven charts')
             pg.locator('.bar').first.hover(); check(pg.locator('.tip:not([hidden])').count() == 1, f'{lang} {w}: chart answers to the mouse')
             check(max(over) <= 0, f'{lang} {w}: nothing wider than the screen {max(over)}'); check(not errors, f'{lang} {w}: no errors {errors[:1]}'); c.close()
     # keyboard only
-    pg = b.new_context().new_page(); pg.goto(URL + '?lang=en'); pg.focus('#go'); pg.keyboard.press('Enter'); pg.keyboard.press('ArrowLeft'); pg.keyboard.press('Enter'); pg.wait_for_selector('#next')
-    pg.keyboard.press('Enter'); check(pg.locator('.board .now').count() == 2 and pg.locator('[data-said]').count() == 2, 'playable with the keyboard alone'); b.close()
+    pg = b.new_context().new_page(); pg.goto(URL + '?lang=en#play'); pg.focus('#go'); pg.keyboard.press('Enter'); pg.wait_for_selector('[data-said]'); pg.focus('[data-said]'); pg.keyboard.press('Enter'); pg.wait_for_selector('#next')
+    pg.keyboard.press('Enter'); check(pg.locator('.board .now').count() == 2 and pg.locator('[data-said]').count() == 2, 'daily ten works with the keyboard alone')
+    pg.goto(URL + '?lang=en#check'); pg.wait_for_function("document.querySelector('#n')?.textContent > ''"); pg.focus('#r-change'); pg.keyboard.press('ArrowRight'); check(pg.input_value('#r-change') == '13', 'sliders work with the arrow keys'); b.close()
 sys.exit(f'{len(problems)} problems' if problems else 0)

@@ -29,6 +29,6 @@ export function monthRange(list: string[]) {
 
 export const footer = (other: string) => `<footer>
   <nav>${other}<a href="https://github.com/Saheelism/will-i-make-it">${t('Code on GitHub', 'Code auf GitHub')}</a><button type="button" class="link" id="lang" lang="${lang === 'de' ? 'en' : 'de'}">${lang === 'de' ? 'English' : 'Deutsch'}</button></nav>
-  <p>${t('Train data: Deutsche Bahn', 'Zugdaten: Deutsche Bahn')}, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, ${t('collected by', 'gesammelt von')} <a href="https://huggingface.co/datasets/piebro/deutsche-bahn-data">piebro</a>, ${t('cleaned and combined for this game. A student project by Saheel Khirodkar, not connected with Deutsche Bahn. No cookies, no tracking.', 'für dieses Spiel bereinigt und verknüpft. Ein Studienprojekt von Saheel Khirodkar, ohne Verbindung zur Deutschen Bahn. Keine Cookies, kein Tracking.')}</p>
+  <p>${t('Train data: Deutsche Bahn', 'Zugdaten: Deutsche Bahn')}, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, ${t('collected by', 'gesammelt von')} <a href="https://huggingface.co/datasets/piebro/deutsche-bahn-data">piebro</a>, ${t('cleaned and combined for this tool. A student project by Saheel Khirodkar, not connected with Deutsche Bahn. No cookies, no tracking.', 'für dieses Werkzeug bereinigt und verknüpft. Ein Studienprojekt von Saheel Khirodkar, ohne Verbindung zur Deutschen Bahn. Keine Cookies, kein Tracking.')}</p>
 </footer>`;
 export const wireFooter = () => document.getElementById('lang')?.addEventListener('click', switchLang);
