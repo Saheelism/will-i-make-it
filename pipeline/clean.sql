@@ -16,9 +16,9 @@ WITH typed AS (
     AND NOT COALESCE(is_replacement_train, FALSE)
     AND train_type IS NOT NULL AND train_type NOT IN ('U', 'Bus', 'BUS', 'STR', 'SEV')
 )
-SELECT *, CASE WHEN type = 'S' THEN 'S' WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','EST','EUR','THA','WB') THEN 'L' ELSE 'R' END AS kind,
+SELECT *, CASE WHEN type = 'S' THEN 'S' WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','ES','EST','EUR','THA','WB') THEN 'L' ELSE 'R' END AS kind,
        CASE WHEN type = 'S' THEN 'S' || COALESCE(regexp_replace(line, '^S ?', ''), '')          -- the name on the display: S8, RE6, ICE
-            WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','EST','EUR','THA','WB') OR line IS NULL OR line = '' THEN type
+            WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','ES','EST','EUR','THA','WB') OR line IS NULL OR line = '' THEN type
             WHEN regexp_matches(line, '^[A-Za-z]') THEN replace(line, ' ', '') ELSE type || line END AS name
 FROM typed
 WHERE COALESCE(date_diff('minute', arr_plan, arr_real), 0) BETWEEN -10 AND 600

@@ -7,7 +7,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import brier_score_loss, roc_auc_score
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LONG = {'ICE', 'IC', 'EC', 'ECE', 'NJ', 'FLX', 'TGV', 'RJ', 'RJX', 'EN', 'D', 'EST', 'EUR', 'THA', 'WB'}
+LONG = {'ICE', 'IC', 'EC', 'ECE', 'NJ', 'FLX', 'TGV', 'RJ', 'RJX', 'EN', 'D', 'ES', 'EST', 'EUR', 'THA', 'WB'}
 NUM = ['late_prev', 'leg_min', 'change_min', 'walk_min', 'spare', 'spare_now', 'hour', 'weekday',
        'arr_long', 'dep_long', 'trains', 'st_arr', 'st_dep']
 TEST_MONTHS, ROUNDS = 2, 600
