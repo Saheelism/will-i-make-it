@@ -1,0 +1,5411 @@
+{
+ "months": [
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "tested": [
+  "2026-10",
+  "2026-11"
+ ],
+ "info": [
+  {
+   "month": "2025-12",
+   "stops": 8103215,
+   "hours_left_out": 10,
+   "connections": 180414
+  },
+  {
+   "month": "2026-01",
+   "stops": 8284292,
+   "hours_left_out": 9,
+   "connections": 180365
+  },
+  {
+   "month": "2026-02",
+   "stops": 7307987,
+   "hours_left_out": 9,
+   "connections": 178266
+  },
+  {
+   "month": "2026-03",
+   "stops": 7902546,
+   "hours_left_out": 12,
+   "connections": 176607
+  },
+  {
+   "month": "2026-04",
+   "stops": 7452058,
+   "hours_left_out": 11,
+   "connections": 177713
+  },
+  {
+   "month": "2026-05",
+   "stops": 7667469,
+   "hours_left_out": 11,
+   "connections": 176870
+  },
+  {
+   "month": "2026-06",
+   "stops": 7756514,
+   "hours_left_out": 15,
+   "connections": 178228
+  },
+  {
+   "month": "2026-07",
+   "stops": 7607783,
+   "hours_left_out": 3,
+   "connections": 179310
+  },
+  {
+   "month": "2026-08",
+   "stops": 7676604,
+   "hours_left_out": 14,
+   "connections": 175753
+  },
+  {
+   "month": "2026-09",
+   "stops": 7714246,
+   "hours_left_out": 7,
+   "connections": 177605
+  },
+  {
+   "month": "2026-10",
+   "stops": 7856005,
+   "hours_left_out": 12,
+   "connections": 178208
+  },
+  {
+   "month": "2026-11",
+   "stops": 7491553,
+   "hours_left_out": 33,
+   "connections": 176344
+  }
+ ],
+ "connections": 2135683,
+ "tested_n": 354552,
+ "made": 0.8501,
+ "model": {
+  "right": 0.9193,
+  "brier": 0.0631
+ },
+ "auc": 0.9032,
+ "timetable": {
+  "right": 0.8501,
+  "brier": 0.1499
+ },
+ "simple_rule": {
+  "right": 0.8918,
+  "brier": 0.1082
+ },
+ "calibration": [
+  {
+   "said": 0.055,
+   "happened": 0.053,
+   "n": 12980
+  },
+  {
+   "said": 0.146,
+   "happened": 0.154,
+   "n": 10371
+  },
+  {
+   "said": 0.249,
+   "happened": 0.261,
+   "n": 7603
+  },
+  {
+   "said": 0.349,
+   "happened": 0.369,
+   "n": 6496
+  },
+  {
+   "said": 0.45,
+   "happened": 0.467,
+   "n": 6173
+  },
+  {
+   "said": 0.551,
+   "happened": 0.567,
+   "n": 6104
+  },
+  {
+   "said": 0.652,
+   "happened": 0.674,
+   "n": 7072
+  },
+  {
+   "said": 0.753,
+   "happened": 0.766,
+   "n": 8727
+  },
+  {
+   "said": 0.859,
+   "happened": 0.869,
+   "n": 16331
+  },
+  {
+   "said": 0.962,
+   "happened": 0.964,
+   "n": 272695
+  }
+ ],
+ "outcomes": {
+  "made": 301415,
+  "missed": 41037,
+  "departure cancelled": 11639,
+  "arrival cancelled": 461
+ },
+ "by_spare": [
+  {
+   "spare_band": "0",
+   "n": 69058,
+   "made": 0.5391
+  },
+  {
+   "spare_band": "12+",
+   "n": 991029,
+   "made": 0.9155
+  },
+  {
+   "spare_band": "1–2",
+   "n": 210842,
+   "made": 0.7082
+  },
+  {
+   "spare_band": "3–4",
+   "n": 209996,
+   "made": 0.7859
+  },
+  {
+   "spare_band": "5–7",
+   "n": 284944,
+   "made": 0.835
+  },
+  {
+   "spare_band": "8–11",
+   "n": 369814,
+   "made": 0.8714
+  }
+ ],
+ "by_hour": [
+  {
+   "hour": 0,
+   "n": 13543,
+   "made": 0.81
+  },
+  {
+   "hour": 1,
+   "n": 3690,
+   "made": 0.8328
+  },
+  {
+   "hour": 2,
+   "n": 1345,
+   "made": 0.8074
+  },
+  {
+   "hour": 3,
+   "n": 1282,
+   "made": 0.8526
+  },
+  {
+   "hour": 4,
+   "n": 13156,
+   "made": 0.899
+  },
+  {
+   "hour": 5,
+   "n": 61367,
+   "made": 0.8969
+  },
+  {
+   "hour": 6,
+   "n": 117182,
+   "made": 0.8894
+  },
+  {
+   "hour": 7,
+   "n": 135016,
+   "made": 0.8748
+  },
+  {
+   "hour": 8,
+   "n": 121188,
+   "made": 0.8665
+  },
+  {
+   "hour": 9,
+   "n": 117321,
+   "made": 0.8602
+  },
+  {
+   "hour": 10,
+   "n": 116121,
+   "made": 0.8594
+  },
+  {
+   "hour": 11,
+   "n": 116307,
+   "made": 0.8549
+  },
+  {
+   "hour": 12,
+   "n": 118753,
+   "made": 0.8562
+  },
+  {
+   "hour": 13,
+   "n": 126929,
+   "made": 0.8583
+  },
+  {
+   "hour": 14,
+   "n": 125518,
+   "made": 0.8516
+  },
+  {
+   "hour": 15,
+   "n": 128444,
+   "made": 0.8481
+  },
+  {
+   "hour": 16,
+   "n": 134281,
+   "made": 0.8435
+  },
+  {
+   "hour": 17,
+   "n": 136510,
+   "made": 0.8354
+  },
+  {
+   "hour": 18,
+   "n": 129236,
+   "made": 0.8325
+  },
+  {
+   "hour": 19,
+   "n": 118524,
+   "made": 0.8303
+  },
+  {
+   "hour": 20,
+   "n": 105709,
+   "made": 0.8315
+  },
+  {
+   "hour": 21,
+   "n": 88384,
+   "made": 0.8306
+  },
+  {
+   "hour": 22,
+   "n": 65277,
+   "made": 0.8301
+  },
+  {
+   "hour": 23,
+   "n": 40600,
+   "made": 0.8192
+  }
+ ],
+ "by_month": [
+  {
+   "month": "2025-12",
+   "n": 180414,
+   "made": 0.8616
+  },
+  {
+   "month": "2026-01",
+   "n": 180365,
+   "made": 0.8361
+  },
+  {
+   "month": "2026-02",
+   "n": 178266,
+   "made": 0.864
+  },
+  {
+   "month": "2026-03",
+   "n": 176607,
+   "made": 0.869
+  },
+  {
+   "month": "2026-04",
+   "n": 177713,
+   "made": 0.872
+  },
+  {
+   "month": "2026-05",
+   "n": 176870,
+   "made": 0.859
+  },
+  {
+   "month": "2026-06",
+   "n": 178228,
+   "made": 0.8294
+  },
+  {
+   "month": "2026-07",
+   "n": 179310,
+   "made": 0.8408
+  },
+  {
+   "month": "2026-08",
+   "n": 175753,
+   "made": 0.8438
+  },
+  {
+   "month": "2026-09",
+   "n": 177605,
+   "made": 0.8453
+  },
+  {
+   "month": "2026-10",
+   "n": 178208,
+   "made": 0.851
+  },
+  {
+   "month": "2026-11",
+   "n": 176344,
+   "made": 0.8493
+  }
+ ],
+ "by_station": [
+  {
+   "station": "Lüdenscheid Brügge (Westf)",
+   "n": 896,
+   "made": 0.3571
+  },
+  {
+   "station": "Bramsche",
+   "n": 1123,
+   "made": 0.4132
+  },
+  {
+   "station": "Bedburg (Erft)",
+   "n": 1070,
+   "made": 0.5822
+  },
+  {
+   "station": "Konstanz",
+   "n": 622,
+   "made": 0.6238
+  },
+  {
+   "station": "Bad Bentheim",
+   "n": 696,
+   "made": 0.6279
+  },
+  {
+   "station": "Babenhausen (Hess)",
+   "n": 2275,
+   "made": 0.6281
+  },
+  {
+   "station": "Hamburg-Altona",
+   "n": 1335,
+   "made": 0.6307
+  },
+  {
+   "station": "Donaueschingen",
+   "n": 1301,
+   "made": 0.6341
+  },
+  {
+   "station": "Düren",
+   "n": 2156,
+   "made": 0.635
+  },
+  {
+   "station": "Nürtingen",
+   "n": 1322,
+   "made": 0.646
+  },
+  {
+   "station": "Erndtebrück",
+   "n": 483,
+   "made": 0.646
+  },
+  {
+   "station": "Potsdam Pirschheide",
+   "n": 1444,
+   "made": 0.6496
+  },
+  {
+   "station": "Kleinostheim",
+   "n": 725,
+   "made": 0.6538
+  },
+  {
+   "station": "Herrenberg",
+   "n": 1607,
+   "made": 0.6565
+  },
+  {
+   "station": "Ellwangen",
+   "n": 366,
+   "made": 0.6585
+  },
+  {
+   "station": "Au (Sieg)",
+   "n": 1419,
+   "made": 0.6624
+  },
+  {
+   "station": "Bad Hönningen",
+   "n": 645,
+   "made": 0.6667
+  },
+  {
+   "station": "Haste (Han)",
+   "n": 2771,
+   "made": 0.6669
+  },
+  {
+   "station": "Paderborn Hbf",
+   "n": 3467,
+   "made": 0.6706
+  },
+  {
+   "station": "Kreuztal",
+   "n": 1946,
+   "made": 0.6788
+  },
+  {
+   "station": "Langenargen",
+   "n": 741,
+   "made": 0.6829
+  },
+  {
+   "station": "Engen",
+   "n": 1878,
+   "made": 0.6832
+  },
+  {
+   "station": "Euskirchen",
+   "n": 1248,
+   "made": 0.6875
+  },
+  {
+   "station": "Tutzing",
+   "n": 2555,
+   "made": 0.6908
+  },
+  {
+   "station": "Minden (Westf)",
+   "n": 2961,
+   "made": 0.6964
+  },
+  {
+   "station": "Allensbach",
+   "n": 952,
+   "made": 0.6985
+  },
+  {
+   "station": "Erftstadt",
+   "n": 1151,
+   "made": 0.7011
+  },
+  {
+   "station": "Dortmund-Kurl",
+   "n": 460,
+   "made": 0.7022
+  },
+  {
+   "station": "Wuppertal Hbf",
+   "n": 4195,
+   "made": 0.7039
+  },
+  {
+   "station": "Lindern",
+   "n": 2399,
+   "made": 0.7065
+  },
+  {
+   "station": "Siegen Hbf",
+   "n": 3789,
+   "made": 0.7099
+  },
+  {
+   "station": "Düsseldorf Hbf",
+   "n": 13075,
+   "made": 0.7121
+  },
+  {
+   "station": "Pegnitz",
+   "n": 1479,
+   "made": 0.7147
+  },
+  {
+   "station": "Elze (Han)",
+   "n": 1769,
+   "made": 0.7151
+  },
+  {
+   "station": "Kohlscheid",
+   "n": 1529,
+   "made": 0.7155
+  },
+  {
+   "station": "München Hbf",
+   "n": 11080,
+   "made": 0.7187
+  },
+  {
+   "station": "Wächtersbach",
+   "n": 1072,
+   "made": 0.7192
+  },
+  {
+   "station": "Emmerich",
+   "n": 587,
+   "made": 0.7206
+  },
+  {
+   "station": "Krefeld-Oppum",
+   "n": 2869,
+   "made": 0.7219
+  },
+  {
+   "station": "Essen Hbf",
+   "n": 11194,
+   "made": 0.7284
+  },
+  {
+   "station": "Dortmund Hbf",
+   "n": 13857,
+   "made": 0.7326
+  },
+  {
+   "station": "Limburg (Lahn)",
+   "n": 3198,
+   "made": 0.733
+  },
+  {
+   "station": "Lutherstadt Wittenberg Hbf",
+   "n": 1642,
+   "made": 0.7333
+  },
+  {
+   "station": "Groß Umstadt-Wiebelsbach",
+   "n": 2181,
+   "made": 0.7336
+  },
+  {
+   "station": "Bingen (Rhein) Stadt",
+   "n": 496,
+   "made": 0.7339
+  },
+  {
+   "station": "Wrist",
+   "n": 1011,
+   "made": 0.7349
+  },
+  {
+   "station": "Schwelm",
+   "n": 1054,
+   "made": 0.7362
+  },
+  {
+   "station": "Frankfurt (Main) Hbf",
+   "n": 16428,
+   "made": 0.7392
+  },
+  {
+   "station": "Ennepetal (Gevelsberg)",
+   "n": 1037,
+   "made": 0.7416
+  },
+  {
+   "station": "Osnabrück Hbf",
+   "n": 5650,
+   "made": 0.7419
+  },
+  {
+   "station": "Niebüll",
+   "n": 779,
+   "made": 0.742
+  },
+  {
+   "station": "Bremen Neustadt",
+   "n": 796,
+   "made": 0.7437
+  },
+  {
+   "station": "Flieden",
+   "n": 781,
+   "made": 0.7439
+  },
+  {
+   "station": "Hamm (Westf) Hbf",
+   "n": 8951,
+   "made": 0.7456
+  },
+  {
+   "station": "Wuppertal-Barmen",
+   "n": 1557,
+   "made": 0.7463
+  },
+  {
+   "station": "Trebgast",
+   "n": 1468,
+   "made": 0.75
+  },
+  {
+   "station": "Frankfurt (Main) Flughafen Regionalbahnhof",
+   "n": 415,
+   "made": 0.7518
+  },
+  {
+   "station": "Köln Hbf",
+   "n": 17971,
+   "made": 0.7524
+  },
+  {
+   "station": "Solingen Hbf",
+   "n": 3306,
+   "made": 0.7535
+  },
+  {
+   "station": "Hamburg Hbf",
+   "n": 11409,
+   "made": 0.7536
+  },
+  {
+   "station": "Freinsheim",
+   "n": 2047,
+   "made": 0.7543
+  },
+  {
+   "station": "Einbeck-Salzderhelden",
+   "n": 1190,
+   "made": 0.7546
+  },
+  {
+   "station": "Pirmasens Nord",
+   "n": 1860,
+   "made": 0.7548
+  },
+  {
+   "station": "Stuttgart Hbf",
+   "n": 12787,
+   "made": 0.7572
+  },
+  {
+   "station": "Schwäbisch Hall-Hessental",
+   "n": 1573,
+   "made": 0.7572
+  },
+  {
+   "station": "Löhne (Westf)",
+   "n": 3034,
+   "made": 0.7574
+  },
+  {
+   "station": "Duisburg Hbf",
+   "n": 14682,
+   "made": 0.7575
+  },
+  {
+   "station": "Cochem (Mosel)",
+   "n": 1548,
+   "made": 0.7597
+  },
+  {
+   "station": "Mannheim Hbf",
+   "n": 7354,
+   "made": 0.7597
+  },
+  {
+   "station": "Eichstätt Bahnhof",
+   "n": 1178,
+   "made": 0.7598
+  },
+  {
+   "station": "Bielefeld Hbf",
+   "n": 8044,
+   "made": 0.7609
+  },
+  {
+   "station": "Moers",
+   "n": 590,
+   "made": 0.761
+  },
+  {
+   "station": "Hagen Hbf",
+   "n": 6735,
+   "made": 0.7611
+  },
+  {
+   "station": "München Siemenswerke",
+   "n": 1176,
+   "made": 0.7611
+  },
+  {
+   "station": "Magdeburg Hbf",
+   "n": 6962,
+   "made": 0.7613
+  },
+  {
+   "station": "Köln-Mülheim",
+   "n": 2294,
+   "made": 0.7616
+  },
+  {
+   "station": "Murnau",
+   "n": 1559,
+   "made": 0.762
+  },
+  {
+   "station": "Hövelhof",
+   "n": 454,
+   "made": 0.7621
+  },
+  {
+   "station": "Ansbach",
+   "n": 1974,
+   "made": 0.7624
+  },
+  {
+   "station": "Kißlegg",
+   "n": 1083,
+   "made": 0.7636
+  },
+  {
+   "station": "Remagen",
+   "n": 2599,
+   "made": 0.7661
+  },
+  {
+   "station": "Bad Camberg",
+   "n": 548,
+   "made": 0.7664
+  },
+  {
+   "station": "Greven",
+   "n": 2132,
+   "made": 0.7664
+  },
+  {
+   "station": "Rüsselsheim",
+   "n": 1007,
+   "made": 0.7666
+  },
+  {
+   "station": "Frankfurt am Main Flughafen Fernbahnhof",
+   "n": 5362,
+   "made": 0.7667
+  },
+  {
+   "station": "Wuppertal-Oberbarmen",
+   "n": 2730,
+   "made": 0.7674
+  },
+  {
+   "station": "Dresden Hbf",
+   "n": 2612,
+   "made": 0.7676
+  },
+  {
+   "station": "Emden Hbf",
+   "n": 1122,
+   "made": 0.7683
+  },
+  {
+   "station": "Mönchengladbach Hbf",
+   "n": 5465,
+   "made": 0.7687
+  },
+  {
+   "station": "Düsseldorf Flughafen",
+   "n": 6882,
+   "made": 0.7688
+  },
+  {
+   "station": "Iserlohn-Letmathe",
+   "n": 2260,
+   "made": 0.7699
+  },
+  {
+   "station": "Berlin Ostbahnhof",
+   "n": 3467,
+   "made": 0.7704
+  },
+  {
+   "station": "Mechernich",
+   "n": 903,
+   "made": 0.7708
+  },
+  {
+   "station": "Wolfsburg Hbf",
+   "n": 3068,
+   "made": 0.7718
+  },
+  {
+   "station": "Opladen",
+   "n": 1045,
+   "made": 0.7732
+  },
+  {
+   "station": "Hochdorf (b Horb)",
+   "n": 873,
+   "made": 0.7732
+  },
+  {
+   "station": "Mainz Hbf",
+   "n": 6255,
+   "made": 0.7736
+  },
+  {
+   "station": "Aalen Hbf",
+   "n": 3047,
+   "made": 0.7739
+  },
+  {
+   "station": "Wasseralfingen",
+   "n": 801,
+   "made": 0.774
+  },
+  {
+   "station": "Schorndorf",
+   "n": 1238,
+   "made": 0.7746
+  },
+  {
+   "station": "Winden (Pfalz)",
+   "n": 2525,
+   "made": 0.775
+  },
+  {
+   "station": "Forchheim (Oberfr)",
+   "n": 1933,
+   "made": 0.7755
+  },
+  {
+   "station": "Beienheim",
+   "n": 824,
+   "made": 0.7755
+  },
+  {
+   "station": "Weilheim (Oberbay)",
+   "n": 2553,
+   "made": 0.7759
+  },
+  {
+   "station": "Gladbeck-Zweckel",
+   "n": 626,
+   "made": 0.7764
+  },
+  {
+   "station": "Hannover Hbf",
+   "n": 18169,
+   "made": 0.7771
+  },
+  {
+   "station": "Wabern (Bz Kassel)",
+   "n": 1113,
+   "made": 0.7772
+  },
+  {
+   "station": "Nürnberg Hbf",
+   "n": 10900,
+   "made": 0.7775
+  },
+  {
+   "station": "Koblenz Hbf",
+   "n": 5907,
+   "made": 0.7776
+  },
+  {
+   "station": "Wiesbaden Hbf",
+   "n": 3054,
+   "made": 0.7796
+  },
+  {
+   "station": "Fulda",
+   "n": 5804,
+   "made": 0.7796
+  },
+  {
+   "station": "Kirchhain (Bz Kassel)",
+   "n": 1108,
+   "made": 0.7798
+  },
+  {
+   "station": "Oberhausen Hbf",
+   "n": 8008,
+   "made": 0.7802
+  },
+  {
+   "station": "Neuss Hbf",
+   "n": 6235,
+   "made": 0.7836
+  },
+  {
+   "station": "Tuttlingen",
+   "n": 2957,
+   "made": 0.7839
+  },
+  {
+   "station": "Berlin Hauptbahnhof",
+   "n": 14606,
+   "made": 0.7841
+  },
+  {
+   "station": "Darmstadt Hbf",
+   "n": 5782,
+   "made": 0.7843
+  },
+  {
+   "station": "Nidderau",
+   "n": 919,
+   "made": 0.7845
+  },
+  {
+   "station": "Geilenkirchen",
+   "n": 810,
+   "made": 0.7852
+  },
+  {
+   "station": "Aachen West",
+   "n": 3887,
+   "made": 0.7862
+  },
+  {
+   "station": "Aachen Hbf",
+   "n": 4861,
+   "made": 0.7869
+  },
+  {
+   "station": "Rheinhausen",
+   "n": 3587,
+   "made": 0.7873
+  },
+  {
+   "station": "Haltern am See",
+   "n": 2897,
+   "made": 0.7874
+  },
+  {
+   "station": "Münster (Westf) Hbf",
+   "n": 10378,
+   "made": 0.7874
+  },
+  {
+   "station": "Gelsenkirchen Hbf",
+   "n": 7504,
+   "made": 0.7878
+  },
+  {
+   "station": "Furth im Wald",
+   "n": 392,
+   "made": 0.7883
+  },
+  {
+   "station": "Lüneburg",
+   "n": 3139,
+   "made": 0.7885
+  },
+  {
+   "station": "Bünde (Westf)",
+   "n": 3072,
+   "made": 0.7887
+  },
+  {
+   "station": "Bordesholm",
+   "n": 985,
+   "made": 0.7888
+  },
+  {
+   "station": "Lindau-Insel",
+   "n": 2008,
+   "made": 0.7893
+  },
+  {
+   "station": "Blankenfelde (Kr Teltow-Fläming)",
+   "n": 1103,
+   "made": 0.7897
+  },
+  {
+   "station": "Göttingen",
+   "n": 6388,
+   "made": 0.7901
+  },
+  {
+   "station": "Siegburg/Bonn",
+   "n": 2429,
+   "made": 0.7904
+  },
+  {
+   "station": "Bremerhaven-Lehe",
+   "n": 1298,
+   "made": 0.7904
+  },
+  {
+   "station": "Crailsheim",
+   "n": 1143,
+   "made": 0.7909
+  },
+  {
+   "station": "Wuppertal-Vohwinkel",
+   "n": 2716,
+   "made": 0.7916
+  },
+  {
+   "station": "Soest",
+   "n": 3520,
+   "made": 0.7926
+  },
+  {
+   "station": "Mainz-Kastel",
+   "n": 835,
+   "made": 0.7928
+  },
+  {
+   "station": "Bottrop Hbf",
+   "n": 1067,
+   "made": 0.7929
+  },
+  {
+   "station": "Regensburg Hbf",
+   "n": 4830,
+   "made": 0.794
+  },
+  {
+   "station": "Halle (Saale) Hbf",
+   "n": 6305,
+   "made": 0.7941
+  },
+  {
+   "station": "Neckargemünd",
+   "n": 345,
+   "made": 0.7942
+  },
+  {
+   "station": "Aachen Schanz",
+   "n": 1309,
+   "made": 0.7945
+  },
+  {
+   "station": "Krefeld Hbf",
+   "n": 5244,
+   "made": 0.7948
+  },
+  {
+   "station": "Brand Tropical Islands",
+   "n": 1136,
+   "made": 0.7949
+  },
+  {
+   "station": "Hamburg Dammtor",
+   "n": 4740,
+   "made": 0.7954
+  },
+  {
+   "station": "Köln Messe/Deutz",
+   "n": 9350,
+   "made": 0.7955
+  },
+  {
+   "station": "Itzehoe",
+   "n": 1355,
+   "made": 0.7956
+  },
+  {
+   "station": "Meitingen",
+   "n": 455,
+   "made": 0.7956
+  },
+  {
+   "station": "Idar-Oberstein",
+   "n": 1792,
+   "made": 0.7963
+  },
+  {
+   "station": "Wicklesgreuth",
+   "n": 732,
+   "made": 0.7964
+  },
+  {
+   "station": "Köthen",
+   "n": 2489,
+   "made": 0.7967
+  },
+  {
+   "station": "Düsseldorf-Bilk",
+   "n": 3713,
+   "made": 0.7977
+  },
+  {
+   "station": "Bestwig",
+   "n": 935,
+   "made": 0.7979
+  },
+  {
+   "station": "Neustadt (Dosse)",
+   "n": 317,
+   "made": 0.7981
+  },
+  {
+   "station": "Feldhausen",
+   "n": 937,
+   "made": 0.7983
+  },
+  {
+   "station": "Traunstein",
+   "n": 1324,
+   "made": 0.7998
+  },
+  {
+   "station": "Bernburg Hbf",
+   "n": 565,
+   "made": 0.8
+  },
+  {
+   "station": "Darmstadt-Eberstadt",
+   "n": 445,
+   "made": 0.8
+  },
+  {
+   "station": "Rottweil",
+   "n": 2549,
+   "made": 0.8003
+  },
+  {
+   "station": "Hohenlimburg",
+   "n": 726,
+   "made": 0.8003
+  },
+  {
+   "station": "Senden",
+   "n": 1398,
+   "made": 0.8004
+  },
+  {
+   "station": "Leipzig Hbf",
+   "n": 7059,
+   "made": 0.8007
+  },
+  {
+   "station": "Bochum Hbf",
+   "n": 9038,
+   "made": 0.8022
+  },
+  {
+   "station": "Oberwinter",
+   "n": 1317,
+   "made": 0.8026
+  },
+  {
+   "station": "Mülheim (Ruhr) Hbf",
+   "n": 4978,
+   "made": 0.8029
+  },
+  {
+   "station": "Herzogenrath",
+   "n": 4456,
+   "made": 0.803
+  },
+  {
+   "station": "Niedernhausen (Taunus)",
+   "n": 2473,
+   "made": 0.8035
+  },
+  {
+   "station": "Göppingen",
+   "n": 989,
+   "made": 0.8038
+  },
+  {
+   "station": "Bremen Hbf",
+   "n": 11432,
+   "made": 0.8044
+  },
+  {
+   "station": "Boppard Hbf",
+   "n": 2121,
+   "made": 0.8048
+  },
+  {
+   "station": "Karlsruhe Hbf",
+   "n": 9557,
+   "made": 0.8051
+  },
+  {
+   "station": "Koblenz Stadtmitte",
+   "n": 996,
+   "made": 0.8052
+  },
+  {
+   "station": "Altenbeken",
+   "n": 3925,
+   "made": 0.8054
+  },
+  {
+   "station": "Gelnhausen",
+   "n": 1429,
+   "made": 0.8055
+  },
+  {
+   "station": "Braunschweig Hbf",
+   "n": 8281,
+   "made": 0.8055
+  },
+  {
+   "station": "Vaihingen (Enz)",
+   "n": 3605,
+   "made": 0.8055
+  },
+  {
+   "station": "Meerbusch-Osterath",
+   "n": 2521,
+   "made": 0.806
+  },
+  {
+   "station": "Ingolstadt Hbf",
+   "n": 5120,
+   "made": 0.8062
+  },
+  {
+   "station": "Neumünster",
+   "n": 3395,
+   "made": 0.8062
+  },
+  {
+   "station": "Großengottern",
+   "n": 332,
+   "made": 0.8072
+  },
+  {
+   "station": "Wittenberge",
+   "n": 946,
+   "made": 0.8076
+  },
+  {
+   "station": "Potsdam Medienstadt Babelsberg",
+   "n": 1161,
+   "made": 0.8088
+  },
+  {
+   "station": "Heidelberg Hbf",
+   "n": 3930,
+   "made": 0.8089
+  },
+  {
+   "station": "Trossingen Bahnhof",
+   "n": 1363,
+   "made": 0.8092
+  },
+  {
+   "station": "Güsten",
+   "n": 1250,
+   "made": 0.8096
+  },
+  {
+   "station": "Oberwesel",
+   "n": 1193,
+   "made": 0.8097
+  },
+  {
+   "station": "Gotha",
+   "n": 2213,
+   "made": 0.8098
+  },
+  {
+   "station": "Heilbronn Hbf",
+   "n": 2860,
+   "made": 0.8098
+  },
+  {
+   "station": "Oldenburg (Oldb) Hbf",
+   "n": 4019,
+   "made": 0.8104
+  },
+  {
+   "station": "Aschaffenburg Hbf",
+   "n": 4797,
+   "made": 0.8107
+  },
+  {
+   "station": "Bad Hersfeld",
+   "n": 1380,
+   "made": 0.8109
+  },
+  {
+   "station": "Lennestadt-Altenhundem",
+   "n": 610,
+   "made": 0.8115
+  },
+  {
+   "station": "Riesa",
+   "n": 1953,
+   "made": 0.8116
+  },
+  {
+   "station": "Bonn Hbf",
+   "n": 4368,
+   "made": 0.812
+  },
+  {
+   "station": "Offenburg",
+   "n": 5991,
+   "made": 0.8121
+  },
+  {
+   "station": "Ehingen (Donau)",
+   "n": 411,
+   "made": 0.8127
+  },
+  {
+   "station": "Fürth (Bay) Hbf",
+   "n": 5831,
+   "made": 0.8132
+  },
+  {
+   "station": "Bacharach",
+   "n": 300,
+   "made": 0.8133
+  },
+  {
+   "station": "Bad Krozingen",
+   "n": 1372,
+   "made": 0.8134
+  },
+  {
+   "station": "Köln/Bonn Flughafen",
+   "n": 425,
+   "made": 0.8141
+  },
+  {
+   "station": "Koblenz-Lützel",
+   "n": 705,
+   "made": 0.8142
+  },
+  {
+   "station": "Landau (Pfalz) Hbf",
+   "n": 2646,
+   "made": 0.8144
+  },
+  {
+   "station": "Worms Hbf",
+   "n": 2696,
+   "made": 0.8145
+  },
+  {
+   "station": "Bad Oeynhausen",
+   "n": 1927,
+   "made": 0.8147
+  },
+  {
+   "station": "Witzenhausen Nord",
+   "n": 1113,
+   "made": 0.8149
+  },
+  {
+   "station": "Langerwehe",
+   "n": 2064,
+   "made": 0.8149
+  },
+  {
+   "station": "Schwerin Hbf",
+   "n": 1759,
+   "made": 0.8158
+  },
+  {
+   "station": "Niederau",
+   "n": 457,
+   "made": 0.8162
+  },
+  {
+   "station": "Kempten (Allgäu) Hbf",
+   "n": 2734,
+   "made": 0.8164
+  },
+  {
+   "station": "Würzburg Hbf",
+   "n": 7885,
+   "made": 0.8171
+  },
+  {
+   "station": "Ulm Hbf",
+   "n": 11465,
+   "made": 0.8172
+  },
+  {
+   "station": "Viersen",
+   "n": 3068,
+   "made": 0.8175
+  },
+  {
+   "station": "Kremmen",
+   "n": 495,
+   "made": 0.8182
+  },
+  {
+   "station": "Herford",
+   "n": 5418,
+   "made": 0.8197
+  },
+  {
+   "station": "Grünberg (Oberhess)",
+   "n": 684,
+   "made": 0.8202
+  },
+  {
+   "station": "Kassel-Wilhelmshöhe",
+   "n": 9045,
+   "made": 0.8206
+  },
+  {
+   "station": "Eisenach Hbf",
+   "n": 2555,
+   "made": 0.8207
+  },
+  {
+   "station": "Witten Hbf",
+   "n": 2942,
+   "made": 0.8209
+  },
+  {
+   "station": "Sömmerda",
+   "n": 755,
+   "made": 0.8212
+  },
+  {
+   "station": "Velgast",
+   "n": 1182,
+   "made": 0.8215
+  },
+  {
+   "station": "Hanau Hbf",
+   "n": 8611,
+   "made": 0.8216
+  },
+  {
+   "station": "Mainz Römisches Theater",
+   "n": 1251,
+   "made": 0.8217
+  },
+  {
+   "station": "Lünen Preußen",
+   "n": 506,
+   "made": 0.8221
+  },
+  {
+   "station": "Soltau (Han)",
+   "n": 1119,
+   "made": 0.8222
+  },
+  {
+   "station": "Bitterfeld",
+   "n": 1209,
+   "made": 0.8222
+  },
+  {
+   "station": "Übach-Palenberg",
+   "n": 619,
+   "made": 0.8223
+  },
+  {
+   "station": "Berlin-Spandau",
+   "n": 9117,
+   "made": 0.8229
+  },
+  {
+   "station": "Steinach (b Rothenburg o.d. Tauber)",
+   "n": 1858,
+   "made": 0.8229
+  },
+  {
+   "station": "Rheine",
+   "n": 4508,
+   "made": 0.823
+  },
+  {
+   "station": "Tübingen Hbf",
+   "n": 4312,
+   "made": 0.8231
+  },
+  {
+   "station": "Helmstedt",
+   "n": 771,
+   "made": 0.8236
+  },
+  {
+   "station": "Heide (Holst)",
+   "n": 2354,
+   "made": 0.8237
+  },
+  {
+   "station": "Kreiensen",
+   "n": 2002,
+   "made": 0.8237
+  },
+  {
+   "station": "Berlin Südkreuz",
+   "n": 13581,
+   "made": 0.8237
+  },
+  {
+   "station": "Uelzen",
+   "n": 2700,
+   "made": 0.8241
+  },
+  {
+   "station": "Metzingen (Württ)",
+   "n": 2286,
+   "made": 0.8241
+  },
+  {
+   "station": "Andernach",
+   "n": 2939,
+   "made": 0.8248
+  },
+  {
+   "station": "Schwerte (Ruhr)",
+   "n": 3933,
+   "made": 0.8248
+  },
+  {
+   "station": "Voerde (Niederrhein)",
+   "n": 1902,
+   "made": 0.8249
+  },
+  {
+   "station": "Erfurt Hbf",
+   "n": 10447,
+   "made": 0.8253
+  },
+  {
+   "station": "Hamburg-Harburg",
+   "n": 8567,
+   "made": 0.8255
+  },
+  {
+   "station": "Bad Langensalza",
+   "n": 1279,
+   "made": 0.8256
+  },
+  {
+   "station": "Senftenberg",
+   "n": 897,
+   "made": 0.8261
+  },
+  {
+   "station": "Petershausen (Oberbay)",
+   "n": 825,
+   "made": 0.8267
+  },
+  {
+   "station": "Hofgeismar",
+   "n": 1475,
+   "made": 0.8271
+  },
+  {
+   "station": "Frankfurt (Main) Süd",
+   "n": 7074,
+   "made": 0.8275
+  },
+  {
+   "station": "Zittau",
+   "n": 1160,
+   "made": 0.8276
+  },
+  {
+   "station": "Nordstemmen",
+   "n": 1181,
+   "made": 0.8281
+  },
+  {
+   "station": "Bietigheim-Bissingen",
+   "n": 2933,
+   "made": 0.8282
+  },
+  {
+   "station": "Meppen",
+   "n": 658,
+   "made": 0.8283
+  },
+  {
+   "station": "Igel",
+   "n": 699,
+   "made": 0.8283
+  },
+  {
+   "station": "Frankfurt-Höchst",
+   "n": 4421,
+   "made": 0.8288
+  },
+  {
+   "station": "Türkheim (Bay)",
+   "n": 2309,
+   "made": 0.8289
+  },
+  {
+   "station": "Emsdetten",
+   "n": 2232,
+   "made": 0.8289
+  },
+  {
+   "station": "Weil am Rhein",
+   "n": 433,
+   "made": 0.8291
+  },
+  {
+   "station": "Pleinfeld",
+   "n": 1355,
+   "made": 0.8295
+  },
+  {
+   "station": "Gotteszell",
+   "n": 798,
+   "made": 0.8296
+  },
+  {
+   "station": "Neufahrn (Niederbay)",
+   "n": 2132,
+   "made": 0.8297
+  },
+  {
+   "station": "Sangerhausen",
+   "n": 824,
+   "made": 0.8301
+  },
+  {
+   "station": "Aulendorf",
+   "n": 2301,
+   "made": 0.8305
+  },
+  {
+   "station": "Bad Bellingen",
+   "n": 461,
+   "made": 0.8308
+  },
+  {
+   "station": "Ladenburg",
+   "n": 1006,
+   "made": 0.831
+  },
+  {
+   "station": "Lauda",
+   "n": 1793,
+   "made": 0.831
+  },
+  {
+   "station": "Görlitz",
+   "n": 1416,
+   "made": 0.8312
+  },
+  {
+   "station": "Grevenbroich",
+   "n": 2801,
+   "made": 0.8315
+  },
+  {
+   "station": "Horb",
+   "n": 3078,
+   "made": 0.8317
+  },
+  {
+   "station": "Kaiserslautern Hbf",
+   "n": 3311,
+   "made": 0.8324
+  },
+  {
+   "station": "Warburg (Westf)",
+   "n": 1078,
+   "made": 0.833
+  },
+  {
+   "station": "Hermsdorf-Klosterlausnitz",
+   "n": 599,
+   "made": 0.8331
+  },
+  {
+   "station": "Freiburg (Breisgau) Hbf",
+   "n": 3548,
+   "made": 0.8331
+  },
+  {
+   "station": "Michendorf",
+   "n": 1276,
+   "made": 0.8331
+  },
+  {
+   "station": "Siegen-Weidenau",
+   "n": 1046,
+   "made": 0.8337
+  },
+  {
+   "station": "Ingolstadt Nord",
+   "n": 854,
+   "made": 0.8337
+  },
+  {
+   "station": "Waren (Müritz)",
+   "n": 500,
+   "made": 0.834
+  },
+  {
+   "station": "Hannover - Ledeburg",
+   "n": 917,
+   "made": 0.8342
+  },
+  {
+   "station": "Krefeld-Uerdingen",
+   "n": 635,
+   "made": 0.8346
+  },
+  {
+   "station": "Memmingen",
+   "n": 3224,
+   "made": 0.8347
+  },
+  {
+   "station": "Dieburg",
+   "n": 1813,
+   "made": 0.8351
+  },
+  {
+   "station": "Bensheim",
+   "n": 2452,
+   "made": 0.8352
+  },
+  {
+   "station": "Lage (Lippe)",
+   "n": 2126,
+   "made": 0.8354
+  },
+  {
+   "station": "Osterburken",
+   "n": 1398,
+   "made": 0.8362
+  },
+  {
+   "station": "Sigmaringen",
+   "n": 1442,
+   "made": 0.8363
+  },
+  {
+   "station": "Frankfurt (Main) Niederrad",
+   "n": 489,
+   "made": 0.8364
+  },
+  {
+   "station": "Frankfurt (Main) West",
+   "n": 1853,
+   "made": 0.8365
+  },
+  {
+   "station": "Dinslaken",
+   "n": 2001,
+   "made": 0.8366
+  },
+  {
+   "station": "Böblingen",
+   "n": 1838,
+   "made": 0.8368
+  },
+  {
+   "station": "Augsburg Hbf",
+   "n": 11869,
+   "made": 0.8371
+  },
+  {
+   "station": "Leverkusen Mitte",
+   "n": 1219,
+   "made": 0.8376
+  },
+  {
+   "station": "Pforzheim Hbf",
+   "n": 2611,
+   "made": 0.8376
+  },
+  {
+   "station": "Biberach (Riß)",
+   "n": 2445,
+   "made": 0.838
+  },
+  {
+   "station": "Mössingen",
+   "n": 304,
+   "made": 0.8388
+  },
+  {
+   "station": "Halberstadt Hbf",
+   "n": 3243,
+   "made": 0.839
+  },
+  {
+   "station": "Neustadt (Weinstr) Hbf",
+   "n": 2467,
+   "made": 0.8395
+  },
+  {
+   "station": "Recklinghausen Hbf",
+   "n": 4606,
+   "made": 0.8402
+  },
+  {
+   "station": "Drensteinfurt",
+   "n": 2313,
+   "made": 0.8405
+  },
+  {
+   "station": "Berlin Gesundbrunnen",
+   "n": 4577,
+   "made": 0.8407
+  },
+  {
+   "station": "Dessau Hbf",
+   "n": 2470,
+   "made": 0.8409
+  },
+  {
+   "station": "Langenhagen-Mitte",
+   "n": 2082,
+   "made": 0.841
+  },
+  {
+   "station": "Ingelheim",
+   "n": 3165,
+   "made": 0.8411
+  },
+  {
+   "station": "Herrlingen",
+   "n": 302,
+   "made": 0.8411
+  },
+  {
+   "station": "Ruhland",
+   "n": 2318,
+   "made": 0.8412
+  },
+  {
+   "station": "Burgkunstadt",
+   "n": 693,
+   "made": 0.8413
+  },
+  {
+   "station": "Wesel",
+   "n": 873,
+   "made": 0.8419
+  },
+  {
+   "station": "Waiblingen",
+   "n": 3047,
+   "made": 0.8421
+  },
+  {
+   "station": "Reinheim (Odenw)",
+   "n": 375,
+   "made": 0.8427
+  },
+  {
+   "station": "Bad Lausick",
+   "n": 483,
+   "made": 0.8427
+  },
+  {
+   "station": "Elsterwerda",
+   "n": 1673,
+   "made": 0.8428
+  },
+  {
+   "station": "Bad Kreuznach",
+   "n": 3568,
+   "made": 0.843
+  },
+  {
+   "station": "Gera Hbf",
+   "n": 1822,
+   "made": 0.843
+  },
+  {
+   "station": "Ludwigslust",
+   "n": 886,
+   "made": 0.8431
+  },
+  {
+   "station": "Brilon Wald",
+   "n": 1537,
+   "made": 0.8432
+  },
+  {
+   "station": "Friedrichshafen Stadt",
+   "n": 3438,
+   "made": 0.8438
+  },
+  {
+   "station": "Brandenburg Hbf",
+   "n": 1917,
+   "made": 0.844
+  },
+  {
+   "station": "Sonneberg (Thür) Hbf",
+   "n": 1289,
+   "made": 0.8441
+  },
+  {
+   "station": "Friedberg (Hess)",
+   "n": 6279,
+   "made": 0.8444
+  },
+  {
+   "station": "Diez",
+   "n": 567,
+   "made": 0.8448
+  },
+  {
+   "station": "Buchloe",
+   "n": 6396,
+   "made": 0.8449
+  },
+  {
+   "station": "Magdeburg-Neustadt",
+   "n": 4375,
+   "made": 0.845
+  },
+  {
+   "station": "München-Pasing",
+   "n": 10732,
+   "made": 0.8451
+  },
+  {
+   "station": "Mainz-Bischofsheim",
+   "n": 1884,
+   "made": 0.8461
+  },
+  {
+   "station": "Hildesheim Hbf",
+   "n": 4774,
+   "made": 0.8463
+  },
+  {
+   "station": "Güstrow",
+   "n": 2018,
+   "made": 0.8469
+  },
+  {
+   "station": "Rosenheim",
+   "n": 4356,
+   "made": 0.8471
+  },
+  {
+   "station": "Oberhausen-Holten",
+   "n": 1716,
+   "made": 0.8473
+  },
+  {
+   "station": "Dorsten",
+   "n": 1569,
+   "made": 0.8477
+  },
+  {
+   "station": "Erkelenz",
+   "n": 1624,
+   "made": 0.8479
+  },
+  {
+   "station": "Immendingen",
+   "n": 1584,
+   "made": 0.8479
+  },
+  {
+   "station": "Wetter (Ruhr)",
+   "n": 1448,
+   "made": 0.8481
+  },
+  {
+   "station": "Treysa",
+   "n": 883,
+   "made": 0.8482
+  },
+  {
+   "station": "Nidda",
+   "n": 946,
+   "made": 0.8488
+  },
+  {
+   "station": "München Ost",
+   "n": 3868,
+   "made": 0.849
+  },
+  {
+   "station": "Mühlacker",
+   "n": 3057,
+   "made": 0.8492
+  },
+  {
+   "station": "Wörth (Rhein)",
+   "n": 1656,
+   "made": 0.8496
+  },
+  {
+   "station": "Wanne-Eickel Hbf",
+   "n": 8608,
+   "made": 0.8499
+  },
+  {
+   "station": "Hennigsdorf (b Berlin)",
+   "n": 1437,
+   "made": 0.8504
+  },
+  {
+   "station": "Sedlitz Ost",
+   "n": 1459,
+   "made": 0.8506
+  },
+  {
+   "station": "Papenburg (Ems)",
+   "n": 410,
+   "made": 0.8512
+  },
+  {
+   "station": "Donauwörth",
+   "n": 3899,
+   "made": 0.8512
+  },
+  {
+   "station": "Hasbergen (Kr Osnabrück)",
+   "n": 519,
+   "made": 0.8516
+  },
+  {
+   "station": "Cham (Oberpf)",
+   "n": 1430,
+   "made": 0.8517
+  },
+  {
+   "station": "Stendal Hbf",
+   "n": 2773,
+   "made": 0.8518
+  },
+  {
+   "station": "Berlin Zoologischer Garten",
+   "n": 2895,
+   "made": 0.8518
+  },
+  {
+   "station": "Dresden-Neustadt",
+   "n": 7843,
+   "made": 0.8521
+  },
+  {
+   "station": "Hervest-Dorsten",
+   "n": 1023,
+   "made": 0.8524
+  },
+  {
+   "station": "Mengen",
+   "n": 895,
+   "made": 0.8525
+  },
+  {
+   "station": "Straubing",
+   "n": 1357,
+   "made": 0.8526
+  },
+  {
+   "station": "Schelklingen",
+   "n": 353,
+   "made": 0.8527
+  },
+  {
+   "station": "Kamen",
+   "n": 3441,
+   "made": 0.8535
+  },
+  {
+   "station": "Magdeburg-Buckau",
+   "n": 2806,
+   "made": 0.8542
+  },
+  {
+   "station": "Münster Zentrum Nord",
+   "n": 1696,
+   "made": 0.8544
+  },
+  {
+   "station": "Berlin-Wannsee",
+   "n": 4536,
+   "made": 0.8545
+  },
+  {
+   "station": "Germersheim",
+   "n": 495,
+   "made": 0.8545
+  },
+  {
+   "station": "Köln Süd",
+   "n": 3342,
+   "made": 0.8549
+  },
+  {
+   "station": "Buchholz (Nordheide)",
+   "n": 2316,
+   "made": 0.8554
+  },
+  {
+   "station": "Büchen",
+   "n": 1224,
+   "made": 0.8554
+  },
+  {
+   "station": "Biederitz",
+   "n": 728,
+   "made": 0.8558
+  },
+  {
+   "station": "Mosbach-Neckarelz",
+   "n": 731,
+   "made": 0.8564
+  },
+  {
+   "station": "Bad Münster am Stein",
+   "n": 3154,
+   "made": 0.8567
+  },
+  {
+   "station": "Kirchen",
+   "n": 848,
+   "made": 0.8573
+  },
+  {
+   "station": "Neustadt (Aisch) Bahnhof",
+   "n": 1320,
+   "made": 0.8576
+  },
+  {
+   "station": "Obererbach",
+   "n": 373,
+   "made": 0.8579
+  },
+  {
+   "station": "Holzwickede",
+   "n": 2895,
+   "made": 0.858
+  },
+  {
+   "station": "Goslar",
+   "n": 2519,
+   "made": 0.8583
+  },
+  {
+   "station": "Verden (Aller)",
+   "n": 2218,
+   "made": 0.8584
+  },
+  {
+   "station": "Leer (Ostfriesl)",
+   "n": 1139,
+   "made": 0.8586
+  },
+  {
+   "station": "Husum",
+   "n": 2235,
+   "made": 0.8586
+  },
+  {
+   "station": "Frankfurt (Main) Ost",
+   "n": 1705,
+   "made": 0.8592
+  },
+  {
+   "station": "Oberhausen-Sterkrade",
+   "n": 1901,
+   "made": 0.8595
+  },
+  {
+   "station": "Landshut (Bay) Hbf",
+   "n": 3384,
+   "made": 0.8599
+  },
+  {
+   "station": "Bad Rappenau",
+   "n": 422,
+   "made": 0.8602
+  },
+  {
+   "station": "Retzbach-Zellingen",
+   "n": 702,
+   "made": 0.8604
+  },
+  {
+   "station": "Ostbevern",
+   "n": 388,
+   "made": 0.8608
+  },
+  {
+   "station": "Münster-Hiltrup",
+   "n": 597,
+   "made": 0.861
+  },
+  {
+   "station": "Neukirchen (b Sulzb)",
+   "n": 679,
+   "made": 0.8616
+  },
+  {
+   "station": "Troisdorf",
+   "n": 1654,
+   "made": 0.8622
+  },
+  {
+   "station": "Rheinfelden (Baden)",
+   "n": 400,
+   "made": 0.8625
+  },
+  {
+   "station": "Elmshorn",
+   "n": 6715,
+   "made": 0.8627
+  },
+  {
+   "station": "Grafing Bahnhof",
+   "n": 1603,
+   "made": 0.8628
+  },
+  {
+   "station": "Kaufbeuren",
+   "n": 2290,
+   "made": 0.8629
+  },
+  {
+   "station": "Gau Algesheim",
+   "n": 1817,
+   "made": 0.863
+  },
+  {
+   "station": "Buxtehude",
+   "n": 1059,
+   "made": 0.8631
+  },
+  {
+   "station": "Porz (Rhein)",
+   "n": 643,
+   "made": 0.8631
+  },
+  {
+   "station": "Wattenscheid",
+   "n": 4739,
+   "made": 0.8635
+  },
+  {
+   "station": "Dortmund-Derne",
+   "n": 499,
+   "made": 0.8637
+  },
+  {
+   "station": "Pasewalk",
+   "n": 1624,
+   "made": 0.8639
+  },
+  {
+   "station": "Greifswald",
+   "n": 456,
+   "made": 0.864
+  },
+  {
+   "station": "Baden-Baden",
+   "n": 2845,
+   "made": 0.8643
+  },
+  {
+   "station": "Gifhorn",
+   "n": 1762,
+   "made": 0.8644
+  },
+  {
+   "station": "Tostedt",
+   "n": 657,
+   "made": 0.8645
+  },
+  {
+   "station": "Gunzenhausen",
+   "n": 1439,
+   "made": 0.8645
+  },
+  {
+   "station": "Bingen (Rhein) Hbf",
+   "n": 2754,
+   "made": 0.8649
+  },
+  {
+   "station": "Schwerin Mitte",
+   "n": 363,
+   "made": 0.865
+  },
+  {
+   "station": "Bad Ems",
+   "n": 682,
+   "made": 0.8651
+  },
+  {
+   "station": "Langwedel",
+   "n": 990,
+   "made": 0.8657
+  },
+  {
+   "station": "Neu-Edingen/Friedrichsfeld",
+   "n": 1194,
+   "made": 0.866
+  },
+  {
+   "station": "Kassel Hbf",
+   "n": 1001,
+   "made": 0.8661
+  },
+  {
+   "station": "Wiesloch-Walldorf",
+   "n": 1031,
+   "made": 0.8661
+  },
+  {
+   "station": "Balingen (Württ)",
+   "n": 808,
+   "made": 0.8663
+  },
+  {
+   "station": "Wolferode",
+   "n": 345,
+   "made": 0.8667
+  },
+  {
+   "station": "Lippstadt",
+   "n": 1878,
+   "made": 0.8669
+  },
+  {
+   "station": "Iserlohn",
+   "n": 1600,
+   "made": 0.8669
+  },
+  {
+   "station": "Lengerich (Westf)",
+   "n": 466,
+   "made": 0.867
+  },
+  {
+   "station": "Betzdorf (Sieg)",
+   "n": 2611,
+   "made": 0.8671
+  },
+  {
+   "station": "Berlin-Lichtenberg",
+   "n": 5344,
+   "made": 0.8675
+  },
+  {
+   "station": "Fröndenberg",
+   "n": 2908,
+   "made": 0.8676
+  },
+  {
+   "station": "Düsseldorf-Benrath",
+   "n": 765,
+   "made": 0.868
+  },
+  {
+   "station": "Berlin Ostkreuz",
+   "n": 7277,
+   "made": 0.8681
+  },
+  {
+   "station": "Winsen (Luhe)",
+   "n": 935,
+   "made": 0.8684
+  },
+  {
+   "station": "Brühl",
+   "n": 2272,
+   "made": 0.8684
+  },
+  {
+   "station": "Berlin-Charlottenburg",
+   "n": 2867,
+   "made": 0.8685
+  },
+  {
+   "station": "Rheydt Hbf",
+   "n": 4274,
+   "made": 0.8685
+  },
+  {
+   "station": "Angermünde",
+   "n": 1704,
+   "made": 0.8691
+  },
+  {
+   "station": "Dortmund-Kirchderne",
+   "n": 1017,
+   "made": 0.8692
+  },
+  {
+   "station": "Bönen",
+   "n": 659,
+   "made": 0.8695
+  },
+  {
+   "station": "Friedrichsfeld (Niederrhein)",
+   "n": 1037,
+   "made": 0.8698
+  },
+  {
+   "station": "Treuchtlingen",
+   "n": 2223,
+   "made": 0.87
+  },
+  {
+   "station": "Gütersloh Hbf",
+   "n": 3238,
+   "made": 0.87
+  },
+  {
+   "station": "Lindau-Reutin",
+   "n": 2072,
+   "made": 0.8702
+  },
+  {
+   "station": "Mittelherwigsdorf (Sachs)",
+   "n": 671,
+   "made": 0.8703
+  },
+  {
+   "station": "Merzig (Saar)",
+   "n": 1843,
+   "made": 0.8703
+  },
+  {
+   "station": "Kaufering",
+   "n": 3850,
+   "made": 0.8704
+  },
+  {
+   "station": "Wunstorf",
+   "n": 3737,
+   "made": 0.8705
+  },
+  {
+   "station": "Radldorf (Niederbay)",
+   "n": 1098,
+   "made": 0.8707
+  },
+  {
+   "station": "Reutlingen Hbf",
+   "n": 2743,
+   "made": 0.8709
+  },
+  {
+   "station": "Bonn-Bad Godesberg",
+   "n": 2525,
+   "made": 0.8713
+  },
+  {
+   "station": "Augsburg-Oberhausen",
+   "n": 3056,
+   "made": 0.8714
+  },
+  {
+   "station": "Stuttgart-Bad Cannstatt",
+   "n": 8156,
+   "made": 0.8718
+  },
+  {
+   "station": "Herborn (Dillkr)",
+   "n": 1505,
+   "made": 0.8724
+  },
+  {
+   "station": "Unna",
+   "n": 3258,
+   "made": 0.8726
+  },
+  {
+   "station": "Biblis",
+   "n": 1117,
+   "made": 0.8729
+  },
+  {
+   "station": "Lehrte",
+   "n": 4856,
+   "made": 0.8731
+  },
+  {
+   "station": "Köln-Ehrenfeld",
+   "n": 5028,
+   "made": 0.8733
+  },
+  {
+   "station": "Singen (Hohentwiel)",
+   "n": 4791,
+   "made": 0.8735
+  },
+  {
+   "station": "Rheinbrohl",
+   "n": 317,
+   "made": 0.8738
+  },
+  {
+   "station": "St. Wendel",
+   "n": 1987,
+   "made": 0.8742
+  },
+  {
+   "station": "Wittlich Hbf",
+   "n": 2441,
+   "made": 0.8746
+  },
+  {
+   "station": "Groß Umstadt Mitte",
+   "n": 774,
+   "made": 0.8747
+  },
+  {
+   "station": "Rotenburg (Wümme)",
+   "n": 1350,
+   "made": 0.8748
+  },
+  {
+   "station": "Hannover-Linden/Fischerhof",
+   "n": 4078,
+   "made": 0.8752
+  },
+  {
+   "station": "Gransee",
+   "n": 507,
+   "made": 0.8757
+  },
+  {
+   "station": "Plettenberg",
+   "n": 330,
+   "made": 0.8758
+  },
+  {
+   "station": "Geislingen (Steige)",
+   "n": 1354,
+   "made": 0.8759
+  },
+  {
+   "station": "Dülmen",
+   "n": 4083,
+   "made": 0.8761
+  },
+  {
+   "station": "Neustrelitz Hbf",
+   "n": 1691,
+   "made": 0.8764
+  },
+  {
+   "station": "Bondorf (b Herrenberg)",
+   "n": 972,
+   "made": 0.8765
+  },
+  {
+   "station": "Plattling",
+   "n": 1506,
+   "made": 0.8765
+  },
+  {
+   "station": "Osnabrück Altstadt",
+   "n": 2278,
+   "made": 0.8766
+  },
+  {
+   "station": "Schwandorf",
+   "n": 3444,
+   "made": 0.8766
+  },
+  {
+   "station": "Herne",
+   "n": 2154,
+   "made": 0.877
+  },
+  {
+   "station": "Hürth-Kalscheuren",
+   "n": 2764,
+   "made": 0.877
+  },
+  {
+   "station": "Bremen-Burg",
+   "n": 2874,
+   "made": 0.8772
+  },
+  {
+   "station": "Garmisch-Partenkirchen",
+   "n": 898,
+   "made": 0.8775
+  },
+  {
+   "station": "Berlin Friedrichstraße",
+   "n": 803,
+   "made": 0.878
+  },
+  {
+   "station": "Neubrandenburg",
+   "n": 1954,
+   "made": 0.8782
+  },
+  {
+   "station": "Darmstadt Nord",
+   "n": 2729,
+   "made": 0.8787
+  },
+  {
+   "station": "Herzberg (Harz)",
+   "n": 1584,
+   "made": 0.8788
+  },
+  {
+   "station": "Wendlingen (Neckar)",
+   "n": 1957,
+   "made": 0.8789
+  },
+  {
+   "station": "Wernshausen",
+   "n": 1387,
+   "made": 0.8789
+  },
+  {
+   "station": "Sande",
+   "n": 1257,
+   "made": 0.8791
+  },
+  {
+   "station": "Calau (Niederlausitz)",
+   "n": 1408,
+   "made": 0.8793
+  },
+  {
+   "station": "Achern",
+   "n": 1276,
+   "made": 0.8793
+  },
+  {
+   "station": "München Donnersbergerbrücke",
+   "n": 1476,
+   "made": 0.8794
+  },
+  {
+   "station": "Stadthagen",
+   "n": 1056,
+   "made": 0.8797
+  },
+  {
+   "station": "Sandersleben (Anh)",
+   "n": 665,
+   "made": 0.8797
+  },
+  {
+   "station": "Neunkirchen (Saar) Hbf",
+   "n": 4561,
+   "made": 0.8801
+  },
+  {
+   "station": "Stolberg (Rheinl) Hbf",
+   "n": 3886,
+   "made": 0.8801
+  },
+  {
+   "station": "Calbe (Saale) Ost",
+   "n": 637,
+   "made": 0.8807
+  },
+  {
+   "station": "Appenweier",
+   "n": 3444,
+   "made": 0.881
+  },
+  {
+   "station": "Pinneberg",
+   "n": 1865,
+   "made": 0.881
+  },
+  {
+   "station": "Remscheid Hbf",
+   "n": 868,
+   "made": 0.8813
+  },
+  {
+   "station": "Kiel Hbf",
+   "n": 4561,
+   "made": 0.8816
+  },
+  {
+   "station": "Radolfzell",
+   "n": 3159,
+   "made": 0.8819
+  },
+  {
+   "station": "Gießen",
+   "n": 6475,
+   "made": 0.8822
+  },
+  {
+   "station": "Ludwigsfelde",
+   "n": 2234,
+   "made": 0.8823
+  },
+  {
+   "station": "Saarbrücken Hbf",
+   "n": 6252,
+   "made": 0.8824
+  },
+  {
+   "station": "Solingen Grünewald",
+   "n": 425,
+   "made": 0.8824
+  },
+  {
+   "station": "Gensingen-Horrweiler",
+   "n": 1857,
+   "made": 0.8826
+  },
+  {
+   "station": "Bickenbach (Bergstr)",
+   "n": 997,
+   "made": 0.8826
+  },
+  {
+   "station": "Nienburg (Weser)",
+   "n": 1937,
+   "made": 0.8833
+  },
+  {
+   "station": "Schleswig",
+   "n": 1208,
+   "made": 0.8833
+  },
+  {
+   "station": "Weinheim (Bergstr) Hbf",
+   "n": 2984,
+   "made": 0.8834
+  },
+  {
+   "station": "Weiden (Oberpf)",
+   "n": 2730,
+   "made": 0.8835
+  },
+  {
+   "station": "Hof Hbf",
+   "n": 3645,
+   "made": 0.8837
+  },
+  {
+   "station": "Neupetershain",
+   "n": 396,
+   "made": 0.8838
+  },
+  {
+   "station": "Bleicherode Ost",
+   "n": 707,
+   "made": 0.884
+  },
+  {
+   "station": "Bühl (Baden)",
+   "n": 1675,
+   "made": 0.8848
+  },
+  {
+   "station": "Berlin Alexanderplatz",
+   "n": 1565,
+   "made": 0.885
+  },
+  {
+   "station": "Prien am Chiemsee",
+   "n": 1761,
+   "made": 0.8853
+  },
+  {
+   "station": "Horrem",
+   "n": 3126,
+   "made": 0.8855
+  },
+  {
+   "station": "Züssow",
+   "n": 1469,
+   "made": 0.8856
+  },
+  {
+   "station": "Magdeburg Südost",
+   "n": 561,
+   "made": 0.8859
+  },
+  {
+   "station": "Kirchenlaibach",
+   "n": 2418,
+   "made": 0.8863
+  },
+  {
+   "station": "Eutingen im Gäu",
+   "n": 1170,
+   "made": 0.8863
+  },
+  {
+   "station": "Bullay (DB)",
+   "n": 2451,
+   "made": 0.8866
+  },
+  {
+   "station": "Dillenburg",
+   "n": 1660,
+   "made": 0.8867
+  },
+  {
+   "station": "Neckarsulm",
+   "n": 2279,
+   "made": 0.8868
+  },
+  {
+   "station": "Marktredwitz",
+   "n": 2977,
+   "made": 0.8868
+  },
+  {
+   "station": "Wetzlar",
+   "n": 4055,
+   "made": 0.8868
+  },
+  {
+   "station": "Bremerhaven Hbf",
+   "n": 2638,
+   "made": 0.887
+  },
+  {
+   "station": "Mehltheuer",
+   "n": 585,
+   "made": 0.8872
+  },
+  {
+   "station": "Trier Hbf",
+   "n": 3745,
+   "made": 0.8873
+  },
+  {
+   "station": "Breitengüßbach",
+   "n": 2135,
+   "made": 0.8876
+  },
+  {
+   "station": "Neuwied",
+   "n": 1307,
+   "made": 0.8883
+  },
+  {
+   "station": "Weetzen",
+   "n": 2990,
+   "made": 0.8883
+  },
+  {
+   "station": "Bad Friedrichshall Hbf",
+   "n": 3434,
+   "made": 0.8888
+  },
+  {
+   "station": "Langenselbold",
+   "n": 1377,
+   "made": 0.8889
+  },
+  {
+   "station": "Hornberg",
+   "n": 388,
+   "made": 0.8892
+  },
+  {
+   "station": "Finnentrop",
+   "n": 370,
+   "made": 0.8892
+  },
+  {
+   "station": "Bruchsal",
+   "n": 2353,
+   "made": 0.8895
+  },
+  {
+   "station": "Coesfeld (Westf)",
+   "n": 1864,
+   "made": 0.8895
+  },
+  {
+   "station": "Günzburg",
+   "n": 2657,
+   "made": 0.8897
+  },
+  {
+   "station": "Rostock Hbf",
+   "n": 2920,
+   "made": 0.8897
+  },
+  {
+   "station": "Ludwigsburg",
+   "n": 2567,
+   "made": 0.8901
+  },
+  {
+   "station": "Kronach",
+   "n": 1092,
+   "made": 0.8901
+  },
+  {
+   "station": "Essen-Altenessen",
+   "n": 1913,
+   "made": 0.8902
+  },
+  {
+   "station": "Rottendorf",
+   "n": 1998,
+   "made": 0.8909
+  },
+  {
+   "station": "Mellendorf",
+   "n": 2393,
+   "made": 0.8909
+  },
+  {
+   "station": "Bamberg",
+   "n": 6387,
+   "made": 0.8912
+  },
+  {
+   "station": "Wilhelmshorst",
+   "n": 1242,
+   "made": 0.8913
+  },
+  {
+   "station": "Jena West",
+   "n": 582,
+   "made": 0.8918
+  },
+  {
+   "station": "Coburg",
+   "n": 2617,
+   "made": 0.8919
+  },
+  {
+   "station": "Nordhausen",
+   "n": 1464,
+   "made": 0.8921
+  },
+  {
+   "station": "Erlangen",
+   "n": 2317,
+   "made": 0.8921
+  },
+  {
+   "station": "Zwiesel (Bay)",
+   "n": 1858,
+   "made": 0.8924
+  },
+  {
+   "station": "Wismar",
+   "n": 810,
+   "made": 0.8926
+  },
+  {
+   "station": "Kirchlengern",
+   "n": 1687,
+   "made": 0.8927
+  },
+  {
+   "station": "Celle Pbf",
+   "n": 1920,
+   "made": 0.8927
+  },
+  {
+   "station": "Bad Nauheim",
+   "n": 1121,
+   "made": 0.893
+  },
+  {
+   "station": "Dallgow-Döberitz",
+   "n": 2794,
+   "made": 0.8933
+  },
+  {
+   "station": "Altenstadt (Waldnaab)",
+   "n": 1004,
+   "made": 0.8934
+  },
+  {
+   "station": "Cottbus-Sandow",
+   "n": 1079,
+   "made": 0.8934
+  },
+  {
+   "station": "Rastatt",
+   "n": 4055,
+   "made": 0.8935
+  },
+  {
+   "station": "Saulheim",
+   "n": 460,
+   "made": 0.8935
+  },
+  {
+   "station": "Homburg (Saar) Hbf",
+   "n": 4357,
+   "made": 0.8935
+  },
+  {
+   "station": "Saalfeld (Saale)",
+   "n": 2518,
+   "made": 0.8936
+  },
+  {
+   "station": "Münchberg",
+   "n": 1307,
+   "made": 0.8936
+  },
+  {
+   "station": "Konz",
+   "n": 1477,
+   "made": 0.8937
+  },
+  {
+   "station": "Biberach (Baden)",
+   "n": 1488,
+   "made": 0.8938
+  },
+  {
+   "station": "Albstadt-Ebingen",
+   "n": 462,
+   "made": 0.8939
+  },
+  {
+   "station": "Montabaur",
+   "n": 766,
+   "made": 0.8943
+  },
+  {
+   "station": "Esslingen (Neckar)",
+   "n": 5357,
+   "made": 0.8945
+  },
+  {
+   "station": "Villingen (Schwarzw)",
+   "n": 1337,
+   "made": 0.8945
+  },
+  {
+   "station": "Monsheim",
+   "n": 1490,
+   "made": 0.8946
+  },
+  {
+   "station": "Heidenheim",
+   "n": 389,
+   "made": 0.8946
+  },
+  {
+   "station": "Schwäbisch Gmünd",
+   "n": 2126,
+   "made": 0.8946
+  },
+  {
+   "station": "Überlingen",
+   "n": 505,
+   "made": 0.895
+  },
+  {
+   "station": "Baunatal-Guntershausen",
+   "n": 2329,
+   "made": 0.8961
+  },
+  {
+   "station": "Gronau (Westf)",
+   "n": 1097,
+   "made": 0.8961
+  },
+  {
+   "station": "Tornesch",
+   "n": 1023,
+   "made": 0.8964
+  },
+  {
+   "station": "Ahlen (Westf)",
+   "n": 461,
+   "made": 0.898
+  },
+  {
+   "station": "Niederlahnstein",
+   "n": 1374,
+   "made": 0.8981
+  },
+  {
+   "station": "Kirn",
+   "n": 1224,
+   "made": 0.8987
+  },
+  {
+   "station": "Bielefeld-Brackwede",
+   "n": 4080,
+   "made": 0.8988
+  },
+  {
+   "station": "Schmölln (Thür)",
+   "n": 415,
+   "made": 0.8988
+  },
+  {
+   "station": "Möckmühl",
+   "n": 1029,
+   "made": 0.8989
+  },
+  {
+   "station": "Karlsruhe-Durlach",
+   "n": 4860,
+   "made": 0.899
+  },
+  {
+   "station": "Weida",
+   "n": 386,
+   "made": 0.899
+  },
+  {
+   "station": "Nauen",
+   "n": 792,
+   "made": 0.899
+  },
+  {
+   "station": "Neustadt a Rübenberge",
+   "n": 971,
+   "made": 0.8991
+  },
+  {
+   "station": "Hersbruck (rechts Pegnitz)",
+   "n": 1478,
+   "made": 0.8992
+  },
+  {
+   "station": "Chemnitz Hbf",
+   "n": 5312,
+   "made": 0.8995
+  },
+  {
+   "station": "Goldshöfe",
+   "n": 1124,
+   "made": 0.8995
+  },
+  {
+   "station": "Immenstadt",
+   "n": 1684,
+   "made": 0.9002
+  },
+  {
+   "station": "Bad Wimpfen",
+   "n": 653,
+   "made": 0.9005
+  },
+  {
+   "station": "Laupheim West",
+   "n": 1984,
+   "made": 0.9007
+  },
+  {
+   "station": "Lingen (Ems)",
+   "n": 484,
+   "made": 0.9008
+  },
+  {
+   "station": "Aachen-Rothe Erde",
+   "n": 4126,
+   "made": 0.9009
+  },
+  {
+   "station": "Wissen (Sieg)",
+   "n": 1555,
+   "made": 0.901
+  },
+  {
+   "station": "Hergatz",
+   "n": 892,
+   "made": 0.9013
+  },
+  {
+   "station": "Anklam",
+   "n": 345,
+   "made": 0.9014
+  },
+  {
+   "station": "Roßlau (Elbe)",
+   "n": 2385,
+   "made": 0.9019
+  },
+  {
+   "station": "Marburg (Lahn)",
+   "n": 2565,
+   "made": 0.9021
+  },
+  {
+   "station": "Doberlug-Kirchhain",
+   "n": 705,
+   "made": 0.9021
+  },
+  {
+   "station": "Hagenow Land",
+   "n": 635,
+   "made": 0.9024
+  },
+  {
+   "station": "Eschhofen",
+   "n": 1755,
+   "made": 0.9026
+  },
+  {
+   "station": "Bützow",
+   "n": 1803,
+   "made": 0.9029
+  },
+  {
+   "station": "Geltendorf",
+   "n": 2859,
+   "made": 0.9031
+  },
+  {
+   "station": "Vellmar-Obervellmar",
+   "n": 1145,
+   "made": 0.9031
+  },
+  {
+   "station": "Bornheim-Sechtem",
+   "n": 1116,
+   "made": 0.9032
+  },
+  {
+   "station": "Ober Ramstadt",
+   "n": 352,
+   "made": 0.9034
+  },
+  {
+   "station": "Hameln",
+   "n": 1989,
+   "made": 0.9035
+  },
+  {
+   "station": "Coswig (b Dresden)",
+   "n": 2273,
+   "made": 0.9037
+  },
+  {
+   "station": "Hausach",
+   "n": 1696,
+   "made": 0.9039
+  },
+  {
+   "station": "Hamm-Heessen",
+   "n": 469,
+   "made": 0.9041
+  },
+  {
+   "station": "Wolkramshausen",
+   "n": 1173,
+   "made": 0.9045
+  },
+  {
+   "station": "Achim",
+   "n": 2495,
+   "made": 0.9046
+  },
+  {
+   "station": "Ebersdorf (b Coburg)",
+   "n": 996,
+   "made": 0.9046
+  },
+  {
+   "station": "Osterholz-Scharmbeck",
+   "n": 1386,
+   "made": 0.9055
+  },
+  {
+   "station": "Fröttstädt",
+   "n": 1135,
+   "made": 0.9057
+  },
+  {
+   "station": "Solingen Mitte",
+   "n": 605,
+   "made": 0.9058
+  },
+  {
+   "station": "Bad Breisig",
+   "n": 1520,
+   "made": 0.9059
+  },
+  {
+   "station": "Baunatal-Rengershausen",
+   "n": 992,
+   "made": 0.9062
+  },
+  {
+   "station": "Bad Oldesloe",
+   "n": 2926,
+   "made": 0.9067
+  },
+  {
+   "station": "Haslach",
+   "n": 744,
+   "made": 0.9073
+  },
+  {
+   "station": "Melsungen",
+   "n": 997,
+   "made": 0.9077
+  },
+  {
+   "station": "Freising",
+   "n": 3325,
+   "made": 0.9083
+  },
+  {
+   "station": "Weilerswist",
+   "n": 1232,
+   "made": 0.9083
+  },
+  {
+   "station": "Oranienburg",
+   "n": 2627,
+   "made": 0.9086
+  },
+  {
+   "station": "Sinzig (Rhein)",
+   "n": 1422,
+   "made": 0.9086
+  },
+  {
+   "station": "Eberswalde Hbf",
+   "n": 2901,
+   "made": 0.9087
+  },
+  {
+   "station": "Gaildorf West",
+   "n": 548,
+   "made": 0.9088
+  },
+  {
+   "station": "Frankfurt (Oder)",
+   "n": 3165,
+   "made": 0.909
+  },
+  {
+   "station": "Essen-Zollverein Nord",
+   "n": 407,
+   "made": 0.9091
+  },
+  {
+   "station": "Roth",
+   "n": 1763,
+   "made": 0.9092
+  },
+  {
+   "station": "Offenbach (Main) Hbf",
+   "n": 1002,
+   "made": 0.9092
+  },
+  {
+   "station": "Jüterbog",
+   "n": 1314,
+   "made": 0.9094
+  },
+  {
+   "station": "Stadtallendorf",
+   "n": 400,
+   "made": 0.91
+  },
+  {
+   "station": "Aschersleben",
+   "n": 1833,
+   "made": 0.91
+  },
+  {
+   "station": "Frankenthal Hbf",
+   "n": 1490,
+   "made": 0.9101
+  },
+  {
+   "station": "Bonn-Mehlem",
+   "n": 1059,
+   "made": 0.9103
+  },
+  {
+   "station": "Hannover Bismarckstraße",
+   "n": 5353,
+   "made": 0.9103
+  },
+  {
+   "station": "Alzey",
+   "n": 1438,
+   "made": 0.911
+  },
+  {
+   "station": "Rathenow",
+   "n": 1069,
+   "made": 0.9111
+  },
+  {
+   "station": "Bayreuth Hbf",
+   "n": 2759,
+   "made": 0.9112
+  },
+  {
+   "station": "Northeim (Han)",
+   "n": 1824,
+   "made": 0.9112
+  },
+  {
+   "station": "Schaftlach",
+   "n": 2354,
+   "made": 0.9112
+  },
+  {
+   "station": "Recklinghausen Süd",
+   "n": 2016,
+   "made": 0.9112
+  },
+  {
+   "station": "Hildesheim Ost",
+   "n": 1038,
+   "made": 0.9114
+  },
+  {
+   "station": "Werdohl",
+   "n": 328,
+   "made": 0.9116
+  },
+  {
+   "station": "Königs Wusterhausen",
+   "n": 3702,
+   "made": 0.9117
+  },
+  {
+   "station": "Ottweiler (Saar)",
+   "n": 2570,
+   "made": 0.9117
+  },
+  {
+   "station": "Armsheim",
+   "n": 2060,
+   "made": 0.9117
+  },
+  {
+   "station": "Wegeleben",
+   "n": 534,
+   "made": 0.912
+  },
+  {
+   "station": "Dillingen (Saar)",
+   "n": 2806,
+   "made": 0.912
+  },
+  {
+   "station": "Freilassing",
+   "n": 1456,
+   "made": 0.9121
+  },
+  {
+   "station": "Remscheid-Güldenwerth",
+   "n": 1038,
+   "made": 0.9123
+  },
+  {
+   "station": "Regensburg-Prüfening",
+   "n": 880,
+   "made": 0.9125
+  },
+  {
+   "station": "Magdeburg-Eichenweiler",
+   "n": 1040,
+   "made": 0.9125
+  },
+  {
+   "station": "Prisdorf",
+   "n": 962,
+   "made": 0.9127
+  },
+  {
+   "station": "Birkengrund",
+   "n": 609,
+   "made": 0.913
+  },
+  {
+   "station": "Marl-Sinsen",
+   "n": 1971,
+   "made": 0.9132
+  },
+  {
+   "station": "Delmenhorst",
+   "n": 4671,
+   "made": 0.9135
+  },
+  {
+   "station": "Bergen auf Rügen",
+   "n": 1151,
+   "made": 0.914
+  },
+  {
+   "station": "Bonn UN Campus",
+   "n": 1549,
+   "made": 0.9141
+  },
+  {
+   "station": "Beckum-Neubeckum",
+   "n": 478,
+   "made": 0.9142
+  },
+  {
+   "station": "Altena (Westf)",
+   "n": 339,
+   "made": 0.9145
+  },
+  {
+   "station": "Ahrensburg",
+   "n": 1557,
+   "made": 0.9146
+  },
+  {
+   "station": "Neustadt (Kr Marburg)",
+   "n": 446,
+   "made": 0.9148
+  },
+  {
+   "station": "Mettlach",
+   "n": 1540,
+   "made": 0.9149
+  },
+  {
+   "station": "Plochingen",
+   "n": 5353,
+   "made": 0.915
+  },
+  {
+   "station": "Horn-Bad Meinberg",
+   "n": 718,
+   "made": 0.915
+  },
+  {
+   "station": "Trier Hafenstraße",
+   "n": 1402,
+   "made": 0.9151
+  },
+  {
+   "station": "Ravensburg",
+   "n": 1440,
+   "made": 0.9153
+  },
+  {
+   "station": "Holzkirchen",
+   "n": 5446,
+   "made": 0.9154
+  },
+  {
+   "station": "Naumburg (Saale) Hbf",
+   "n": 3418,
+   "made": 0.9154
+  },
+  {
+   "station": "Maintal Ost",
+   "n": 768,
+   "made": 0.9154
+  },
+  {
+   "station": "Michelstadt",
+   "n": 593,
+   "made": 0.9157
+  },
+  {
+   "station": "Ebenhausen (Unterfr)",
+   "n": 1929,
+   "made": 0.916
+  },
+  {
+   "station": "Dortmund-Hörde",
+   "n": 3885,
+   "made": 0.9161
+  },
+  {
+   "station": "Burg Stargard (Meckl)",
+   "n": 490,
+   "made": 0.9163
+  },
+  {
+   "station": "Konstanz-Petershausen",
+   "n": 912,
+   "made": 0.9167
+  },
+  {
+   "station": "Weißenthurm",
+   "n": 793,
+   "made": 0.9168
+  },
+  {
+   "station": "Gera Süd",
+   "n": 807,
+   "made": 0.917
+  },
+  {
+   "station": "Georgensgmünd",
+   "n": 556,
+   "made": 0.9173
+  },
+  {
+   "station": "Mülheim-Kärlich",
+   "n": 1221,
+   "made": 0.9173
+  },
+  {
+   "station": "Sollstedt",
+   "n": 315,
+   "made": 0.9175
+  },
+  {
+   "station": "Golm",
+   "n": 2147,
+   "made": 0.918
+  },
+  {
+   "station": "Weddel (Braunschw)",
+   "n": 1369,
+   "made": 0.9182
+  },
+  {
+   "station": "Weilburg",
+   "n": 1115,
+   "made": 0.9184
+  },
+  {
+   "station": "Hamburg-Rahlstedt",
+   "n": 356,
+   "made": 0.9185
+  },
+  {
+   "station": "Berlin Jungfernheide",
+   "n": 2491,
+   "made": 0.9185
+  },
+  {
+   "station": "Lübeck Hbf",
+   "n": 4769,
+   "made": 0.9186
+  },
+  {
+   "station": "Niederbrechen",
+   "n": 553,
+   "made": 0.9186
+  },
+  {
+   "station": "München Harras",
+   "n": 1794,
+   "made": 0.9192
+  },
+  {
+   "station": "Schweich (DB)",
+   "n": 2691,
+   "made": 0.9194
+  },
+  {
+   "station": "Bremerhaven-Wulsdorf",
+   "n": 1242,
+   "made": 0.9195
+  },
+  {
+   "station": "Potsdam Hbf",
+   "n": 4546,
+   "made": 0.9195
+  },
+  {
+   "station": "Brachbach",
+   "n": 622,
+   "made": 0.9196
+  },
+  {
+   "station": "Neubrücke (Nahe)",
+   "n": 984,
+   "made": 0.9197
+  },
+  {
+   "station": "Falkensee",
+   "n": 1895,
+   "made": 0.9198
+  },
+  {
+   "station": "Schönebeck (Elbe)",
+   "n": 1531,
+   "made": 0.9203
+  },
+  {
+   "station": "Schwarzenbach (Saale)",
+   "n": 402,
+   "made": 0.9204
+  },
+  {
+   "station": "Holthusen",
+   "n": 427,
+   "made": 0.9204
+  },
+  {
+   "station": "Jatznick",
+   "n": 804,
+   "made": 0.9204
+  },
+  {
+   "station": "Lahr (Schwarzw)",
+   "n": 1198,
+   "made": 0.9207
+  },
+  {
+   "station": "Völklingen",
+   "n": 2248,
+   "made": 0.9208
+  },
+  {
+   "station": "Türkismühle",
+   "n": 632,
+   "made": 0.9209
+  },
+  {
+   "station": "Hoyerswerda",
+   "n": 532,
+   "made": 0.9211
+  },
+  {
+   "station": "Salzbergen",
+   "n": 1142,
+   "made": 0.9212
+  },
+  {
+   "station": "Roisdorf",
+   "n": 1131,
+   "made": 0.9213
+  },
+  {
+   "station": "Denzlingen",
+   "n": 2895,
+   "made": 0.9216
+  },
+  {
+   "station": "Oelde",
+   "n": 447,
+   "made": 0.9217
+  },
+  {
+   "station": "Neu-Ulm",
+   "n": 2793,
+   "made": 0.9219
+  },
+  {
+   "station": "Edenkoben",
+   "n": 397,
+   "made": 0.9219
+  },
+  {
+   "station": "Nörten-Hardenberg",
+   "n": 849,
+   "made": 0.9223
+  },
+  {
+   "station": "Pfalzel",
+   "n": 826,
+   "made": 0.9225
+  },
+  {
+   "station": "Flöha",
+   "n": 1668,
+   "made": 0.9227
+  },
+  {
+   "station": "Hasselbrook",
+   "n": 480,
+   "made": 0.9229
+  },
+  {
+   "station": "Bad Vilbel",
+   "n": 1156,
+   "made": 0.923
+  },
+  {
+   "station": "Potsdam-Rehbrücke",
+   "n": 1169,
+   "made": 0.923
+  },
+  {
+   "station": "Berlin Potsdamer Platz",
+   "n": 7115,
+   "made": 0.923
+  },
+  {
+   "station": "Werbig",
+   "n": 572,
+   "made": 0.9231
+  },
+  {
+   "station": "Dresden Mitte",
+   "n": 2446,
+   "made": 0.9231
+  },
+  {
+   "station": "Leinefelde",
+   "n": 1799,
+   "made": 0.9233
+  },
+  {
+   "station": "Weimar",
+   "n": 4842,
+   "made": 0.9234
+  },
+  {
+   "station": "Flughafen BER",
+   "n": 6312,
+   "made": 0.9236
+  },
+  {
+   "station": "Cottbus Hbf",
+   "n": 3835,
+   "made": 0.9236
+  },
+  {
+   "station": "Landstuhl",
+   "n": 2272,
+   "made": 0.9239
+  },
+  {
+   "station": "Seesen",
+   "n": 1462,
+   "made": 0.9241
+  },
+  {
+   "station": "Lichtenfels",
+   "n": 5073,
+   "made": 0.9245
+  },
+  {
+   "station": "Neumarkt (Oberpf)",
+   "n": 464,
+   "made": 0.9246
+  },
+  {
+   "station": "Grimmenthal",
+   "n": 2387,
+   "made": 0.9246
+  },
+  {
+   "station": "Weißenfels",
+   "n": 2812,
+   "made": 0.9246
+  },
+  {
+   "station": "Bebra",
+   "n": 2114,
+   "made": 0.9248
+  },
+  {
+   "station": "Dutenhofen (Kr Wetzlar)",
+   "n": 825,
+   "made": 0.9248
+  },
+  {
+   "station": "Meckenbeuren",
+   "n": 1038,
+   "made": 0.9249
+  },
+  {
+   "station": "Sarstedt",
+   "n": 2655,
+   "made": 0.925
+  },
+  {
+   "station": "Berlin-Lichterfelde Ost",
+   "n": 961,
+   "made": 0.9251
+  },
+  {
+   "station": "Mühlhausen (Thür)",
+   "n": 632,
+   "made": 0.9256
+  },
+  {
+   "station": "Hude",
+   "n": 4717,
+   "made": 0.9258
+  },
+  {
+   "station": "Wörrstadt",
+   "n": 526,
+   "made": 0.9259
+  },
+  {
+   "station": "Heidesheim (Rheinhess)",
+   "n": 665,
+   "made": 0.9263
+  },
+  {
+   "station": "Wiesau (Oberpf)",
+   "n": 489,
+   "made": 0.9264
+  },
+  {
+   "station": "Jena-Göschwitz",
+   "n": 5000,
+   "made": 0.9264
+  },
+  {
+   "station": "Müllheim im Markgräflerland",
+   "n": 2385,
+   "made": 0.9266
+  },
+  {
+   "station": "Langenau (Württ)",
+   "n": 561,
+   "made": 0.9269
+  },
+  {
+   "station": "Augsburg Haunstetterstraße",
+   "n": 3767,
+   "made": 0.927
+  },
+  {
+   "station": "Berlin-Hohenschönhausen",
+   "n": 1685,
+   "made": 0.927
+  },
+  {
+   "station": "Darmstadt Süd",
+   "n": 426,
+   "made": 0.9272
+  },
+  {
+   "station": "Kruft",
+   "n": 498,
+   "made": 0.9277
+  },
+  {
+   "station": "Nieder Olm",
+   "n": 554,
+   "made": 0.9278
+  },
+  {
+   "station": "Würzburg Süd",
+   "n": 431,
+   "made": 0.9281
+  },
+  {
+   "station": "Löwenberg (Mark)",
+   "n": 1730,
+   "made": 0.9283
+  },
+  {
+   "station": "Emmendingen",
+   "n": 937,
+   "made": 0.9285
+  },
+  {
+   "station": "Bodenfelde",
+   "n": 910,
+   "made": 0.9286
+  },
+  {
+   "station": "Brück (Mark)",
+   "n": 309,
+   "made": 0.9288
+  },
+  {
+   "station": "Fallersleben",
+   "n": 913,
+   "made": 0.9288
+  },
+  {
+   "station": "Porta Westfalica",
+   "n": 1252,
+   "made": 0.9289
+  },
+  {
+   "station": "Neudietendorf",
+   "n": 5934,
+   "made": 0.9289
+  },
+  {
+   "station": "Lübbenau (Spreewald)",
+   "n": 1084,
+   "made": 0.929
+  },
+  {
+   "station": "Linz (Rhein)",
+   "n": 370,
+   "made": 0.9297
+  },
+  {
+   "station": "Zella-Mehlis",
+   "n": 1040,
+   "made": 0.9298
+  },
+  {
+   "station": "Kahl (Main)",
+   "n": 2166,
+   "made": 0.9298
+  },
+  {
+   "station": "Falkenberg (Elster)",
+   "n": 2098,
+   "made": 0.9299
+  },
+  {
+   "station": "Stralsund Hbf",
+   "n": 2713,
+   "made": 0.93
+  },
+  {
+   "station": "Bassum",
+   "n": 1179,
+   "made": 0.9304
+  },
+  {
+   "station": "Gemünden (Main)",
+   "n": 1953,
+   "made": 0.9304
+  },
+  {
+   "station": "Zapfendorf",
+   "n": 317,
+   "made": 0.9306
+  },
+  {
+   "station": "Wustermark",
+   "n": 1498,
+   "made": 0.9306
+  },
+  {
+   "station": "Borsdorf (Sachs)",
+   "n": 1823,
+   "made": 0.9309
+  },
+  {
+   "station": "Mayen Ost",
+   "n": 435,
+   "made": 0.931
+  },
+  {
+   "station": "Treis-Karden",
+   "n": 1376,
+   "made": 0.931
+  },
+  {
+   "station": "Remscheid-Lennep",
+   "n": 363,
+   "made": 0.9311
+  },
+  {
+   "station": "Falkenstein (Vogtl)",
+   "n": 1204,
+   "made": 0.9311
+  },
+  {
+   "station": "Bremen-Mahndorf",
+   "n": 2318,
+   "made": 0.9314
+  },
+  {
+   "station": "St. Ingbert",
+   "n": 3192,
+   "made": 0.9314
+  },
+  {
+   "station": "Hechingen",
+   "n": 1197,
+   "made": 0.9315
+  },
+  {
+   "station": "Hannover-Nordstadt",
+   "n": 3854,
+   "made": 0.9318
+  },
+  {
+   "station": "Freudenstadt Hbf",
+   "n": 1003,
+   "made": 0.9322
+  },
+  {
+   "station": "Lutherstadt Eisleben",
+   "n": 623,
+   "made": 0.9326
+  },
+  {
+   "station": "Melsungen-Röhrenfurth",
+   "n": 342,
+   "made": 0.9327
+  },
+  {
+   "station": "Herbertingen",
+   "n": 669,
+   "made": 0.9327
+  },
+  {
+   "station": "Gäufelden",
+   "n": 357,
+   "made": 0.9328
+  },
+  {
+   "station": "Rückersdorf (Mittelfr)",
+   "n": 357,
+   "made": 0.9328
+  },
+  {
+   "station": "Mering",
+   "n": 3039,
+   "made": 0.9329
+  },
+  {
+   "station": "Bad Harzburg",
+   "n": 1046,
+   "made": 0.9331
+  },
+  {
+   "station": "Detmold",
+   "n": 839,
+   "made": 0.9333
+  },
+  {
+   "station": "Mindelheim",
+   "n": 1514,
+   "made": 0.9339
+  },
+  {
+   "station": "Bad Sulza",
+   "n": 953,
+   "made": 0.9339
+  },
+  {
+   "station": "Fürstenwalde (Spree)",
+   "n": 2304,
+   "made": 0.934
+  },
+  {
+   "station": "Dortmund Signal Iduna Park",
+   "n": 3244,
+   "made": 0.934
+  },
+  {
+   "station": "Seligenstadt (Hess)",
+   "n": 354,
+   "made": 0.935
+  },
+  {
+   "station": "Schallstadt",
+   "n": 385,
+   "made": 0.9351
+  },
+  {
+   "station": "Höchst (Odenw)",
+   "n": 494,
+   "made": 0.9352
+  },
+  {
+   "station": "Bernau (b Berlin)",
+   "n": 1538,
+   "made": 0.9356
+  },
+  {
+   "station": "Priestewitz",
+   "n": 2020,
+   "made": 0.9356
+  },
+  {
+   "station": "Hamburg-Tonndorf",
+   "n": 391,
+   "made": 0.9361
+  },
+  {
+   "station": "Staffel",
+   "n": 705,
+   "made": 0.9362
+  },
+  {
+   "station": "Parsberg",
+   "n": 942,
+   "made": 0.9363
+  },
+  {
+   "station": "Mendig",
+   "n": 471,
+   "made": 0.9363
+  },
+  {
+   "station": "Werder (Havel)",
+   "n": 1648,
+   "made": 0.9363
+  },
+  {
+   "station": "Heilbad Heiligenstadt",
+   "n": 866,
+   "made": 0.9365
+  },
+  {
+   "station": "Butzbach",
+   "n": 551,
+   "made": 0.9365
+  },
+  {
+   "station": "Wernigerode Hbf",
+   "n": 520,
+   "made": 0.9365
+  },
+  {
+   "station": "Ruppertsgrün",
+   "n": 347,
+   "made": 0.9366
+  },
+  {
+   "station": "Meiningen",
+   "n": 1057,
+   "made": 0.9366
+  },
+  {
+   "station": "Diez Ost",
+   "n": 444,
+   "made": 0.9369
+  },
+  {
+   "station": "Stadtroda",
+   "n": 892,
+   "made": 0.9372
+  },
+  {
+   "station": "Rheda-Wiedenbrück",
+   "n": 1498,
+   "made": 0.9372
+  },
+  {
+   "station": "Niederwiesa",
+   "n": 3525,
+   "made": 0.9373
+  },
+  {
+   "station": "Lünen Hbf",
+   "n": 783,
+   "made": 0.9374
+  },
+  {
+   "station": "Zeitz",
+   "n": 1472,
+   "made": 0.9375
+  },
+  {
+   "station": "Karlstadt (Main)",
+   "n": 1217,
+   "made": 0.9376
+  },
+  {
+   "station": "Rudolstadt (Thür)",
+   "n": 903,
+   "made": 0.938
+  },
+  {
+   "station": "Bad Kleinen",
+   "n": 2259,
+   "made": 0.938
+  },
+  {
+   "station": "Plauen (Vogtl) ob Bf",
+   "n": 1990,
+   "made": 0.9382
+  },
+  {
+   "station": "Essen-Bergeborbeck",
+   "n": 340,
+   "made": 0.9382
+  },
+  {
+   "station": "Quint",
+   "n": 770,
+   "made": 0.939
+  },
+  {
+   "station": "Köln West",
+   "n": 2445,
+   "made": 0.9391
+  },
+  {
+   "station": "Jena Paradies",
+   "n": 739,
+   "made": 0.9391
+  },
+  {
+   "station": "Saarlouis Hbf",
+   "n": 1944,
+   "made": 0.9393
+  },
+  {
+   "station": "Pritzwalk",
+   "n": 363,
+   "made": 0.9394
+  },
+  {
+   "station": "Moosburg",
+   "n": 2483,
+   "made": 0.9396
+  },
+  {
+   "station": "Lübben (Spreewald)",
+   "n": 1813,
+   "made": 0.9399
+  },
+  {
+   "station": "Öhringen Hbf",
+   "n": 1486,
+   "made": 0.9401
+  },
+  {
+   "station": "Berlin-Schöneweide",
+   "n": 1843,
+   "made": 0.9403
+  },
+  {
+   "station": "Albig",
+   "n": 1139,
+   "made": 0.9403
+  },
+  {
+   "station": "Weinsberg",
+   "n": 857,
+   "made": 0.9405
+  },
+  {
+   "station": "Kobern-Gondorf",
+   "n": 977,
+   "made": 0.9406
+  },
+  {
+   "station": "Erkner",
+   "n": 674,
+   "made": 0.9407
+  },
+  {
+   "station": "Scheidt (Saar)",
+   "n": 559,
+   "made": 0.941
+  },
+  {
+   "station": "Guxhagen",
+   "n": 1513,
+   "made": 0.9412
+  },
+  {
+   "station": "Leipzig-Paunsdorf",
+   "n": 465,
+   "made": 0.9419
+  },
+  {
+   "station": "Giengen (Brenz)",
+   "n": 517,
+   "made": 0.942
+  },
+  {
+   "station": "Neuenmarkt-Wirsberg",
+   "n": 2364,
+   "made": 0.942
+  },
+  {
+   "station": "Hörstel",
+   "n": 468,
+   "made": 0.9423
+  },
+  {
+   "station": "Eichenberg",
+   "n": 2715,
+   "made": 0.9429
+  },
+  {
+   "station": "Lauf (rechts Pegnitz)",
+   "n": 545,
+   "made": 0.9431
+  },
+  {
+   "station": "Cölbe",
+   "n": 1201,
+   "made": 0.9434
+  },
+  {
+   "station": "Hochstadt-Marktzeuln",
+   "n": 2909,
+   "made": 0.944
+  },
+  {
+   "station": "Bad Kösen",
+   "n": 2303,
+   "made": 0.944
+  },
+  {
+   "station": "Weinböhla Hp",
+   "n": 859,
+   "made": 0.9441
+  },
+  {
+   "station": "Winnweiler",
+   "n": 465,
+   "made": 0.9441
+  },
+  {
+   "station": "Essen-Dellwig",
+   "n": 358,
+   "made": 0.9441
+  },
+  {
+   "station": "Bremen-Walle",
+   "n": 1293,
+   "made": 0.9443
+  },
+  {
+   "station": "Augsburg-Hochzoll",
+   "n": 4824,
+   "made": 0.9444
+  },
+  {
+   "station": "Bad Neustadt (Saale)",
+   "n": 432,
+   "made": 0.9444
+  },
+  {
+   "station": "Nassau (Lahn)",
+   "n": 686,
+   "made": 0.9446
+  },
+  {
+   "station": "Dörfles-Esbach",
+   "n": 632,
+   "made": 0.9446
+  },
+  {
+   "station": "Flensburg",
+   "n": 1003,
+   "made": 0.9452
+  },
+  {
+   "station": "Borkheide",
+   "n": 310,
+   "made": 0.9452
+  },
+  {
+   "station": "Wilferdingen-Singen",
+   "n": 916,
+   "made": 0.9454
+  },
+  {
+   "station": "Dettingen (Main)",
+   "n": 312,
+   "made": 0.9455
+  },
+  {
+   "station": "Bad Sobernheim",
+   "n": 1784,
+   "made": 0.9456
+  },
+  {
+   "station": "Augsburg Morellstraße",
+   "n": 497,
+   "made": 0.9457
+  },
+  {
+   "station": "Illertissen",
+   "n": 1037,
+   "made": 0.946
+  },
+  {
+   "station": "Hirschaid",
+   "n": 543,
+   "made": 0.9466
+  },
+  {
+   "station": "Knöringen-Essingen",
+   "n": 377,
+   "made": 0.9469
+  },
+  {
+   "station": "Biessenhofen",
+   "n": 1605,
+   "made": 0.947
+  },
+  {
+   "station": "Kressbronn",
+   "n": 473,
+   "made": 0.9471
+  },
+  {
+   "station": "Trier-Euren",
+   "n": 399,
+   "made": 0.9474
+  },
+  {
+   "station": "Bremen-Vegesack",
+   "n": 418,
+   "made": 0.9474
+  },
+  {
+   "station": "St Egidien",
+   "n": 894,
+   "made": 0.9474
+  },
+  {
+   "station": "Dresden-Klotzsche",
+   "n": 3757,
+   "made": 0.9476
+  },
+  {
+   "station": "Luckenwalde",
+   "n": 959,
+   "made": 0.9479
+  },
+  {
+   "station": "Leipzig-Engelsdorf",
+   "n": 810,
+   "made": 0.9481
+  },
+  {
+   "station": "Freiberg (Sachs)",
+   "n": 2192,
+   "made": 0.9484
+  },
+  {
+   "station": "Kirchweyhe",
+   "n": 1667,
+   "made": 0.9484
+  },
+  {
+   "station": "Schemmerberg",
+   "n": 331,
+   "made": 0.9486
+  },
+  {
+   "station": "Könnern",
+   "n": 645,
+   "made": 0.9488
+  },
+  {
+   "station": "Neusäß",
+   "n": 372,
+   "made": 0.9489
+  },
+  {
+   "station": "Meerane",
+   "n": 415,
+   "made": 0.9494
+  },
+  {
+   "station": "Kassel-Oberzwehren",
+   "n": 534,
+   "made": 0.9494
+  },
+  {
+   "station": "Kissing",
+   "n": 2980,
+   "made": 0.9497
+  },
+  {
+   "station": "Ringsheim/Europa-Park",
+   "n": 418,
+   "made": 0.9498
+  },
+  {
+   "station": "Elstal",
+   "n": 559,
+   "made": 0.9499
+  },
+  {
+   "station": "Selb-Plößberg",
+   "n": 620,
+   "made": 0.95
+  },
+  {
+   "station": "Augsburg Messe",
+   "n": 300,
+   "made": 0.95
+  },
+  {
+   "station": "Neunkirchen a Sand",
+   "n": 1632,
+   "made": 0.9504
+  },
+  {
+   "station": "Berlin-Staaken",
+   "n": 1719,
+   "made": 0.9511
+  },
+  {
+   "station": "Rotenburg an der Fulda",
+   "n": 556,
+   "made": 0.9514
+  },
+  {
+   "station": "Zwickau (Sachs) Hbf",
+   "n": 2809,
+   "made": 0.9516
+  },
+  {
+   "station": "Saarburg (Bz Trier)",
+   "n": 1600,
+   "made": 0.9519
+  },
+  {
+   "station": "Kottenheim",
+   "n": 460,
+   "made": 0.9522
+  },
+  {
+   "station": "Staudernheim",
+   "n": 963,
+   "made": 0.9522
+  },
+  {
+   "station": "Obertraubling",
+   "n": 544,
+   "made": 0.9522
+  },
+  {
+   "station": "Spaichingen",
+   "n": 650,
+   "made": 0.9523
+  },
+  {
+   "station": "Elsterwerda-Biehla",
+   "n": 1202,
+   "made": 0.9526
+  },
+  {
+   "station": "Hemsbach",
+   "n": 443,
+   "made": 0.9526
+  },
+  {
+   "station": "Maikammer-Kirrweiler",
+   "n": 381,
+   "made": 0.9528
+  },
+  {
+   "station": "Lietzow (Rügen)",
+   "n": 1401,
+   "made": 0.9529
+  },
+  {
+   "station": "Blaubeuren",
+   "n": 406,
+   "made": 0.9532
+  },
+  {
+   "station": "Edesheim (Pfalz)",
+   "n": 342,
+   "made": 0.9532
+  },
+  {
+   "station": "Brake (b Bielefeld)",
+   "n": 557,
+   "made": 0.9533
+  },
+  {
+   "station": "Thür",
+   "n": 473,
+   "made": 0.9535
+  },
+  {
+   "station": "Haiger",
+   "n": 1358,
+   "made": 0.9536
+  },
+  {
+   "station": "Hückelhoven-Baal",
+   "n": 582,
+   "made": 0.9536
+  },
+  {
+   "station": "Kiel-Hassee CITTI-PARK",
+   "n": 761,
+   "made": 0.954
+  },
+  {
+   "station": "Hofheim (Ried)",
+   "n": 1417,
+   "made": 0.9541
+  },
+  {
+   "station": "Tiengen (Hochrhein)",
+   "n": 370,
+   "made": 0.9541
+  },
+  {
+   "station": "Arnstadt Hbf",
+   "n": 2126,
+   "made": 0.9544
+  },
+  {
+   "station": "Langenhagen Pferdemarkt",
+   "n": 987,
+   "made": 0.9544
+  },
+  {
+   "station": "Oberkotzau",
+   "n": 4308,
+   "made": 0.9547
+  },
+  {
+   "station": "Gengenbach",
+   "n": 818,
+   "made": 0.9548
+  },
+  {
+   "station": "Körle",
+   "n": 621,
+   "made": 0.9549
+  },
+  {
+   "station": "Ibbenbüren",
+   "n": 735,
+   "made": 0.9551
+  },
+  {
+   "station": "Nordendorf",
+   "n": 410,
+   "made": 0.9561
+  },
+  {
+   "station": "Salzgitter-Ringelheim",
+   "n": 1661,
+   "made": 0.9561
+  },
+  {
+   "station": "Röblingen am See",
+   "n": 367,
+   "made": 0.9564
+  },
+  {
+   "station": "Löbau (Sachs)",
+   "n": 1156,
+   "made": 0.9567
+  },
+  {
+   "station": "Hann Münden",
+   "n": 993,
+   "made": 0.9567
+  },
+  {
+   "station": "Bischofswerda",
+   "n": 2518,
+   "made": 0.9571
+  },
+  {
+   "station": "Saarbrücken Ost",
+   "n": 819,
+   "made": 0.9573
+  },
+  {
+   "station": "Großauheim (Kr Hanau)",
+   "n": 894,
+   "made": 0.9575
+  },
+  {
+   "station": "Höxter-Ottbergen",
+   "n": 1247,
+   "made": 0.9575
+  },
+  {
+   "station": "Weischlitz",
+   "n": 307,
+   "made": 0.9577
+  },
+  {
+   "station": "Glauchau (Sachs)",
+   "n": 2853,
+   "made": 0.9583
+  },
+  {
+   "station": "Heppenheim (Bergstr)",
+   "n": 1482,
+   "made": 0.9588
+  },
+  {
+   "station": "Orlamünde",
+   "n": 649,
+   "made": 0.9599
+  },
+  {
+   "station": "Schweinfurt Hbf",
+   "n": 3986,
+   "made": 0.9601
+  },
+  {
+   "station": "Bad Schwartau",
+   "n": 2004,
+   "made": 0.9601
+  },
+  {
+   "station": "Bremen-Oslebshausen",
+   "n": 1594,
+   "made": 0.9605
+  },
+  {
+   "station": "Neckarsulm Nord",
+   "n": 331,
+   "made": 0.9607
+  },
+  {
+   "station": "Heitersheim",
+   "n": 485,
+   "made": 0.9608
+  },
+  {
+   "station": "Jocketa",
+   "n": 490,
+   "made": 0.9612
+  },
+  {
+   "station": "Mertingen Bahnhof",
+   "n": 1087,
+   "made": 0.9614
+  },
+  {
+   "station": "Jößnitz",
+   "n": 626,
+   "made": 0.9617
+  },
+  {
+   "station": "Rendsburg",
+   "n": 1260,
+   "made": 0.9619
+  },
+  {
+   "station": "Vienenburg",
+   "n": 2866,
+   "made": 0.9623
+  },
+  {
+   "station": "Rohrbach (Saar)",
+   "n": 746,
+   "made": 0.9625
+  },
+  {
+   "station": "Potsdam Park Sanssouci",
+   "n": 1498,
+   "made": 0.9626
+  },
+  {
+   "station": "Siegelsdorf",
+   "n": 1234,
+   "made": 0.9627
+  },
+  {
+   "station": "Vieselbach",
+   "n": 513,
+   "made": 0.963
+  },
+  {
+   "station": "Trier Süd",
+   "n": 1251,
+   "made": 0.9632
+  },
+  {
+   "station": "Mering-St Afra",
+   "n": 300,
+   "made": 0.9633
+  },
+  {
+   "station": "Bobingen",
+   "n": 2299,
+   "made": 0.9635
+  },
+  {
+   "station": "Willsbach",
+   "n": 447,
+   "made": 0.9642
+  },
+  {
+   "station": "Brebach",
+   "n": 1038,
+   "made": 0.9644
+  },
+  {
+   "station": "Plaue (Thür)",
+   "n": 1435,
+   "made": 0.9645
+  },
+  {
+   "station": "Munderkingen",
+   "n": 378,
+   "made": 0.9656
+  },
+  {
+   "station": "Rothenstein (Saale)",
+   "n": 408,
+   "made": 0.9657
+  },
+  {
+   "station": "Grünstadt",
+   "n": 380,
+   "made": 0.9658
+  },
+  {
+   "station": "Oker",
+   "n": 1302,
+   "made": 0.9662
+  },
+  {
+   "station": "Silberhausen",
+   "n": 355,
+   "made": 0.9662
+  },
+  {
+   "station": "Thalfingen (b Ulm)",
+   "n": 414,
+   "made": 0.9662
+  },
+  {
+   "station": "Baalberge",
+   "n": 829,
+   "made": 0.9662
+  },
+  {
+   "station": "Wemmetsweiler Rathaus",
+   "n": 326,
+   "made": 0.9663
+  },
+  {
+   "station": "Arnsdorf (b Dresden)",
+   "n": 1535,
+   "made": 0.9668
+  },
+  {
+   "station": "Münnerstadt",
+   "n": 487,
+   "made": 0.9671
+  },
+  {
+   "station": "Hohenstein-Ernstthal",
+   "n": 1157,
+   "made": 0.9672
+  },
+  {
+   "station": "Eggmühl",
+   "n": 584,
+   "made": 0.9675
+  },
+  {
+   "station": "Kaulsdorf (Saale)",
+   "n": 400,
+   "made": 0.9675
+  },
+  {
+   "station": "Gennweiler",
+   "n": 1247,
+   "made": 0.9679
+  },
+  {
+   "station": "Merseburg Hbf",
+   "n": 1158,
+   "made": 0.968
+  },
+  {
+   "station": "Durmersheim Nord",
+   "n": 444,
+   "made": 0.9685
+  },
+  {
+   "station": "Bretten",
+   "n": 543,
+   "made": 0.9687
+  },
+  {
+   "station": "Gotha Ost",
+   "n": 482,
+   "made": 0.9689
+  },
+  {
+   "station": "Priort",
+   "n": 744,
+   "made": 0.9691
+  },
+  {
+   "station": "Heidenheim-Schnaitheim",
+   "n": 455,
+   "made": 0.9692
+  },
+  {
+   "station": "Karthaus",
+   "n": 988,
+   "made": 0.9696
+  },
+  {
+   "station": "Bautzen",
+   "n": 960,
+   "made": 0.9708
+  },
+  {
+   "station": "Glauburg-Stockheim",
+   "n": 891,
+   "made": 0.9708
+  },
+  {
+   "station": "Weinsberg West",
+   "n": 345,
+   "made": 0.971
+  },
+  {
+   "station": "Salzgitter-Lebenstedt",
+   "n": 726,
+   "made": 0.9711
+  },
+  {
+   "station": "Düsseldorf-Gerresheim",
+   "n": 315,
+   "made": 0.9714
+  },
+  {
+   "station": "Greußen",
+   "n": 316,
+   "made": 0.9715
+  },
+  {
+   "station": "Gessertshausen",
+   "n": 316,
+   "made": 0.9715
+  },
+  {
+   "station": "Friedrichsdorf (Taunus)",
+   "n": 563,
+   "made": 0.9716
+  },
+  {
+   "station": "Ergoldsbach",
+   "n": 432,
+   "made": 0.9722
+  },
+  {
+   "station": "Kulmbach",
+   "n": 983,
+   "made": 0.9725
+  },
+  {
+   "station": "Trier-Zewen",
+   "n": 1130,
+   "made": 0.9726
+  },
+  {
+   "station": "Potsdam Charlottenhof",
+   "n": 812,
+   "made": 0.9729
+  },
+  {
+   "station": "Döbeln Hbf",
+   "n": 750,
+   "made": 0.9733
+  },
+  {
+   "station": "Owschlag",
+   "n": 608,
+   "made": 0.9737
+  },
+  {
+   "station": "Kreuz Konz",
+   "n": 919,
+   "made": 0.9739
+  },
+  {
+   "station": "Reichenbach (Vogtl) ob Bf",
+   "n": 1427,
+   "made": 0.9741
+  },
+  {
+   "station": "Herlasgrün",
+   "n": 1087,
+   "made": 0.9742
+  },
+  {
+   "station": "Wiltingen (Saar)",
+   "n": 819,
+   "made": 0.9756
+  },
+  {
+   "station": "Melle",
+   "n": 785,
+   "made": 0.9758
+  },
+  {
+   "station": "Ebensfeld",
+   "n": 581,
+   "made": 0.9759
+  },
+  {
+   "station": "Kanzem",
+   "n": 875,
+   "made": 0.976
+  },
+  {
+   "station": "Haßfurt",
+   "n": 1423,
+   "made": 0.9761
+  },
+  {
+   "station": "Küps",
+   "n": 633,
+   "made": 0.9763
+  },
+  {
+   "station": "Kleinblittersdorf",
+   "n": 381,
+   "made": 0.9764
+  },
+  {
+   "station": "Gundelfingen",
+   "n": 616,
+   "made": 0.9773
+  },
+  {
+   "station": "Großenhain Cottb Bf",
+   "n": 441,
+   "made": 0.9773
+  },
+  {
+   "station": "Neustadt (Orla)",
+   "n": 417,
+   "made": 0.9784
+  },
+  {
+   "station": "Großkrotzenburg",
+   "n": 603,
+   "made": 0.9784
+  },
+  {
+   "station": "Kodersdorf",
+   "n": 426,
+   "made": 0.9789
+  },
+  {
+   "station": "Gera-Zwötzen",
+   "n": 1188,
+   "made": 0.979
+  },
+  {
+   "station": "Diedorf (Schwab)",
+   "n": 716,
+   "made": 0.9791
+  },
+  {
+   "station": "Riegel-Malterdingen",
+   "n": 487,
+   "made": 0.9795
+  },
+  {
+   "station": "Burgstädt",
+   "n": 1079,
+   "made": 0.9805
+  },
+  {
+   "station": "Beratzhausen",
+   "n": 310,
+   "made": 0.9806
+  },
+  {
+   "station": "Glauchau-Schönbörnchen",
+   "n": 888,
+   "made": 0.9809
+  },
+  {
+   "station": "Bad Staffelstein",
+   "n": 2099,
+   "made": 0.9814
+  },
+  {
+   "station": "Neugersdorf",
+   "n": 484,
+   "made": 0.9814
+  },
+  {
+   "station": "Hallstadt (b Bamberg)",
+   "n": 620,
+   "made": 0.9823
+  },
+  {
+   "station": "Inningen",
+   "n": 747,
+   "made": 0.9826
+  },
+  {
+   "station": "Erfurt-Bischleben",
+   "n": 1471,
+   "made": 0.983
+  },
+  {
+   "station": "Kahla (Thür)",
+   "n": 1475,
+   "made": 0.9831
+  },
+  {
+   "station": "Parchim",
+   "n": 535,
+   "made": 0.9832
+  },
+  {
+   "station": "Marquardt",
+   "n": 490,
+   "made": 0.9837
+  },
+  {
+   "station": "Schoden-Ockfen",
+   "n": 861,
+   "made": 0.9837
+  },
+  {
+   "station": "Maxhütte-Haidhof",
+   "n": 615,
+   "made": 0.9837
+  },
+  {
+   "station": "Illingen (Saar)",
+   "n": 1127,
+   "made": 0.984
+  },
+  {
+   "station": "Regenstauf",
+   "n": 626,
+   "made": 0.984
+  },
+  {
+   "station": "Martensdorf",
+   "n": 627,
+   "made": 0.9841
+  },
+  {
+   "station": "Seybothenreuth",
+   "n": 571,
+   "made": 0.9842
+  },
+  {
+   "station": "Schwabmünchen",
+   "n": 451,
+   "made": 0.9845
+  },
+  {
+   "station": "Stralsund-Grünhufe",
+   "n": 608,
+   "made": 0.9852
+  },
+  {
+   "station": "Kenzingen",
+   "n": 557,
+   "made": 0.9856
+  },
+  {
+   "station": "Grub am Forst",
+   "n": 354,
+   "made": 0.9859
+  },
+  {
+   "station": "Dresden Industriegelände",
+   "n": 1074,
+   "made": 0.986
+  },
+  {
+   "station": "Sierksdorf",
+   "n": 587,
+   "made": 0.9864
+  },
+  {
+   "station": "Steinen",
+   "n": 715,
+   "made": 0.9874
+  },
+  {
+   "station": "Bexbach",
+   "n": 1056,
+   "made": 0.9877
+  },
+  {
+   "station": "Rehfelde",
+   "n": 497,
+   "made": 0.9879
+  },
+  {
+   "station": "Radeberg",
+   "n": 343,
+   "made": 0.9883
+  },
+  {
+   "station": "Jübek",
+   "n": 612,
+   "made": 0.9886
+  },
+  {
+   "station": "Herbolzheim (Breisgau)",
+   "n": 447,
+   "made": 0.9888
+  },
+  {
+   "station": "Rottenbach",
+   "n": 952,
+   "made": 0.9895
+  },
+  {
+   "station": "Orschweier",
+   "n": 385,
+   "made": 0.9896
+  },
+  {
+   "station": "Meschede",
+   "n": 411,
+   "made": 0.9903
+  },
+  {
+   "station": "Wünschendorf (Elster)",
+   "n": 411,
+   "made": 0.9903
+  },
+  {
+   "station": "Freital-Potschappel",
+   "n": 338,
+   "made": 0.9911
+  },
+  {
+   "station": "Camburg (Saale)",
+   "n": 457,
+   "made": 0.9912
+  },
+  {
+   "station": "Chemnitz-Hilbersdorf",
+   "n": 568,
+   "made": 0.993
+  },
+  {
+   "station": "Küstrin-Kietz",
+   "n": 329,
+   "made": 0.9939
+  },
+  {
+   "station": "Poppenhausen",
+   "n": 864,
+   "made": 0.9942
+  },
+  {
+   "station": "Tharandt",
+   "n": 614,
+   "made": 0.9951
+  },
+  {
+   "station": "Menden (Sauerland)",
+   "n": 339,
+   "made": 0.9971
+  },
+  {
+   "station": "Osterweddingen",
+   "n": 449,
+   "made": 0.9978
+  },
+  {
+   "station": "Probstzella",
+   "n": 382,
+   "made": 1.0
+  }
+ ]
+}
