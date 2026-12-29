@@ -1,6 +1,6 @@
 -- One row per train stop, cleaned. Input view: raw (monthly files of piebro/deutsche-bahn-data).
 -- Rows that only exist in the change data have no reliable plan, so they are left out.
-CREATE OR REPLACE TABLE stops AS
+CREATE OR REPLACE TABLE all_stops AS
 WITH typed AS (
   SELECT id, eva, station_name AS station, 
          regexp_extract(id, '^(.*)-\d+$', 1) AS ride,   -- keeps the date: train_line_ride_id alone repeats every day
@@ -14,12 +14,18 @@ WITH typed AS (
   FROM raw
   WHERE COALESCE(has_plan_record, TRUE) AND NOT COALESCE(is_additional_stop, FALSE)
     AND NOT COALESCE(is_replacement_train, FALSE)
-    AND train_type IS NOT NULL AND train_type NOT IN ('S', 'U', 'Bus', 'BUS', 'STR', 'SEV')
+    AND train_type IS NOT NULL AND train_type NOT IN ('U', 'Bus', 'BUS', 'STR', 'SEV')
 )
-SELECT * FROM typed
+SELECT *, CASE WHEN type = 'S' THEN 'S' WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','EST','EUR','THA','WB') THEN 'L' ELSE 'R' END AS kind,
+       CASE WHEN type = 'S' THEN 'S' || COALESCE(regexp_replace(line, '^S ?', ''), '')          -- the name on the display: S8, RE6, ICE
+            WHEN type IN ('ICE','IC','EC','ECE','NJ','FLX','TGV','RJ','RJX','EN','D','EST','EUR','THA','WB') OR line IS NULL OR line = '' THEN type
+            WHEN regexp_matches(line, '^[A-Za-z]') THEN replace(line, ' ', '') ELSE type || line END AS name
+FROM typed
 WHERE COALESCE(date_diff('minute', arr_plan, arr_real), 0) BETWEEN -10 AND 600
   AND COALESCE(date_diff('minute', dep_plan, dep_real), 0) BETWEEN -10 AND 600
 QUALIFY row_number() OVER (PARTITION BY id ORDER BY COALESCE(dep_real, arr_real) DESC) = 1;
+
+CREATE OR REPLACE VIEW stops AS SELECT * FROM all_stops WHERE type <> 'S';   -- the game and the model use trains without S-Bahn
 
 -- The dataset fills a missing real time with the planned time. When the collector was down, a whole hour
 -- therefore looks perfectly punctual. Such hours (or hours with far too few trains) are not used.

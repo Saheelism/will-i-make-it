@@ -18,7 +18,7 @@ WITH arr AS (
   FROM arr, n WHERE hash(arr.id) % 1000000 < 1000000.0 * getvariable('sample') / n.n
 ), dep AS (SELECT *, epoch(dep_plan)::BIGINT // 1800 AS half_hour FROM stops WHERE dep_plan IS NOT NULL AND dest IS NOT NULL), pairs AS (
   SELECT a.id AS a_id, d.id AS d_id, a.eva, a.station, a.prev_station, a.prev_dep, a.late_prev,
-         a.type AS a_type, a.number AS a_number, a.line AS a_line, a.arr_plan, a.arr_real, a.arr_x,
+         a.kind AS a_kind, a.name AS a_name, d.kind AS d_kind, d.name AS d_name, a.type AS a_type, a.number AS a_number, a.line AS a_line, a.arr_plan, a.arr_real, a.arr_x,
          d.type AS d_type, d.number AS d_number, d.line AS d_line, d.dest AS d_dest,
          d.dep_plan, d.dep_real, d.dep_x, w.walk_min, w.trains,
          date_diff('minute', a.prev_dep, a.arr_plan) AS leg_min,

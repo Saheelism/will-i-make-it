@@ -2,6 +2,7 @@
 Usage: python pipeline/run.py <folder with data-YYYY-MM.parquet> <output folder>"""
 import glob, hashlib, json, os, re, shutil, sys, tempfile
 import duckdb, numpy as np, pandas as pd
+import profiles
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import brier_score_loss, roc_auc_score
 
@@ -22,15 +23,16 @@ def load(path):
     con = duckdb.connect(db)
     con.execute(f"SET VARIABLE sample = {SAMPLE}")
     con.execute(f"CREATE VIEW raw AS SELECT * FROM read_parquet('{path}')")
-    for f in ('clean', 'connections'):
+    for f in ('clean', 'connections', 'profiles'):
         con.execute(open(f'{HERE}/{f}.sql', encoding='utf8').read())
     info = dict(month=month(path), stops=con.execute('SELECT count(*) FROM stops').fetchall()[0][0],
                 hours_left_out=con.execute('SELECT count(*) FROM bad_hours').fetchall()[0][0])
     df = con.sql('SELECT * FROM connections').df()
     info['connections'] = len(df)
+    parts = profiles.read(con)
     con.close(); shutil.rmtree(os.path.dirname(db))
     print(info, df.outcome.value_counts(normalize=True).round(3).to_dict(), flush=True)
-    return df.assign(month=info['month']), info
+    return df.assign(month=info['month']), info, parts
 
 
 def features(df, station=None):
@@ -90,7 +92,7 @@ def pick_rounds(test):
 
 def main(src, out):
     files = sorted(glob.glob(f'{src}/data-*.parquet'), key=month)
-    frames, info = zip(*[load(f) for f in files])
+    frames, info, parts = zip(*[load(f) for f in files])
     df = pd.concat(frames, ignore_index=True)
     months = sorted(df.month.unique())
     n_test = min(TEST_MONTHS, max(1, len(months) - 1))
@@ -109,6 +111,9 @@ def main(src, out):
                   made=round(float(y.mean()), 4), model=scores(y, te.p.to_numpy()), auc=round(float(roc_auc_score(y, te.p)), 4),
                   timetable=scores(y, np.ones(len(y))), simple_rule=scores(y, rule), calibration=calibration(y, te.p.to_numpy()),
                   outcomes={k: int(v) for k, v in te.outcome.value_counts().items()})
+    # the tool: delay profiles, tested on the same later months, then published from all months
+    report['tool'] = profiles.test([p for m, p in zip(months, parts) if m not in test_m], te)
+    profiles.publish(list(parts), f'{out}/../public/stations' if out != '/tmp/fkout' else f'{out}/stations', out)
     df = features(df)
     df['spare_band'] = pd.cut(df.spare, [-1, 0, 2, 4, 7, 11, 30], labels=['0', '1–2', '3–4', '5–7', '8–11', '12+']).astype(str)
     agg = lambda by, least: (df.groupby(by).agg(n=('made', 'size'), made=('made', 'mean')).query('n >= @least').round(4).reset_index())
@@ -134,7 +139,7 @@ def main(src, out):
     powerbi = df.groupby(['month', 'station', 'arriving', 'departing', 'spare_band']).agg(connections=('made', 'size'), made=('made', 'sum')).reset_index()
     powerbi = powerbi[powerbi.station.map(df.station.value_counts()) >= 1000]
     powerbi.to_csv(f'{out}/connections_for_powerbi.csv', index=False, encoding='utf-8-sig')
-    print(json.dumps({k: report[k] for k in ('months', 'tested', 'connections', 'tested_n', 'made', 'model', 'auc', 'timetable', 'simple_rule', 'outcomes')}, indent=1), len(rounds), 'rounds')
+    print(json.dumps({k: report[k] for k in ('months', 'tested', 'tool', 'connections', 'tested_n', 'made', 'model', 'auc', 'timetable', 'simple_rule', 'outcomes')}, indent=1), len(rounds), 'rounds')
 
 
 if __name__ == '__main__': main(*sys.argv[1:3])

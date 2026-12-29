@@ -24,9 +24,9 @@ jobs:
       - name: Save the results and publish the site
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          ls -la data
+          ls -la data; du -sh public/stations
           git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data
+          git add data public
           if ! git diff --cached --quiet; then
             git commit -qm "Update data and model" && git pull -q --rebase && git push -q
             if [ -f .github/workflows/site.yml ]; then gh workflow run site.yml --ref main; fi
