@@ -10,6 +10,7 @@ LONG = {'ICE', 'IC', 'EC', 'ECE', 'NJ', 'FLX', 'TGV', 'RJ', 'RJX', 'EN', 'D'}
 NUM = ['late_prev', 'leg_min', 'change_min', 'walk_min', 'spare', 'spare_now', 'hour', 'weekday',
        'arr_long', 'dep_long', 'trains', 'st_arr', 'st_dep']
 TEST_MONTHS, ROUNDS = 2, 600
+MIN_STATION = 400
 SAMPLE = 500_000                # arrivals looked at per month
 
 
@@ -68,7 +69,9 @@ def label(t, n, l):
 def pick_rounds(test):
     """Same number of rounds from each probability band, so there are easy and hard ones.
     Chosen by the predicted chance only, never by the result, so the comparison with the player stays fair."""
-    t = test[(test.trains >= test.trains.quantile(.5)) & test.p.between(.05, .95) & (test.late_prev >= 0) & (test.late_prev <= 60)
+    s_train = lambda c: test[c].fillna('').str.match(r'S ?\d')           # a few S-Bahn lines are filed under other types
+    t = test[(test.trains >= test.trains.quantile(.6)) & test.p.between(.08, .94) & (test.late_prev >= 0) & (test.late_prev <= test.change_min + 10)
+             & ~s_train('a_line') & ~s_train('d_line')
              & test.arr_plan.dt.hour.between(5, 23)].copy()
     t['band'] = (t.p * 6).astype(int)
     t['key'] = [hashlib.sha1((a + d).encode()).hexdigest() for a, d in zip(t.a_id, t.d_id)]
@@ -112,13 +115,24 @@ def main(src, out):
     report['by_spare'] = agg('spare_band', 100).to_dict('records')
     report['by_hour'] = agg('hour', 100).to_dict('records')
     report['by_month'] = agg('month', 100).to_dict('records')
-    report['by_station'] = agg('station', 300 if len(df) > 1e5 else 5).sort_values('made').to_dict('records')
+    # the question of the game: minutes left if the train stays exactly as late as it is now
+    df['now'] = df.spare_now.clip(-15, 20)
+    report['by_now'] = agg('now', 100).to_dict('records')
+    df['arriving'] = np.where(df.a_type.isin(LONG), 'long-distance', 'regional')
+    df['departing'] = np.where(df.d_type.isin(LONG), 'long-distance', 'regional')
+    report['by_type'] = agg(['arriving', 'departing'], 100).to_dict('records')
+    # fair comparison of stations: only changes with 5 to 11 minutes to spare, at the busiest stations
+    big = df.groupby('station').trains.max().nlargest(60).index
+    f = df[df.station.isin(big) & df.spare.between(5, 11)]
+    g = f.groupby('station').agg(n=('made', 'size'), made=('made', 'mean')).query('n >= @MIN_STATION').round(4).reset_index()
+    report['by_station'] = g.sort_values('made').to_dict('records')
     rounds = pick_rounds(te)
     os.makedirs(out, exist_ok=True)
     json.dump(dict(tested=list(test_m), rounds=rounds), open(f'{out}/rounds.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(report, open(f'{out}/report.json', 'w'), ensure_ascii=False, indent=1)
-    # table for Power BI or Excel: one row per month, station and train type
-    powerbi = df.groupby(['month', 'station', 'a_type', 'd_type', 'spare_band']).agg(connections=('made', 'size'), made=('made', 'sum')).reset_index()
+    # table for Power BI or Excel: one row per month, station, kind of trains and minutes to spare
+    powerbi = df.groupby(['month', 'station', 'arriving', 'departing', 'spare_band']).agg(connections=('made', 'size'), made=('made', 'sum')).reset_index()
+    powerbi = powerbi[powerbi.station.map(df.station.value_counts()) >= 1000]
     powerbi.to_csv(f'{out}/connections_for_powerbi.csv', index=False, encoding='utf-8-sig')
     print(json.dumps({k: report[k] for k in ('months', 'tested', 'connections', 'tested_n', 'made', 'model', 'auc', 'timetable', 'simple_rule', 'outcomes')}, indent=1), len(rounds), 'rounds')
 
