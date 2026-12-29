@@ -95,7 +95,7 @@
  "tested_n": 354552,
  "made": 0.8501,
  "model": {
-  "right": 0.9194,
+  "right": 0.9195,
   "brier": 0.0631
  },
  "auc": 0.9044,
@@ -110,53 +110,53 @@
  "calibration": [
   {
    "said": 0.055,
-   "happened": 0.052,
-   "n": 13109
+   "happened": 0.051,
+   "n": 12952
   },
   {
    "said": 0.147,
-   "happened": 0.155,
-   "n": 10355
+   "happened": 0.156,
+   "n": 10350
   },
   {
    "said": 0.248,
-   "happened": 0.257,
-   "n": 7607
+   "happened": 0.256,
+   "n": 7716
   },
   {
    "said": 0.349,
-   "happened": 0.378,
-   "n": 6462
+   "happened": 0.376,
+   "n": 6584
   },
   {
    "said": 0.45,
-   "happened": 0.467,
-   "n": 6117
+   "happened": 0.464,
+   "n": 5997
   },
   {
    "said": 0.55,
-   "happened": 0.569,
-   "n": 6092
+   "happened": 0.565,
+   "n": 5942
   },
   {
    "said": 0.651,
-   "happened": 0.673,
-   "n": 7086
+   "happened": 0.676,
+   "n": 7186
   },
   {
    "said": 0.752,
-   "happened": 0.765,
-   "n": 8711
+   "happened": 0.766,
+   "n": 8866
   },
   {
    "said": 0.859,
-   "happened": 0.864,
-   "n": 15972
+   "happened": 0.865,
+   "n": 16078
   },
   {
    "said": 0.962,
    "happened": 0.964,
-   "n": 273041
+   "n": 272881
   }
  ],
  "outcomes": {
@@ -168,122 +168,122 @@
  "tool": {
   "n": 200000,
   "planning": {
-   "brier": 0.1174,
+   "brier": 0.1163,
    "right": 0.8476,
-   "said": 0.7506,
-   "happened": 0.7921,
+   "said": 0.7643,
+   "happened": 0.7933,
    "calibration": [
     {
-     "said": 0.06,
-     "happened": 0.052,
-     "n": 3680
+     "said": 0.056,
+     "happened": 0.06,
+     "n": 4572
     },
     {
      "said": 0.149,
-     "happened": 0.133,
-     "n": 4807
+     "happened": 0.149,
+     "n": 4810
     },
     {
-     "said": 0.25,
-     "happened": 0.233,
-     "n": 4589
+     "said": 0.251,
+     "happened": 0.251,
+     "n": 4044
     },
     {
-     "said": 0.351,
-     "happened": 0.342,
-     "n": 4799
+     "said": 0.352,
+     "happened": 0.358,
+     "n": 4323
     },
     {
      "said": 0.453,
-     "happened": 0.479,
-     "n": 6815
+     "happened": 0.482,
+     "n": 6012
     },
     {
      "said": 0.555,
-     "happened": 0.618,
-     "n": 10977
+     "happened": 0.604,
+     "n": 9098
     },
     {
-     "said": 0.655,
-     "happened": 0.726,
-     "n": 19940
+     "said": 0.656,
+     "happened": 0.71,
+     "n": 17094
     },
     {
-     "said": 0.754,
-     "happened": 0.816,
-     "n": 33746
+     "said": 0.755,
+     "happened": 0.796,
+     "n": 30518
     },
     {
-     "said": 0.855,
-     "happened": 0.904,
-     "n": 60624
+     "said": 0.856,
+     "happened": 0.89,
+     "n": 58759
     },
     {
-     "said": 0.936,
-     "happened": 0.96,
-     "n": 50023
+     "said": 0.939,
+     "happened": 0.954,
+     "n": 60770
     }
    ]
   },
   "on_the_way": {
-   "brier": 0.0713,
-   "right": 0.9063,
-   "said": 0.7729,
-   "happened": 0.7921,
+   "brier": 0.0706,
+   "right": 0.9071,
+   "said": 0.7852,
+   "happened": 0.7933,
    "calibration": [
     {
-     "said": 0.04,
-     "happened": 0.074,
-     "n": 16331
+     "said": 0.042,
+     "happened": 0.061,
+     "n": 13474
     },
     {
      "said": 0.148,
-     "happened": 0.204,
-     "n": 8941
+     "happened": 0.167,
+     "n": 8134
     },
     {
-     "said": 0.248,
-     "happened": 0.306,
-     "n": 6441
+     "said": 0.249,
+     "happened": 0.257,
+     "n": 6540
     },
     {
-     "said": 0.348,
-     "happened": 0.406,
-     "n": 5220
+     "said": 0.349,
+     "happened": 0.348,
+     "n": 5593
     },
     {
-     "said": 0.45,
-     "happened": 0.486,
-     "n": 4498
+     "said": 0.449,
+     "happened": 0.435,
+     "n": 4801
     },
     {
-     "said": 0.549,
-     "happened": 0.59,
-     "n": 3919
+     "said": 0.55,
+     "happened": 0.523,
+     "n": 4478
     },
     {
-     "said": 0.651,
-     "happened": 0.706,
-     "n": 3834
+     "said": 0.652,
+     "happened": 0.671,
+     "n": 4144
     },
     {
-     "said": 0.754,
-     "happened": 0.794,
-     "n": 5189
+     "said": 0.753,
+     "happened": 0.777,
+     "n": 5752
     },
     {
      "said": 0.866,
-     "happened": 0.895,
-     "n": 16825
+     "happened": 0.889,
+     "n": 16686
     },
     {
      "said": 0.963,
-     "happened": 0.97,
-     "n": 128802
+     "happened": 0.969,
+     "n": 130398
     }
    ]
   },
-  "always": 0.2079
+  "always": 0.2067
  },
  "by_spare": [
   {
@@ -687,25 +687,25 @@
   {
    "arriving": "long-distance",
    "departing": "long-distance",
-   "n": 38195,
-   "made": 0.7376
+   "n": 38230,
+   "made": 0.7377
   },
   {
    "arriving": "long-distance",
    "departing": "regional",
-   "n": 162712,
-   "made": 0.6782
+   "n": 162702,
+   "made": 0.6781
   },
   {
    "arriving": "regional",
    "departing": "long-distance",
-   "n": 172303,
+   "n": 172383,
    "made": 0.8519
   },
   {
    "arriving": "regional",
    "departing": "regional",
-   "n": 1762473,
+   "n": 1762368,
    "made": 0.8702
   }
  ],

@@ -443,23 +443,23 @@
 2025-12,Berlin Hauptbahnhof,long-distance,long-distance,5–7,12,9
 2025-12,Berlin Hauptbahnhof,long-distance,long-distance,8–11,24,19
 2025-12,Berlin Hauptbahnhof,long-distance,regional,0,15,7
-2025-12,Berlin Hauptbahnhof,long-distance,regional,12+,228,182
+2025-12,Berlin Hauptbahnhof,long-distance,regional,12+,229,183
 2025-12,Berlin Hauptbahnhof,long-distance,regional,1–2,42,20
 2025-12,Berlin Hauptbahnhof,long-distance,regional,3–4,35,24
 2025-12,Berlin Hauptbahnhof,long-distance,regional,5–7,82,50
 2025-12,Berlin Hauptbahnhof,long-distance,regional,8–11,94,65
 2025-12,Berlin Hauptbahnhof,regional,long-distance,0,6,6
-2025-12,Berlin Hauptbahnhof,regional,long-distance,12+,186,175
+2025-12,Berlin Hauptbahnhof,regional,long-distance,12+,187,176
 2025-12,Berlin Hauptbahnhof,regional,long-distance,1–2,24,19
 2025-12,Berlin Hauptbahnhof,regional,long-distance,3–4,39,28
 2025-12,Berlin Hauptbahnhof,regional,long-distance,5–7,60,50
-2025-12,Berlin Hauptbahnhof,regional,long-distance,8–11,74,68
+2025-12,Berlin Hauptbahnhof,regional,long-distance,8–11,75,69
 2025-12,Berlin Hauptbahnhof,regional,regional,0,2,1
-2025-12,Berlin Hauptbahnhof,regional,regional,12+,176,169
+2025-12,Berlin Hauptbahnhof,regional,regional,12+,174,167
 2025-12,Berlin Hauptbahnhof,regional,regional,1–2,16,12
 2025-12,Berlin Hauptbahnhof,regional,regional,3–4,39,34
 2025-12,Berlin Hauptbahnhof,regional,regional,5–7,33,26
-2025-12,Berlin Hauptbahnhof,regional,regional,8–11,82,78
+2025-12,Berlin Hauptbahnhof,regional,regional,8–11,81,77
 2025-12,Berlin Jungfernheide,regional,regional,12+,86,84
 2025-12,Berlin Jungfernheide,regional,regional,1–2,8,7
 2025-12,Berlin Jungfernheide,regional,regional,3–4,32,30
@@ -470,20 +470,20 @@
 2025-12,Berlin Ostbahnhof,long-distance,long-distance,5–7,3,2
 2025-12,Berlin Ostbahnhof,long-distance,long-distance,8–11,3,1
 2025-12,Berlin Ostbahnhof,long-distance,regional,0,9,3
-2025-12,Berlin Ostbahnhof,long-distance,regional,12+,64,39
+2025-12,Berlin Ostbahnhof,long-distance,regional,12+,65,40
 2025-12,Berlin Ostbahnhof,long-distance,regional,1–2,10,4
 2025-12,Berlin Ostbahnhof,long-distance,regional,3–4,11,7
-2025-12,Berlin Ostbahnhof,long-distance,regional,5–7,35,18
+2025-12,Berlin Ostbahnhof,long-distance,regional,5–7,36,19
 2025-12,Berlin Ostbahnhof,long-distance,regional,8–11,35,20
 2025-12,Berlin Ostbahnhof,regional,long-distance,0,10,7
-2025-12,Berlin Ostbahnhof,regional,long-distance,12+,118,116
+2025-12,Berlin Ostbahnhof,regional,long-distance,12+,120,118
 2025-12,Berlin Ostbahnhof,regional,long-distance,1–2,19,15
 2025-12,Berlin Ostbahnhof,regional,long-distance,3–4,24,19
 2025-12,Berlin Ostbahnhof,regional,long-distance,5–7,49,41
 2025-12,Berlin Ostbahnhof,regional,long-distance,8–11,26,24
-2025-12,Berlin Ostbahnhof,regional,regional,12+,151,142
+2025-12,Berlin Ostbahnhof,regional,regional,12+,148,139
 2025-12,Berlin Ostbahnhof,regional,regional,3–4,33,28
-2025-12,Berlin Ostbahnhof,regional,regional,5–7,24,21
+2025-12,Berlin Ostbahnhof,regional,regional,5–7,23,20
 2025-12,Berlin Ostbahnhof,regional,regional,8–11,49,44
 2025-12,Berlin Ostkreuz,long-distance,regional,12+,16,15
 2025-12,Berlin Ostkreuz,long-distance,regional,5–7,2,0
@@ -1264,13 +1264,13 @@
 2025-12,Dresden-Neustadt,long-distance,regional,5–7,10,7
 2025-12,Dresden-Neustadt,long-distance,regional,8–11,21,15
 2025-12,Dresden-Neustadt,regional,long-distance,0,3,2
-2025-12,Dresden-Neustadt,regional,long-distance,12+,63,62
+2025-12,Dresden-Neustadt,regional,long-distance,12+,64,63
 2025-12,Dresden-Neustadt,regional,long-distance,1–2,18,14
 2025-12,Dresden-Neustadt,regional,long-distance,3–4,15,10
 2025-12,Dresden-Neustadt,regional,long-distance,5–7,18,18
 2025-12,Dresden-Neustadt,regional,long-distance,8–11,35,28
 2025-12,Dresden-Neustadt,regional,regional,0,23,17
-2025-12,Dresden-Neustadt,regional,regional,12+,130,123
+2025-12,Dresden-Neustadt,regional,regional,12+,129,122
 2025-12,Dresden-Neustadt,regional,regional,1–2,18,16
 2025-12,Dresden-Neustadt,regional,regional,3–4,19,14
 2025-12,Dresden-Neustadt,regional,regional,5–7,45,38
@@ -5687,13 +5687,13 @@
 2026-01,Berlin Gesundbrunnen,long-distance,regional,5–7,6,3
 2026-01,Berlin Gesundbrunnen,long-distance,regional,8–11,49,30
 2026-01,Berlin Gesundbrunnen,regional,long-distance,0,1,1
-2026-01,Berlin Gesundbrunnen,regional,long-distance,12+,70,56
+2026-01,Berlin Gesundbrunnen,regional,long-distance,12+,71,57
 2026-01,Berlin Gesundbrunnen,regional,long-distance,1–2,30,24
 2026-01,Berlin Gesundbrunnen,regional,long-distance,3–4,5,4
 2026-01,Berlin Gesundbrunnen,regional,long-distance,5–7,6,4
 2026-01,Berlin Gesundbrunnen,regional,long-distance,8–11,17,15
 2026-01,Berlin Gesundbrunnen,regional,regional,0,1,0
-2026-01,Berlin Gesundbrunnen,regional,regional,12+,87,80
+2026-01,Berlin Gesundbrunnen,regional,regional,12+,86,79
 2026-01,Berlin Gesundbrunnen,regional,regional,1–2,3,0
 2026-01,Berlin Gesundbrunnen,regional,regional,3–4,3,2
 2026-01,Berlin Gesundbrunnen,regional,regional,5–7,13,10
@@ -5704,20 +5704,20 @@
 2026-01,Berlin Hauptbahnhof,long-distance,long-distance,3–4,16,8
 2026-01,Berlin Hauptbahnhof,long-distance,long-distance,5–7,20,12
 2026-01,Berlin Hauptbahnhof,long-distance,long-distance,8–11,29,15
-2026-01,Berlin Hauptbahnhof,long-distance,regional,0,15,3
-2026-01,Berlin Hauptbahnhof,long-distance,regional,12+,232,138
+2026-01,Berlin Hauptbahnhof,long-distance,regional,0,16,4
+2026-01,Berlin Hauptbahnhof,long-distance,regional,12+,233,138
 2026-01,Berlin Hauptbahnhof,long-distance,regional,1–2,36,11
 2026-01,Berlin Hauptbahnhof,long-distance,regional,3–4,23,14
 2026-01,Berlin Hauptbahnhof,long-distance,regional,5–7,83,44
 2026-01,Berlin Hauptbahnhof,long-distance,regional,8–11,88,49
-2026-01,Berlin Hauptbahnhof,regional,long-distance,0,17,11
-2026-01,Berlin Hauptbahnhof,regional,long-distance,12+,217,179
+2026-01,Berlin Hauptbahnhof,regional,long-distance,0,18,11
+2026-01,Berlin Hauptbahnhof,regional,long-distance,12+,219,181
 2026-01,Berlin Hauptbahnhof,regional,long-distance,1–2,20,13
 2026-01,Berlin Hauptbahnhof,regional,long-distance,3–4,26,19
 2026-01,Berlin Hauptbahnhof,regional,long-distance,5–7,49,34
 2026-01,Berlin Hauptbahnhof,regional,long-distance,8–11,110,92
-2026-01,Berlin Hauptbahnhof,regional,regional,0,4,3
-2026-01,Berlin Hauptbahnhof,regional,regional,12+,153,136
+2026-01,Berlin Hauptbahnhof,regional,regional,0,2,2
+2026-01,Berlin Hauptbahnhof,regional,regional,12+,150,134
 2026-01,Berlin Hauptbahnhof,regional,regional,1–2,22,19
 2026-01,Berlin Hauptbahnhof,regional,regional,3–4,48,34
 2026-01,Berlin Hauptbahnhof,regional,regional,5–7,21,14
@@ -5737,15 +5737,15 @@
 2026-01,Berlin Ostbahnhof,long-distance,regional,3–4,9,2
 2026-01,Berlin Ostbahnhof,long-distance,regional,5–7,32,11
 2026-01,Berlin Ostbahnhof,long-distance,regional,8–11,28,17
-2026-01,Berlin Ostbahnhof,regional,long-distance,12+,100,82
+2026-01,Berlin Ostbahnhof,regional,long-distance,12+,101,83
 2026-01,Berlin Ostbahnhof,regional,long-distance,1–2,18,8
 2026-01,Berlin Ostbahnhof,regional,long-distance,3–4,17,9
 2026-01,Berlin Ostbahnhof,regional,long-distance,5–7,45,27
-2026-01,Berlin Ostbahnhof,regional,long-distance,8–11,29,22
-2026-01,Berlin Ostbahnhof,regional,regional,12+,106,88
+2026-01,Berlin Ostbahnhof,regional,long-distance,8–11,30,23
+2026-01,Berlin Ostbahnhof,regional,regional,12+,105,87
 2026-01,Berlin Ostbahnhof,regional,regional,3–4,12,9
 2026-01,Berlin Ostbahnhof,regional,regional,5–7,29,24
-2026-01,Berlin Ostbahnhof,regional,regional,8–11,54,42
+2026-01,Berlin Ostbahnhof,regional,regional,8–11,53,41
 2026-01,Berlin Ostkreuz,long-distance,regional,0,1,1
 2026-01,Berlin Ostkreuz,long-distance,regional,12+,3,2
 2026-01,Berlin Ostkreuz,regional,long-distance,12+,3,3
@@ -6446,13 +6446,13 @@
 2026-01,Dresden Hbf,long-distance,regional,5–7,4,3
 2026-01,Dresden Hbf,long-distance,regional,8–11,10,6
 2026-01,Dresden Hbf,regional,long-distance,0,5,5
-2026-01,Dresden Hbf,regional,long-distance,12+,50,46
+2026-01,Dresden Hbf,regional,long-distance,12+,51,47
 2026-01,Dresden Hbf,regional,long-distance,1–2,3,3
 2026-01,Dresden Hbf,regional,long-distance,3–4,18,14
 2026-01,Dresden Hbf,regional,long-distance,5–7,7,4
 2026-01,Dresden Hbf,regional,long-distance,8–11,1,0
 2026-01,Dresden Hbf,regional,regional,0,17,6
-2026-01,Dresden Hbf,regional,regional,12+,70,66
+2026-01,Dresden Hbf,regional,regional,12+,69,65
 2026-01,Dresden Hbf,regional,regional,1–2,30,22
 2026-01,Dresden Hbf,regional,regional,5–7,5,4
 2026-01,Dresden Hbf,regional,regional,8–11,5,3
@@ -10690,12 +10690,12 @@
 2026-02,Berlin Gesundbrunnen,long-distance,regional,3–4,5,4
 2026-02,Berlin Gesundbrunnen,long-distance,regional,5–7,13,7
 2026-02,Berlin Gesundbrunnen,long-distance,regional,8–11,39,26
-2026-02,Berlin Gesundbrunnen,regional,long-distance,12+,79,75
+2026-02,Berlin Gesundbrunnen,regional,long-distance,12+,80,76
 2026-02,Berlin Gesundbrunnen,regional,long-distance,1–2,32,26
 2026-02,Berlin Gesundbrunnen,regional,long-distance,3–4,5,4
 2026-02,Berlin Gesundbrunnen,regional,long-distance,5–7,4,4
 2026-02,Berlin Gesundbrunnen,regional,long-distance,8–11,11,9
-2026-02,Berlin Gesundbrunnen,regional,regional,12+,72,68
+2026-02,Berlin Gesundbrunnen,regional,regional,12+,71,67
 2026-02,Berlin Gesundbrunnen,regional,regional,1–2,6,5
 2026-02,Berlin Gesundbrunnen,regional,regional,3–4,7,5
 2026-02,Berlin Gesundbrunnen,regional,regional,5–7,6,5
@@ -10703,22 +10703,22 @@
 2026-02,Berlin Hauptbahnhof,long-distance,long-distance,0,3,2
 2026-02,Berlin Hauptbahnhof,long-distance,long-distance,12+,46,35
 2026-02,Berlin Hauptbahnhof,long-distance,long-distance,1–2,17,10
-2026-02,Berlin Hauptbahnhof,long-distance,long-distance,3–4,15,6
+2026-02,Berlin Hauptbahnhof,long-distance,long-distance,3–4,16,7
 2026-02,Berlin Hauptbahnhof,long-distance,long-distance,5–7,12,8
 2026-02,Berlin Hauptbahnhof,long-distance,long-distance,8–11,23,13
 2026-02,Berlin Hauptbahnhof,long-distance,regional,0,23,9
 2026-02,Berlin Hauptbahnhof,long-distance,regional,12+,199,150
 2026-02,Berlin Hauptbahnhof,long-distance,regional,1–2,39,12
-2026-02,Berlin Hauptbahnhof,long-distance,regional,3–4,23,15
+2026-02,Berlin Hauptbahnhof,long-distance,regional,3–4,22,14
 2026-02,Berlin Hauptbahnhof,long-distance,regional,5–7,91,51
 2026-02,Berlin Hauptbahnhof,long-distance,regional,8–11,69,55
 2026-02,Berlin Hauptbahnhof,regional,long-distance,0,13,9
-2026-02,Berlin Hauptbahnhof,regional,long-distance,12+,195,187
+2026-02,Berlin Hauptbahnhof,regional,long-distance,12+,196,188
 2026-02,Berlin Hauptbahnhof,regional,long-distance,1–2,37,32
 2026-02,Berlin Hauptbahnhof,regional,long-distance,3–4,35,24
 2026-02,Berlin Hauptbahnhof,regional,long-distance,5–7,37,32
 2026-02,Berlin Hauptbahnhof,regional,long-distance,8–11,120,113
-2026-02,Berlin Hauptbahnhof,regional,regional,12+,108,98
+2026-02,Berlin Hauptbahnhof,regional,regional,12+,107,97
 2026-02,Berlin Hauptbahnhof,regional,regional,1–2,20,16
 2026-02,Berlin Hauptbahnhof,regional,regional,3–4,58,50
 2026-02,Berlin Hauptbahnhof,regional,regional,5–7,34,26
@@ -10735,12 +10735,12 @@
 2026-02,Berlin Ostbahnhof,long-distance,regional,3–4,3,0
 2026-02,Berlin Ostbahnhof,long-distance,regional,5–7,42,23
 2026-02,Berlin Ostbahnhof,long-distance,regional,8–11,10,4
-2026-02,Berlin Ostbahnhof,regional,long-distance,12+,27,23
+2026-02,Berlin Ostbahnhof,regional,long-distance,12+,29,25
 2026-02,Berlin Ostbahnhof,regional,long-distance,1–2,4,0
 2026-02,Berlin Ostbahnhof,regional,long-distance,3–4,4,3
 2026-02,Berlin Ostbahnhof,regional,long-distance,5–7,37,27
 2026-02,Berlin Ostbahnhof,regional,long-distance,8–11,14,10
-2026-02,Berlin Ostbahnhof,regional,regional,12+,44,22
+2026-02,Berlin Ostbahnhof,regional,regional,12+,42,20
 2026-02,Berlin Ostbahnhof,regional,regional,3–4,9,3
 2026-02,Berlin Ostbahnhof,regional,regional,5–7,11,6
 2026-02,Berlin Ostbahnhof,regional,regional,8–11,27,15
@@ -11421,21 +11421,21 @@
 2026-02,Drensteinfurt,regional,regional,3–4,25,21
 2026-02,Drensteinfurt,regional,regional,5–7,24,23
 2026-02,Drensteinfurt,regional,regional,8–11,16,14
-2026-02,Dresden Hbf,long-distance,long-distance,12+,7,5
+2026-02,Dresden Hbf,long-distance,long-distance,12+,8,6
 2026-02,Dresden Hbf,long-distance,long-distance,1–2,2,1
 2026-02,Dresden Hbf,long-distance,regional,0,7,2
-2026-02,Dresden Hbf,long-distance,regional,12+,50,41
+2026-02,Dresden Hbf,long-distance,regional,12+,49,40
 2026-02,Dresden Hbf,long-distance,regional,1–2,9,4
 2026-02,Dresden Hbf,long-distance,regional,3–4,4,1
 2026-02,Dresden Hbf,long-distance,regional,5–7,11,8
 2026-02,Dresden Hbf,long-distance,regional,8–11,8,5
 2026-02,Dresden Hbf,regional,long-distance,0,5,2
-2026-02,Dresden Hbf,regional,long-distance,12+,36,34
+2026-02,Dresden Hbf,regional,long-distance,12+,38,36
 2026-02,Dresden Hbf,regional,long-distance,3–4,14,13
 2026-02,Dresden Hbf,regional,long-distance,5–7,22,20
 2026-02,Dresden Hbf,regional,long-distance,8–11,4,2
 2026-02,Dresden Hbf,regional,regional,0,5,1
-2026-02,Dresden Hbf,regional,regional,12+,19,18
+2026-02,Dresden Hbf,regional,regional,12+,17,16
 2026-02,Dresden Hbf,regional,regional,1–2,5,1
 2026-02,Dresden Hbf,regional,regional,5–7,3,2
 2026-02,Dresden Hbf,regional,regional,8–11,1,1
@@ -15683,7 +15683,7 @@
 2026-03,Berlin Hauptbahnhof,long-distance,regional,1–2,30,17
 2026-03,Berlin Hauptbahnhof,long-distance,regional,3–4,32,20
 2026-03,Berlin Hauptbahnhof,long-distance,regional,5–7,80,66
-2026-03,Berlin Hauptbahnhof,long-distance,regional,8–11,83,60
+2026-03,Berlin Hauptbahnhof,long-distance,regional,8–11,84,61
 2026-03,Berlin Hauptbahnhof,regional,long-distance,0,14,9
 2026-03,Berlin Hauptbahnhof,regional,long-distance,12+,205,190
 2026-03,Berlin Hauptbahnhof,regional,long-distance,1–2,28,19
@@ -15695,7 +15695,7 @@
 2026-03,Berlin Hauptbahnhof,regional,regional,1–2,23,18
 2026-03,Berlin Hauptbahnhof,regional,regional,3–4,57,41
 2026-03,Berlin Hauptbahnhof,regional,regional,5–7,35,29
-2026-03,Berlin Hauptbahnhof,regional,regional,8–11,91,85
+2026-03,Berlin Hauptbahnhof,regional,regional,8–11,90,84
 2026-03,Berlin Jungfernheide,regional,regional,0,1,1
 2026-03,Berlin Jungfernheide,regional,regional,12+,98,88
 2026-03,Berlin Jungfernheide,regional,regional,1–2,10,10
@@ -15710,16 +15710,16 @@
 2026-03,Berlin Ostbahnhof,long-distance,regional,0,2,2
 2026-03,Berlin Ostbahnhof,long-distance,regional,12+,59,44
 2026-03,Berlin Ostbahnhof,long-distance,regional,1–2,10,6
-2026-03,Berlin Ostbahnhof,long-distance,regional,3–4,7,2
+2026-03,Berlin Ostbahnhof,long-distance,regional,3–4,9,2
 2026-03,Berlin Ostbahnhof,long-distance,regional,5–7,32,18
 2026-03,Berlin Ostbahnhof,long-distance,regional,8–11,20,15
-2026-03,Berlin Ostbahnhof,regional,long-distance,12+,85,83
+2026-03,Berlin Ostbahnhof,regional,long-distance,12+,87,85
 2026-03,Berlin Ostbahnhof,regional,long-distance,1–2,16,12
 2026-03,Berlin Ostbahnhof,regional,long-distance,3–4,22,20
 2026-03,Berlin Ostbahnhof,regional,long-distance,5–7,44,38
 2026-03,Berlin Ostbahnhof,regional,long-distance,8–11,36,32
-2026-03,Berlin Ostbahnhof,regional,regional,12+,127,119
-2026-03,Berlin Ostbahnhof,regional,regional,3–4,12,7
+2026-03,Berlin Ostbahnhof,regional,regional,12+,125,117
+2026-03,Berlin Ostbahnhof,regional,regional,3–4,10,7
 2026-03,Berlin Ostbahnhof,regional,regional,5–7,19,16
 2026-03,Berlin Ostbahnhof,regional,regional,8–11,56,53
 2026-03,Berlin Ostkreuz,long-distance,regional,12+,4,2
@@ -20628,13 +20628,13 @@
 2026-04,Berlin Hauptbahnhof,regional,long-distance,12+,180,172
 2026-04,Berlin Hauptbahnhof,regional,long-distance,1–2,35,28
 2026-04,Berlin Hauptbahnhof,regional,long-distance,3–4,44,38
-2026-04,Berlin Hauptbahnhof,regional,long-distance,5–7,59,45
+2026-04,Berlin Hauptbahnhof,regional,long-distance,5–7,60,46
 2026-04,Berlin Hauptbahnhof,regional,long-distance,8–11,113,107
 2026-04,Berlin Hauptbahnhof,regional,regional,0,5,1
 2026-04,Berlin Hauptbahnhof,regional,regional,12+,140,133
 2026-04,Berlin Hauptbahnhof,regional,regional,1–2,22,18
 2026-04,Berlin Hauptbahnhof,regional,regional,3–4,68,57
-2026-04,Berlin Hauptbahnhof,regional,regional,5–7,35,34
+2026-04,Berlin Hauptbahnhof,regional,regional,5–7,34,33
 2026-04,Berlin Hauptbahnhof,regional,regional,8–11,84,79
 2026-04,Berlin Jungfernheide,regional,regional,0,2,2
 2026-04,Berlin Jungfernheide,regional,regional,12+,123,120
@@ -20646,21 +20646,21 @@
 2026-04,Berlin Ostbahnhof,long-distance,long-distance,1–2,1,0
 2026-04,Berlin Ostbahnhof,long-distance,long-distance,5–7,5,3
 2026-04,Berlin Ostbahnhof,long-distance,regional,0,1,1
-2026-04,Berlin Ostbahnhof,long-distance,regional,12+,51,37
+2026-04,Berlin Ostbahnhof,long-distance,regional,12+,52,38
 2026-04,Berlin Ostbahnhof,long-distance,regional,1–2,22,17
-2026-04,Berlin Ostbahnhof,long-distance,regional,3–4,6,4
+2026-04,Berlin Ostbahnhof,long-distance,regional,3–4,7,4
 2026-04,Berlin Ostbahnhof,long-distance,regional,5–7,33,19
-2026-04,Berlin Ostbahnhof,long-distance,regional,8–11,27,20
+2026-04,Berlin Ostbahnhof,long-distance,regional,8–11,28,21
 2026-04,Berlin Ostbahnhof,regional,long-distance,0,1,0
 2026-04,Berlin Ostbahnhof,regional,long-distance,12+,85,82
 2026-04,Berlin Ostbahnhof,regional,long-distance,1–2,11,9
 2026-04,Berlin Ostbahnhof,regional,long-distance,3–4,26,16
 2026-04,Berlin Ostbahnhof,regional,long-distance,5–7,29,24
 2026-04,Berlin Ostbahnhof,regional,long-distance,8–11,52,49
-2026-04,Berlin Ostbahnhof,regional,regional,12+,141,128
-2026-04,Berlin Ostbahnhof,regional,regional,3–4,9,5
+2026-04,Berlin Ostbahnhof,regional,regional,12+,140,127
+2026-04,Berlin Ostbahnhof,regional,regional,3–4,8,5
 2026-04,Berlin Ostbahnhof,regional,regional,5–7,12,6
-2026-04,Berlin Ostbahnhof,regional,regional,8–11,39,36
+2026-04,Berlin Ostbahnhof,regional,regional,8–11,38,35
 2026-04,Berlin Ostkreuz,long-distance,regional,0,1,0
 2026-04,Berlin Ostkreuz,long-distance,regional,12+,5,4
 2026-04,Berlin Ostkreuz,long-distance,regional,3–4,1,0
@@ -21353,11 +21353,11 @@
 2026-04,Drensteinfurt,regional,regional,3–4,36,32
 2026-04,Drensteinfurt,regional,regional,5–7,24,22
 2026-04,Drensteinfurt,regional,regional,8–11,28,28
-2026-04,Dresden Hbf,long-distance,long-distance,0,2,2
+2026-04,Dresden Hbf,long-distance,long-distance,0,3,3
 2026-04,Dresden Hbf,long-distance,long-distance,12+,1,1
 2026-04,Dresden Hbf,long-distance,long-distance,1–2,1,0
 2026-04,Dresden Hbf,long-distance,long-distance,5–7,1,1
-2026-04,Dresden Hbf,long-distance,regional,0,5,2
+2026-04,Dresden Hbf,long-distance,regional,0,4,1
 2026-04,Dresden Hbf,long-distance,regional,12+,54,43
 2026-04,Dresden Hbf,long-distance,regional,1–2,6,3
 2026-04,Dresden Hbf,long-distance,regional,3–4,1,0
@@ -25577,49 +25577,50 @@
 2026-05,Berlin Hauptbahnhof,long-distance,long-distance,1–2,16,9
 2026-05,Berlin Hauptbahnhof,long-distance,long-distance,3–4,9,5
 2026-05,Berlin Hauptbahnhof,long-distance,long-distance,5–7,26,16
-2026-05,Berlin Hauptbahnhof,long-distance,long-distance,8–11,29,21
+2026-05,Berlin Hauptbahnhof,long-distance,long-distance,8–11,30,22
 2026-05,Berlin Hauptbahnhof,long-distance,regional,0,12,3
 2026-05,Berlin Hauptbahnhof,long-distance,regional,12+,248,200
 2026-05,Berlin Hauptbahnhof,long-distance,regional,1–2,37,22
 2026-05,Berlin Hauptbahnhof,long-distance,regional,3–4,30,22
 2026-05,Berlin Hauptbahnhof,long-distance,regional,5–7,99,65
-2026-05,Berlin Hauptbahnhof,long-distance,regional,8–11,104,77
-2026-05,Berlin Hauptbahnhof,regional,long-distance,0,21,18
+2026-05,Berlin Hauptbahnhof,long-distance,regional,8–11,103,76
+2026-05,Berlin Hauptbahnhof,regional,long-distance,0,22,19
 2026-05,Berlin Hauptbahnhof,regional,long-distance,12+,232,215
 2026-05,Berlin Hauptbahnhof,regional,long-distance,1–2,32,25
 2026-05,Berlin Hauptbahnhof,regional,long-distance,3–4,34,30
 2026-05,Berlin Hauptbahnhof,regional,long-distance,5–7,65,54
-2026-05,Berlin Hauptbahnhof,regional,long-distance,8–11,117,106
-2026-05,Berlin Hauptbahnhof,regional,regional,0,4,1
+2026-05,Berlin Hauptbahnhof,regional,long-distance,8–11,118,107
+2026-05,Berlin Hauptbahnhof,regional,regional,0,3,0
 2026-05,Berlin Hauptbahnhof,regional,regional,12+,133,122
 2026-05,Berlin Hauptbahnhof,regional,regional,1–2,14,11
 2026-05,Berlin Hauptbahnhof,regional,regional,3–4,64,55
 2026-05,Berlin Hauptbahnhof,regional,regional,5–7,21,16
-2026-05,Berlin Hauptbahnhof,regional,regional,8–11,85,79
+2026-05,Berlin Hauptbahnhof,regional,regional,8–11,84,78
 2026-05,Berlin Jungfernheide,regional,regional,0,4,4
 2026-05,Berlin Jungfernheide,regional,regional,12+,160,144
 2026-05,Berlin Jungfernheide,regional,regional,1–2,15,15
 2026-05,Berlin Jungfernheide,regional,regional,3–4,50,48
 2026-05,Berlin Jungfernheide,regional,regional,5–7,122,105
 2026-05,Berlin Jungfernheide,regional,regional,8–11,18,17
-2026-05,Berlin Ostbahnhof,long-distance,long-distance,12+,12,7
+2026-05,Berlin Ostbahnhof,long-distance,long-distance,12+,14,9
+2026-05,Berlin Ostbahnhof,long-distance,long-distance,1–2,1,1
 2026-05,Berlin Ostbahnhof,long-distance,long-distance,5–7,3,2
 2026-05,Berlin Ostbahnhof,long-distance,long-distance,8–11,2,1
 2026-05,Berlin Ostbahnhof,long-distance,regional,0,4,3
-2026-05,Berlin Ostbahnhof,long-distance,regional,12+,58,47
-2026-05,Berlin Ostbahnhof,long-distance,regional,1–2,12,9
+2026-05,Berlin Ostbahnhof,long-distance,regional,12+,56,45
+2026-05,Berlin Ostbahnhof,long-distance,regional,1–2,11,8
 2026-05,Berlin Ostbahnhof,long-distance,regional,3–4,17,5
 2026-05,Berlin Ostbahnhof,long-distance,regional,5–7,47,25
 2026-05,Berlin Ostbahnhof,long-distance,regional,8–11,43,32
-2026-05,Berlin Ostbahnhof,regional,long-distance,12+,92,85
+2026-05,Berlin Ostbahnhof,regional,long-distance,12+,93,86
 2026-05,Berlin Ostbahnhof,regional,long-distance,1–2,16,13
 2026-05,Berlin Ostbahnhof,regional,long-distance,3–4,10,8
 2026-05,Berlin Ostbahnhof,regional,long-distance,5–7,63,47
-2026-05,Berlin Ostbahnhof,regional,long-distance,8–11,32,27
-2026-05,Berlin Ostbahnhof,regional,regional,12+,110,100
+2026-05,Berlin Ostbahnhof,regional,long-distance,8–11,33,28
+2026-05,Berlin Ostbahnhof,regional,regional,12+,109,99
 2026-05,Berlin Ostbahnhof,regional,regional,3–4,5,5
 2026-05,Berlin Ostbahnhof,regional,regional,5–7,25,21
-2026-05,Berlin Ostbahnhof,regional,regional,8–11,38,31
+2026-05,Berlin Ostbahnhof,regional,regional,8–11,37,30
 2026-05,Berlin Ostkreuz,long-distance,regional,0,2,2
 2026-05,Berlin Ostkreuz,long-distance,regional,12+,3,2
 2026-05,Berlin Ostkreuz,long-distance,regional,3–4,1,1
@@ -26304,12 +26305,12 @@
 2026-05,Drensteinfurt,regional,regional,8–11,16,15
 2026-05,Dresden Hbf,long-distance,long-distance,0,1,1
 2026-05,Dresden Hbf,long-distance,long-distance,12+,9,8
-2026-05,Dresden Hbf,long-distance,long-distance,5–7,1,1
+2026-05,Dresden Hbf,long-distance,long-distance,5–7,3,3
 2026-05,Dresden Hbf,long-distance,regional,0,5,2
 2026-05,Dresden Hbf,long-distance,regional,12+,54,41
 2026-05,Dresden Hbf,long-distance,regional,1–2,18,9
 2026-05,Dresden Hbf,long-distance,regional,3–4,9,4
-2026-05,Dresden Hbf,long-distance,regional,5–7,9,8
+2026-05,Dresden Hbf,long-distance,regional,5–7,7,6
 2026-05,Dresden Hbf,long-distance,regional,8–11,8,4
 2026-05,Dresden Hbf,regional,long-distance,12+,46,44
 2026-05,Dresden Hbf,regional,long-distance,1–2,7,6
@@ -30482,20 +30483,20 @@
 2026-06,Berlin Gesundbrunnen,regional,long-distance,12+,34,27
 2026-06,Berlin Gesundbrunnen,regional,long-distance,1–2,4,4
 2026-06,Berlin Gesundbrunnen,regional,long-distance,5–7,7,5
-2026-06,Berlin Gesundbrunnen,regional,long-distance,8–11,10,8
+2026-06,Berlin Gesundbrunnen,regional,long-distance,8–11,12,10
 2026-06,Berlin Gesundbrunnen,regional,regional,12+,81,70
 2026-06,Berlin Gesundbrunnen,regional,regional,1–2,9,4
 2026-06,Berlin Gesundbrunnen,regional,regional,3–4,8,6
 2026-06,Berlin Gesundbrunnen,regional,regional,5–7,10,10
-2026-06,Berlin Gesundbrunnen,regional,regional,8–11,24,20
+2026-06,Berlin Gesundbrunnen,regional,regional,8–11,22,18
 2026-06,Berlin Hauptbahnhof,long-distance,long-distance,0,5,4
-2026-06,Berlin Hauptbahnhof,long-distance,long-distance,12+,75,54
+2026-06,Berlin Hauptbahnhof,long-distance,long-distance,12+,76,55
 2026-06,Berlin Hauptbahnhof,long-distance,long-distance,1–2,12,4
 2026-06,Berlin Hauptbahnhof,long-distance,long-distance,3–4,13,6
 2026-06,Berlin Hauptbahnhof,long-distance,long-distance,5–7,15,7
 2026-06,Berlin Hauptbahnhof,long-distance,long-distance,8–11,27,15
 2026-06,Berlin Hauptbahnhof,long-distance,regional,0,18,9
-2026-06,Berlin Hauptbahnhof,long-distance,regional,12+,166,120
+2026-06,Berlin Hauptbahnhof,long-distance,regional,12+,165,119
 2026-06,Berlin Hauptbahnhof,long-distance,regional,1–2,20,7
 2026-06,Berlin Hauptbahnhof,long-distance,regional,3–4,25,11
 2026-06,Berlin Hauptbahnhof,long-distance,regional,5–7,71,41
@@ -30503,13 +30504,13 @@
 2026-06,Berlin Hauptbahnhof,regional,long-distance,0,20,14
 2026-06,Berlin Hauptbahnhof,regional,long-distance,12+,192,169
 2026-06,Berlin Hauptbahnhof,regional,long-distance,1–2,34,25
-2026-06,Berlin Hauptbahnhof,regional,long-distance,3–4,36,29
+2026-06,Berlin Hauptbahnhof,regional,long-distance,3–4,37,30
 2026-06,Berlin Hauptbahnhof,regional,long-distance,5–7,49,39
 2026-06,Berlin Hauptbahnhof,regional,long-distance,8–11,101,90
 2026-06,Berlin Hauptbahnhof,regional,regional,0,3,1
 2026-06,Berlin Hauptbahnhof,regional,regional,12+,67,63
 2026-06,Berlin Hauptbahnhof,regional,regional,1–2,10,8
-2026-06,Berlin Hauptbahnhof,regional,regional,3–4,35,29
+2026-06,Berlin Hauptbahnhof,regional,regional,3–4,34,28
 2026-06,Berlin Hauptbahnhof,regional,regional,5–7,29,22
 2026-06,Berlin Hauptbahnhof,regional,regional,8–11,47,42
 2026-06,Berlin Jungfernheide,regional,regional,0,4,4
@@ -30521,20 +30522,20 @@
 2026-06,Berlin Ostbahnhof,long-distance,long-distance,5–7,2,0
 2026-06,Berlin Ostbahnhof,long-distance,long-distance,8–11,1,1
 2026-06,Berlin Ostbahnhof,long-distance,regional,0,1,1
-2026-06,Berlin Ostbahnhof,long-distance,regional,12+,23,13
+2026-06,Berlin Ostbahnhof,long-distance,regional,12+,24,14
 2026-06,Berlin Ostbahnhof,long-distance,regional,1–2,5,4
 2026-06,Berlin Ostbahnhof,long-distance,regional,3–4,5,3
 2026-06,Berlin Ostbahnhof,long-distance,regional,5–7,10,6
 2026-06,Berlin Ostbahnhof,long-distance,regional,8–11,12,10
-2026-06,Berlin Ostbahnhof,regional,long-distance,12+,44,33
+2026-06,Berlin Ostbahnhof,regional,long-distance,12+,45,33
 2026-06,Berlin Ostbahnhof,regional,long-distance,1–2,14,7
 2026-06,Berlin Ostbahnhof,regional,long-distance,3–4,5,1
 2026-06,Berlin Ostbahnhof,regional,long-distance,5–7,32,18
-2026-06,Berlin Ostbahnhof,regional,long-distance,8–11,18,15
-2026-06,Berlin Ostbahnhof,regional,regional,12+,51,39
+2026-06,Berlin Ostbahnhof,regional,long-distance,8–11,19,16
+2026-06,Berlin Ostbahnhof,regional,regional,12+,49,38
 2026-06,Berlin Ostbahnhof,regional,regional,3–4,5,1
 2026-06,Berlin Ostbahnhof,regional,regional,5–7,8,5
-2026-06,Berlin Ostbahnhof,regional,regional,8–11,17,15
+2026-06,Berlin Ostbahnhof,regional,regional,8–11,16,14
 2026-06,Berlin Ostkreuz,long-distance,regional,12+,15,14
 2026-06,Berlin Ostkreuz,long-distance,regional,3–4,1,1
 2026-06,Berlin Ostkreuz,long-distance,regional,5–7,5,3
@@ -30642,13 +30643,13 @@
 2026-06,Berlin-Spandau,long-distance,regional,5–7,22,14
 2026-06,Berlin-Spandau,long-distance,regional,8–11,33,24
 2026-06,Berlin-Spandau,regional,long-distance,0,10,5
-2026-06,Berlin-Spandau,regional,long-distance,12+,117,104
+2026-06,Berlin-Spandau,regional,long-distance,12+,118,104
 2026-06,Berlin-Spandau,regional,long-distance,1–2,24,20
 2026-06,Berlin-Spandau,regional,long-distance,3–4,27,24
 2026-06,Berlin-Spandau,regional,long-distance,5–7,21,21
 2026-06,Berlin-Spandau,regional,long-distance,8–11,54,48
 2026-06,Berlin-Spandau,regional,regional,0,12,2
-2026-06,Berlin-Spandau,regional,regional,12+,116,102
+2026-06,Berlin-Spandau,regional,regional,12+,115,102
 2026-06,Berlin-Spandau,regional,regional,1–2,24,12
 2026-06,Berlin-Spandau,regional,regional,3–4,13,10
 2026-06,Berlin-Spandau,regional,regional,5–7,62,55
@@ -31245,17 +31246,17 @@
 2026-06,Drensteinfurt,regional,regional,8–11,14,14
 2026-06,Dresden Hbf,long-distance,long-distance,0,1,1
 2026-06,Dresden Hbf,long-distance,long-distance,12+,5,5
+2026-06,Dresden Hbf,long-distance,long-distance,5–7,1,1
 2026-06,Dresden Hbf,long-distance,regional,0,5,2
 2026-06,Dresden Hbf,long-distance,regional,12+,50,32
 2026-06,Dresden Hbf,long-distance,regional,1–2,15,4
 2026-06,Dresden Hbf,long-distance,regional,3–4,18,3
-2026-06,Dresden Hbf,long-distance,regional,5–7,1,1
 2026-06,Dresden Hbf,long-distance,regional,8–11,1,1
-2026-06,Dresden Hbf,regional,long-distance,12+,61,54
+2026-06,Dresden Hbf,regional,long-distance,12+,62,55
 2026-06,Dresden Hbf,regional,long-distance,1–2,7,5
 2026-06,Dresden Hbf,regional,long-distance,3–4,16,15
 2026-06,Dresden Hbf,regional,long-distance,5–7,21,15
-2026-06,Dresden Hbf,regional,regional,12+,4,4
+2026-06,Dresden Hbf,regional,regional,12+,3,3
 2026-06,Dresden Industriegelände,regional,regional,12+,68,68
 2026-06,Dresden Industriegelände,regional,regional,1–2,1,1
 2026-06,Dresden Industriegelände,regional,regional,3–4,2,1
@@ -35397,14 +35398,14 @@
 2026-07,Berlin Gesundbrunnen,long-distance,regional,8–11,32,19
 2026-07,Berlin Gesundbrunnen,regional,long-distance,0,1,1
 2026-07,Berlin Gesundbrunnen,regional,long-distance,12+,36,30
-2026-07,Berlin Gesundbrunnen,regional,long-distance,1–2,5,4
-2026-07,Berlin Gesundbrunnen,regional,long-distance,3–4,11,8
-2026-07,Berlin Gesundbrunnen,regional,long-distance,5–7,5,3
+2026-07,Berlin Gesundbrunnen,regional,long-distance,1–2,6,5
+2026-07,Berlin Gesundbrunnen,regional,long-distance,3–4,12,9
+2026-07,Berlin Gesundbrunnen,regional,long-distance,5–7,7,4
 2026-07,Berlin Gesundbrunnen,regional,long-distance,8–11,12,12
 2026-07,Berlin Gesundbrunnen,regional,regional,12+,124,120
-2026-07,Berlin Gesundbrunnen,regional,regional,1–2,17,13
-2026-07,Berlin Gesundbrunnen,regional,regional,3–4,14,13
-2026-07,Berlin Gesundbrunnen,regional,regional,5–7,12,8
+2026-07,Berlin Gesundbrunnen,regional,regional,1–2,16,12
+2026-07,Berlin Gesundbrunnen,regional,regional,3–4,13,12
+2026-07,Berlin Gesundbrunnen,regional,regional,5–7,10,7
 2026-07,Berlin Gesundbrunnen,regional,regional,8–11,48,44
 2026-07,Berlin Hauptbahnhof,long-distance,long-distance,0,2,2
 2026-07,Berlin Hauptbahnhof,long-distance,long-distance,12+,79,58
@@ -36116,12 +36117,13 @@
 2026-07,Drensteinfurt,regional,regional,3–4,36,31
 2026-07,Drensteinfurt,regional,regional,5–7,16,15
 2026-07,Drensteinfurt,regional,regional,8–11,21,18
-2026-07,Dresden Hbf,long-distance,long-distance,12+,11,9
+2026-07,Dresden Hbf,long-distance,long-distance,12+,12,10
+2026-07,Dresden Hbf,long-distance,long-distance,5–7,2,2
 2026-07,Dresden Hbf,long-distance,regional,0,8,3
-2026-07,Dresden Hbf,long-distance,regional,12+,48,34
+2026-07,Dresden Hbf,long-distance,regional,12+,47,33
 2026-07,Dresden Hbf,long-distance,regional,1–2,14,2
 2026-07,Dresden Hbf,long-distance,regional,3–4,14,8
-2026-07,Dresden Hbf,long-distance,regional,5–7,9,4
+2026-07,Dresden Hbf,long-distance,regional,5–7,7,2
 2026-07,Dresden Hbf,long-distance,regional,8–11,2,1
 2026-07,Dresden Hbf,regional,long-distance,0,2,2
 2026-07,Dresden Hbf,regional,long-distance,12+,68,64
@@ -37095,14 +37097,14 @@
 2026-07,Hamburg-Harburg,regional,long-distance,12+,46,43
 2026-07,Hamburg-Harburg,regional,long-distance,1–2,26,18
 2026-07,Hamburg-Harburg,regional,long-distance,3–4,4,4
-2026-07,Hamburg-Harburg,regional,long-distance,5–7,25,25
-2026-07,Hamburg-Harburg,regional,long-distance,8–11,45,42
+2026-07,Hamburg-Harburg,regional,long-distance,5–7,26,26
+2026-07,Hamburg-Harburg,regional,long-distance,8–11,46,43
 2026-07,Hamburg-Harburg,regional,regional,0,4,2
 2026-07,Hamburg-Harburg,regional,regional,12+,175,163
 2026-07,Hamburg-Harburg,regional,regional,1–2,23,16
 2026-07,Hamburg-Harburg,regional,regional,3–4,12,8
-2026-07,Hamburg-Harburg,regional,regional,5–7,52,43
-2026-07,Hamburg-Harburg,regional,regional,8–11,48,40
+2026-07,Hamburg-Harburg,regional,regional,5–7,51,42
+2026-07,Hamburg-Harburg,regional,regional,8–11,47,39
 2026-07,Hameln,regional,regional,12+,110,100
 2026-07,Hameln,regional,regional,3–4,1,0
 2026-07,Hameln,regional,regional,8–11,48,33
@@ -40316,12 +40318,12 @@
 2026-08,Berlin Gesundbrunnen,regional,long-distance,1–2,8,7
 2026-08,Berlin Gesundbrunnen,regional,long-distance,3–4,9,8
 2026-08,Berlin Gesundbrunnen,regional,long-distance,5–7,5,3
-2026-08,Berlin Gesundbrunnen,regional,long-distance,8–11,9,9
+2026-08,Berlin Gesundbrunnen,regional,long-distance,8–11,13,13
 2026-08,Berlin Gesundbrunnen,regional,regional,12+,138,131
 2026-08,Berlin Gesundbrunnen,regional,regional,1–2,20,16
 2026-08,Berlin Gesundbrunnen,regional,regional,3–4,11,10
 2026-08,Berlin Gesundbrunnen,regional,regional,5–7,21,18
-2026-08,Berlin Gesundbrunnen,regional,regional,8–11,53,48
+2026-08,Berlin Gesundbrunnen,regional,regional,8–11,49,44
 2026-08,Berlin Hauptbahnhof,long-distance,long-distance,0,9,2
 2026-08,Berlin Hauptbahnhof,long-distance,long-distance,12+,62,45
 2026-08,Berlin Hauptbahnhof,long-distance,long-distance,1–2,7,5
@@ -41046,19 +41048,20 @@
 2026-08,Drensteinfurt,regional,regional,5–7,24,17
 2026-08,Drensteinfurt,regional,regional,8–11,20,4
 2026-08,Dresden Hbf,long-distance,long-distance,0,3,3
-2026-08,Dresden Hbf,long-distance,long-distance,12+,4,3
+2026-08,Dresden Hbf,long-distance,long-distance,12+,6,4
+2026-08,Dresden Hbf,long-distance,long-distance,5–7,2,2
 2026-08,Dresden Hbf,long-distance,regional,0,5,1
 2026-08,Dresden Hbf,long-distance,regional,12+,52,39
 2026-08,Dresden Hbf,long-distance,regional,1–2,12,4
 2026-08,Dresden Hbf,long-distance,regional,3–4,3,1
-2026-08,Dresden Hbf,long-distance,regional,5–7,17,6
+2026-08,Dresden Hbf,long-distance,regional,5–7,15,4
 2026-08,Dresden Hbf,long-distance,regional,8–11,4,1
-2026-08,Dresden Hbf,regional,long-distance,12+,67,60
+2026-08,Dresden Hbf,regional,long-distance,12+,66,60
 2026-08,Dresden Hbf,regional,long-distance,1–2,3,1
 2026-08,Dresden Hbf,regional,long-distance,3–4,15,15
 2026-08,Dresden Hbf,regional,long-distance,5–7,21,18
 2026-08,Dresden Hbf,regional,long-distance,8–11,6,5
-2026-08,Dresden Hbf,regional,regional,12+,3,3
+2026-08,Dresden Hbf,regional,regional,12+,2,2
 2026-08,Dresden Industriegelände,regional,regional,12+,64,64
 2026-08,Dresden Industriegelände,regional,regional,1–2,3,2
 2026-08,Dresden Industriegelände,regional,regional,3–4,2,2
@@ -42038,17 +42041,17 @@
 2026-08,Hamburg-Harburg,long-distance,regional,5–7,20,13
 2026-08,Hamburg-Harburg,long-distance,regional,8–11,44,35
 2026-08,Hamburg-Harburg,regional,long-distance,0,2,0
-2026-08,Hamburg-Harburg,regional,long-distance,12+,55,49
+2026-08,Hamburg-Harburg,regional,long-distance,12+,58,52
 2026-08,Hamburg-Harburg,regional,long-distance,1–2,38,28
 2026-08,Hamburg-Harburg,regional,long-distance,3–4,6,4
 2026-08,Hamburg-Harburg,regional,long-distance,5–7,29,27
-2026-08,Hamburg-Harburg,regional,long-distance,8–11,46,42
+2026-08,Hamburg-Harburg,regional,long-distance,8–11,47,43
 2026-08,Hamburg-Harburg,regional,regional,0,3,0
-2026-08,Hamburg-Harburg,regional,regional,12+,163,146
+2026-08,Hamburg-Harburg,regional,regional,12+,160,143
 2026-08,Hamburg-Harburg,regional,regional,1–2,14,11
 2026-08,Hamburg-Harburg,regional,regional,3–4,2,2
 2026-08,Hamburg-Harburg,regional,regional,5–7,46,38
-2026-08,Hamburg-Harburg,regional,regional,8–11,42,31
+2026-08,Hamburg-Harburg,regional,regional,8–11,41,30
 2026-08,Hameln,regional,regional,12+,94,85
 2026-08,Hameln,regional,regional,5–7,4,3
 2026-08,Hameln,regional,regional,8–11,44,41
@@ -44811,12 +44814,12 @@
 2026-09,Aachen Hbf,regional,long-distance,12+,21,21
 2026-09,Aachen Hbf,regional,long-distance,1–2,20,14
 2026-09,Aachen Hbf,regional,long-distance,3–4,20,17
-2026-09,Aachen Hbf,regional,long-distance,5–7,20,15
+2026-09,Aachen Hbf,regional,long-distance,5–7,21,16
 2026-09,Aachen Hbf,regional,long-distance,8–11,11,6
 2026-09,Aachen Hbf,regional,regional,12+,209,189
 2026-09,Aachen Hbf,regional,regional,1–2,59,33
 2026-09,Aachen Hbf,regional,regional,3–4,12,8
-2026-09,Aachen Hbf,regional,regional,5–7,18,10
+2026-09,Aachen Hbf,regional,regional,5–7,17,9
 2026-09,Aachen Hbf,regional,regional,8–11,49,35
 2026-09,Aachen Schanz,regional,regional,12+,83,81
 2026-09,Aachen Schanz,regional,regional,1–2,56,41
@@ -45183,12 +45186,12 @@
 2026-09,Bergen auf Rügen,regional,regional,12+,22,20
 2026-09,Bergen auf Rügen,regional,regional,5–7,10,7
 2026-09,Bergen auf Rügen,regional,regional,8–11,24,20
-2026-09,Berlin Gesundbrunnen,long-distance,long-distance,12+,14,13
+2026-09,Berlin Gesundbrunnen,long-distance,long-distance,12+,15,14
 2026-09,Berlin Gesundbrunnen,long-distance,long-distance,1–2,1,1
 2026-09,Berlin Gesundbrunnen,long-distance,long-distance,3–4,1,0
 2026-09,Berlin Gesundbrunnen,long-distance,long-distance,8–11,5,1
 2026-09,Berlin Gesundbrunnen,long-distance,regional,0,2,0
-2026-09,Berlin Gesundbrunnen,long-distance,regional,12+,50,31
+2026-09,Berlin Gesundbrunnen,long-distance,regional,12+,49,30
 2026-09,Berlin Gesundbrunnen,long-distance,regional,1–2,1,1
 2026-09,Berlin Gesundbrunnen,long-distance,regional,3–4,9,3
 2026-09,Berlin Gesundbrunnen,long-distance,regional,5–7,7,3
@@ -45196,13 +45199,13 @@
 2026-09,Berlin Gesundbrunnen,regional,long-distance,12+,53,51
 2026-09,Berlin Gesundbrunnen,regional,long-distance,1–2,14,11
 2026-09,Berlin Gesundbrunnen,regional,long-distance,3–4,13,11
-2026-09,Berlin Gesundbrunnen,regional,long-distance,5–7,5,5
-2026-09,Berlin Gesundbrunnen,regional,long-distance,8–11,7,7
+2026-09,Berlin Gesundbrunnen,regional,long-distance,5–7,7,6
+2026-09,Berlin Gesundbrunnen,regional,long-distance,8–11,9,9
 2026-09,Berlin Gesundbrunnen,regional,regional,12+,106,99
 2026-09,Berlin Gesundbrunnen,regional,regional,1–2,7,5
 2026-09,Berlin Gesundbrunnen,regional,regional,3–4,4,1
-2026-09,Berlin Gesundbrunnen,regional,regional,5–7,16,14
-2026-09,Berlin Gesundbrunnen,regional,regional,8–11,48,44
+2026-09,Berlin Gesundbrunnen,regional,regional,5–7,14,13
+2026-09,Berlin Gesundbrunnen,regional,regional,8–11,46,42
 2026-09,Berlin Hauptbahnhof,long-distance,long-distance,0,4,2
 2026-09,Berlin Hauptbahnhof,long-distance,long-distance,12+,88,56
 2026-09,Berlin Hauptbahnhof,long-distance,long-distance,1–2,7,3
@@ -45911,19 +45914,19 @@
 2026-09,Drensteinfurt,regional,regional,5–7,23,18
 2026-09,Drensteinfurt,regional,regional,8–11,15,10
 2026-09,Dresden Hbf,long-distance,long-distance,0,1,1
-2026-09,Dresden Hbf,long-distance,long-distance,12+,1,1
+2026-09,Dresden Hbf,long-distance,long-distance,12+,2,1
 2026-09,Dresden Hbf,long-distance,regional,0,5,1
-2026-09,Dresden Hbf,long-distance,regional,12+,52,34
+2026-09,Dresden Hbf,long-distance,regional,12+,53,34
 2026-09,Dresden Hbf,long-distance,regional,1–2,9,0
 2026-09,Dresden Hbf,long-distance,regional,3–4,2,1
 2026-09,Dresden Hbf,long-distance,regional,5–7,18,8
 2026-09,Dresden Hbf,long-distance,regional,8–11,7,3
-2026-09,Dresden Hbf,regional,long-distance,12+,53,45
+2026-09,Dresden Hbf,regional,long-distance,12+,54,47
 2026-09,Dresden Hbf,regional,long-distance,1–2,3,1
 2026-09,Dresden Hbf,regional,long-distance,3–4,14,13
 2026-09,Dresden Hbf,regional,long-distance,5–7,23,20
 2026-09,Dresden Hbf,regional,long-distance,8–11,1,1
-2026-09,Dresden Hbf,regional,regional,12+,4,3
+2026-09,Dresden Hbf,regional,regional,12+,1,1
 2026-09,Dresden Industriegelände,regional,regional,12+,57,57
 2026-09,Dresden Industriegelände,regional,regional,1–2,3,3
 2026-09,Dresden Industriegelände,regional,regional,3–4,3,3
@@ -46900,24 +46903,24 @@
 2026-09,Hamburg-Harburg,long-distance,long-distance,12+,31,26
 2026-09,Hamburg-Harburg,long-distance,long-distance,3–4,2,1
 2026-09,Hamburg-Harburg,long-distance,long-distance,5–7,8,7
-2026-09,Hamburg-Harburg,long-distance,long-distance,8–11,21,12
+2026-09,Hamburg-Harburg,long-distance,long-distance,8–11,23,14
 2026-09,Hamburg-Harburg,long-distance,regional,0,2,2
 2026-09,Hamburg-Harburg,long-distance,regional,12+,54,37
 2026-09,Hamburg-Harburg,long-distance,regional,1–2,22,8
 2026-09,Hamburg-Harburg,long-distance,regional,3–4,14,8
 2026-09,Hamburg-Harburg,long-distance,regional,5–7,15,8
-2026-09,Hamburg-Harburg,long-distance,regional,8–11,53,43
-2026-09,Hamburg-Harburg,regional,long-distance,0,4,4
+2026-09,Hamburg-Harburg,long-distance,regional,8–11,51,41
+2026-09,Hamburg-Harburg,regional,long-distance,0,5,5
 2026-09,Hamburg-Harburg,regional,long-distance,12+,48,44
 2026-09,Hamburg-Harburg,regional,long-distance,1–2,31,30
 2026-09,Hamburg-Harburg,regional,long-distance,3–4,8,6
-2026-09,Hamburg-Harburg,regional,long-distance,5–7,25,23
+2026-09,Hamburg-Harburg,regional,long-distance,5–7,26,24
 2026-09,Hamburg-Harburg,regional,long-distance,8–11,41,37
-2026-09,Hamburg-Harburg,regional,regional,0,3,1
+2026-09,Hamburg-Harburg,regional,regional,0,2,0
 2026-09,Hamburg-Harburg,regional,regional,12+,186,180
 2026-09,Hamburg-Harburg,regional,regional,1–2,13,9
 2026-09,Hamburg-Harburg,regional,regional,3–4,5,3
-2026-09,Hamburg-Harburg,regional,regional,5–7,91,79
+2026-09,Hamburg-Harburg,regional,regional,5–7,90,78
 2026-09,Hamburg-Harburg,regional,regional,8–11,70,62
 2026-09,Hameln,regional,regional,12+,137,123
 2026-09,Hameln,regional,regional,3–4,1,0
@@ -47551,29 +47554,29 @@
 2026-09,Kronach,regional,regional,5–7,21,21
 2026-09,Kronach,regional,regional,8–11,32,32
 2026-09,Köln Hbf,long-distance,long-distance,0,4,0
-2026-09,Köln Hbf,long-distance,long-distance,12+,19,9
+2026-09,Köln Hbf,long-distance,long-distance,12+,20,9
 2026-09,Köln Hbf,long-distance,long-distance,1–2,9,3
 2026-09,Köln Hbf,long-distance,long-distance,3–4,4,2
 2026-09,Köln Hbf,long-distance,long-distance,5–7,13,9
 2026-09,Köln Hbf,long-distance,long-distance,8–11,14,5
 2026-09,Köln Hbf,long-distance,regional,0,11,3
-2026-09,Köln Hbf,long-distance,regional,12+,156,109
+2026-09,Köln Hbf,long-distance,regional,12+,155,109
 2026-09,Köln Hbf,long-distance,regional,1–2,40,11
 2026-09,Köln Hbf,long-distance,regional,3–4,38,11
 2026-09,Köln Hbf,long-distance,regional,5–7,38,20
 2026-09,Köln Hbf,long-distance,regional,8–11,74,48
 2026-09,Köln Hbf,regional,long-distance,0,6,2
-2026-09,Köln Hbf,regional,long-distance,12+,170,142
-2026-09,Köln Hbf,regional,long-distance,1–2,36,23
+2026-09,Köln Hbf,regional,long-distance,12+,172,144
+2026-09,Köln Hbf,regional,long-distance,1–2,37,24
 2026-09,Köln Hbf,regional,long-distance,3–4,40,22
-2026-09,Köln Hbf,regional,long-distance,5–7,48,37
-2026-09,Köln Hbf,regional,long-distance,8–11,83,72
+2026-09,Köln Hbf,regional,long-distance,5–7,49,38
+2026-09,Köln Hbf,regional,long-distance,8–11,84,73
 2026-09,Köln Hbf,regional,regional,0,14,4
-2026-09,Köln Hbf,regional,regional,12+,363,325
-2026-09,Köln Hbf,regional,regional,1–2,70,41
+2026-09,Köln Hbf,regional,regional,12+,361,323
+2026-09,Köln Hbf,regional,regional,1–2,69,40
 2026-09,Köln Hbf,regional,regional,3–4,78,52
-2026-09,Köln Hbf,regional,regional,5–7,92,78
-2026-09,Köln Hbf,regional,regional,8–11,186,159
+2026-09,Köln Hbf,regional,regional,5–7,91,77
+2026-09,Köln Hbf,regional,regional,8–11,185,158
 2026-09,Köln Messe/Deutz,long-distance,long-distance,12+,26,22
 2026-09,Köln Messe/Deutz,long-distance,long-distance,8–11,2,2
 2026-09,Köln Messe/Deutz,long-distance,regional,5–7,1,1
@@ -49728,6 +49731,7 @@
 2026-09,Öhringen Hbf,regional,regional,3–4,5,4
 2026-09,Öhringen Hbf,regional,regional,5–7,3,3
 2026-09,Öhringen Hbf,regional,regional,8–11,9,9
+2026-10,Aachen Hbf,long-distance,long-distance,5–7,1,1
 2026-10,Aachen Hbf,long-distance,regional,0,1,0
 2026-10,Aachen Hbf,long-distance,regional,12+,19,12
 2026-10,Aachen Hbf,long-distance,regional,1–2,1,1
@@ -49737,13 +49741,13 @@
 2026-10,Aachen Hbf,regional,long-distance,12+,20,20
 2026-10,Aachen Hbf,regional,long-distance,1–2,12,11
 2026-10,Aachen Hbf,regional,long-distance,3–4,16,14
-2026-10,Aachen Hbf,regional,long-distance,5–7,17,17
-2026-10,Aachen Hbf,regional,long-distance,8–11,9,7
+2026-10,Aachen Hbf,regional,long-distance,5–7,16,16
+2026-10,Aachen Hbf,regional,long-distance,8–11,10,8
 2026-10,Aachen Hbf,regional,regional,12+,231,206
 2026-10,Aachen Hbf,regional,regional,1–2,58,35
 2026-10,Aachen Hbf,regional,regional,3–4,19,15
 2026-10,Aachen Hbf,regional,regional,5–7,14,7
-2026-10,Aachen Hbf,regional,regional,8–11,48,40
+2026-10,Aachen Hbf,regional,regional,8–11,47,39
 2026-10,Aachen Schanz,regional,regional,12+,64,54
 2026-10,Aachen Schanz,regional,regional,1–2,62,51
 2026-10,Aachen Schanz,regional,regional,3–4,6,4
@@ -50119,17 +50123,18 @@
 2026-10,Berlin Gesundbrunnen,long-distance,regional,3–4,14,10
 2026-10,Berlin Gesundbrunnen,long-distance,regional,5–7,9,6
 2026-10,Berlin Gesundbrunnen,long-distance,regional,8–11,13,8
-2026-10,Berlin Gesundbrunnen,regional,long-distance,12+,54,49
+2026-10,Berlin Gesundbrunnen,regional,long-distance,0,1,0
+2026-10,Berlin Gesundbrunnen,regional,long-distance,12+,55,50
 2026-10,Berlin Gesundbrunnen,regional,long-distance,1–2,12,10
 2026-10,Berlin Gesundbrunnen,regional,long-distance,3–4,19,14
 2026-10,Berlin Gesundbrunnen,regional,long-distance,5–7,1,1
-2026-10,Berlin Gesundbrunnen,regional,long-distance,8–11,8,7
-2026-10,Berlin Gesundbrunnen,regional,regional,0,2,1
-2026-10,Berlin Gesundbrunnen,regional,regional,12+,80,75
+2026-10,Berlin Gesundbrunnen,regional,long-distance,8–11,9,8
+2026-10,Berlin Gesundbrunnen,regional,regional,0,1,1
+2026-10,Berlin Gesundbrunnen,regional,regional,12+,79,74
 2026-10,Berlin Gesundbrunnen,regional,regional,1–2,17,13
 2026-10,Berlin Gesundbrunnen,regional,regional,3–4,6,4
 2026-10,Berlin Gesundbrunnen,regional,regional,5–7,10,8
-2026-10,Berlin Gesundbrunnen,regional,regional,8–11,40,36
+2026-10,Berlin Gesundbrunnen,regional,regional,8–11,39,35
 2026-10,Berlin Hauptbahnhof,long-distance,long-distance,0,5,2
 2026-10,Berlin Hauptbahnhof,long-distance,long-distance,12+,49,36
 2026-10,Berlin Hauptbahnhof,long-distance,long-distance,1–2,8,4
@@ -50233,24 +50238,24 @@
 2026-10,Berlin-Schöneweide,regional,regional,5–7,12,11
 2026-10,Berlin-Schöneweide,regional,regional,8–11,22,20
 2026-10,Berlin-Spandau,long-distance,long-distance,12+,11,11
-2026-10,Berlin-Spandau,long-distance,long-distance,3–4,1,0
+2026-10,Berlin-Spandau,long-distance,long-distance,3–4,2,1
 2026-10,Berlin-Spandau,long-distance,long-distance,5–7,7,5
 2026-10,Berlin-Spandau,long-distance,long-distance,8–11,1,1
 2026-10,Berlin-Spandau,long-distance,regional,0,8,4
 2026-10,Berlin-Spandau,long-distance,regional,12+,76,64
 2026-10,Berlin-Spandau,long-distance,regional,1–2,21,13
-2026-10,Berlin-Spandau,long-distance,regional,3–4,3,1
+2026-10,Berlin-Spandau,long-distance,regional,3–4,2,0
 2026-10,Berlin-Spandau,long-distance,regional,5–7,21,11
 2026-10,Berlin-Spandau,long-distance,regional,8–11,25,15
 2026-10,Berlin-Spandau,regional,long-distance,0,3,3
-2026-10,Berlin-Spandau,regional,long-distance,12+,74,70
+2026-10,Berlin-Spandau,regional,long-distance,12+,75,70
 2026-10,Berlin-Spandau,regional,long-distance,1–2,21,18
-2026-10,Berlin-Spandau,regional,long-distance,3–4,25,23
+2026-10,Berlin-Spandau,regional,long-distance,3–4,26,24
 2026-10,Berlin-Spandau,regional,long-distance,5–7,31,28
 2026-10,Berlin-Spandau,regional,long-distance,8–11,24,22
 2026-10,Berlin-Spandau,regional,regional,0,13,5
-2026-10,Berlin-Spandau,regional,regional,12+,150,145
-2026-10,Berlin-Spandau,regional,regional,3–4,23,16
+2026-10,Berlin-Spandau,regional,regional,12+,149,145
+2026-10,Berlin-Spandau,regional,regional,3–4,22,15
 2026-10,Berlin-Spandau,regional,regional,5–7,56,48
 2026-10,Berlin-Spandau,regional,regional,8–11,43,40
 2026-10,Berlin-Staaken,regional,regional,12+,1,1
@@ -50842,17 +50847,17 @@
 2026-10,Drensteinfurt,regional,regional,8–11,31,19
 2026-10,Dresden Hbf,long-distance,long-distance,0,4,4
 2026-10,Dresden Hbf,long-distance,long-distance,12+,6,5
+2026-10,Dresden Hbf,long-distance,long-distance,5–7,2,2
 2026-10,Dresden Hbf,long-distance,regional,0,8,3
 2026-10,Dresden Hbf,long-distance,regional,12+,47,32
 2026-10,Dresden Hbf,long-distance,regional,1–2,8,1
 2026-10,Dresden Hbf,long-distance,regional,3–4,1,0
-2026-10,Dresden Hbf,long-distance,regional,5–7,16,9
+2026-10,Dresden Hbf,long-distance,regional,5–7,14,7
 2026-10,Dresden Hbf,long-distance,regional,8–11,3,0
-2026-10,Dresden Hbf,regional,long-distance,12+,46,44
+2026-10,Dresden Hbf,regional,long-distance,12+,47,45
 2026-10,Dresden Hbf,regional,long-distance,1–2,3,2
 2026-10,Dresden Hbf,regional,long-distance,3–4,19,18
 2026-10,Dresden Hbf,regional,long-distance,5–7,20,16
-2026-10,Dresden Hbf,regional,regional,12+,1,1
 2026-10,Dresden Industriegelände,regional,regional,12+,53,51
 2026-10,Dresden Industriegelände,regional,regional,1–2,2,2
 2026-10,Dresden Industriegelände,regional,regional,3–4,2,1
@@ -51788,26 +51793,26 @@
 2026-10,Hamburg-Altona,regional,regional,1–2,2,0
 2026-10,Hamburg-Harburg,long-distance,long-distance,12+,37,27
 2026-10,Hamburg-Harburg,long-distance,long-distance,3–4,2,2
-2026-10,Hamburg-Harburg,long-distance,long-distance,5–7,8,5
-2026-10,Hamburg-Harburg,long-distance,long-distance,8–11,18,15
+2026-10,Hamburg-Harburg,long-distance,long-distance,5–7,9,6
+2026-10,Hamburg-Harburg,long-distance,long-distance,8–11,19,16
 2026-10,Hamburg-Harburg,long-distance,regional,0,6,4
 2026-10,Hamburg-Harburg,long-distance,regional,12+,62,50
 2026-10,Hamburg-Harburg,long-distance,regional,1–2,27,10
 2026-10,Hamburg-Harburg,long-distance,regional,3–4,14,5
-2026-10,Hamburg-Harburg,long-distance,regional,5–7,21,11
-2026-10,Hamburg-Harburg,long-distance,regional,8–11,69,52
+2026-10,Hamburg-Harburg,long-distance,regional,5–7,20,10
+2026-10,Hamburg-Harburg,long-distance,regional,8–11,68,51
 2026-10,Hamburg-Harburg,regional,long-distance,0,1,1
-2026-10,Hamburg-Harburg,regional,long-distance,12+,60,54
+2026-10,Hamburg-Harburg,regional,long-distance,12+,62,56
 2026-10,Hamburg-Harburg,regional,long-distance,1–2,35,27
 2026-10,Hamburg-Harburg,regional,long-distance,3–4,8,8
-2026-10,Hamburg-Harburg,regional,long-distance,5–7,27,20
-2026-10,Hamburg-Harburg,regional,long-distance,8–11,42,36
+2026-10,Hamburg-Harburg,regional,long-distance,5–7,28,21
+2026-10,Hamburg-Harburg,regional,long-distance,8–11,43,37
 2026-10,Hamburg-Harburg,regional,regional,0,8,5
-2026-10,Hamburg-Harburg,regional,regional,12+,158,145
+2026-10,Hamburg-Harburg,regional,regional,12+,156,143
 2026-10,Hamburg-Harburg,regional,regional,1–2,24,17
 2026-10,Hamburg-Harburg,regional,regional,3–4,4,3
-2026-10,Hamburg-Harburg,regional,regional,5–7,53,36
-2026-10,Hamburg-Harburg,regional,regional,8–11,56,47
+2026-10,Hamburg-Harburg,regional,regional,5–7,52,35
+2026-10,Hamburg-Harburg,regional,regional,8–11,55,46
 2026-10,Hameln,regional,regional,12+,136,114
 2026-10,Hameln,regional,regional,3–4,2,0
 2026-10,Hameln,regional,regional,5–7,1,1
@@ -52434,7 +52439,7 @@
 2026-10,Köln Hbf,long-distance,long-distance,1–2,7,5
 2026-10,Köln Hbf,long-distance,long-distance,3–4,4,2
 2026-10,Köln Hbf,long-distance,long-distance,5–7,10,6
-2026-10,Köln Hbf,long-distance,long-distance,8–11,21,12
+2026-10,Köln Hbf,long-distance,long-distance,8–11,22,13
 2026-10,Köln Hbf,long-distance,regional,0,8,3
 2026-10,Köln Hbf,long-distance,regional,12+,117,81
 2026-10,Köln Hbf,long-distance,regional,1–2,23,8
@@ -52442,13 +52447,13 @@
 2026-10,Köln Hbf,long-distance,regional,5–7,56,23
 2026-10,Köln Hbf,long-distance,regional,8–11,63,38
 2026-10,Köln Hbf,regional,long-distance,0,10,7
-2026-10,Köln Hbf,regional,long-distance,12+,167,147
+2026-10,Köln Hbf,regional,long-distance,12+,168,148
 2026-10,Köln Hbf,regional,long-distance,1–2,36,24
 2026-10,Köln Hbf,regional,long-distance,3–4,46,34
 2026-10,Köln Hbf,regional,long-distance,5–7,53,45
-2026-10,Köln Hbf,regional,long-distance,8–11,63,52
+2026-10,Köln Hbf,regional,long-distance,8–11,62,51
 2026-10,Köln Hbf,regional,regional,0,17,4
-2026-10,Köln Hbf,regional,regional,12+,341,294
+2026-10,Köln Hbf,regional,regional,12+,340,293
 2026-10,Köln Hbf,regional,regional,1–2,63,42
 2026-10,Köln Hbf,regional,regional,3–4,80,61
 2026-10,Köln Hbf,regional,regional,5–7,101,82
@@ -54600,18 +54605,18 @@
 2026-11,Aachen Hbf,long-distance,regional,12+,20,15
 2026-11,Aachen Hbf,long-distance,regional,1–2,2,2
 2026-11,Aachen Hbf,long-distance,regional,5–7,1,0
-2026-11,Aachen Hbf,long-distance,regional,8–11,10,7
+2026-11,Aachen Hbf,long-distance,regional,8–11,12,9
 2026-11,Aachen Hbf,regional,long-distance,0,5,3
 2026-11,Aachen Hbf,regional,long-distance,12+,22,20
 2026-11,Aachen Hbf,regional,long-distance,1–2,12,11
 2026-11,Aachen Hbf,regional,long-distance,3–4,14,10
-2026-11,Aachen Hbf,regional,long-distance,5–7,14,11
+2026-11,Aachen Hbf,regional,long-distance,5–7,15,12
 2026-11,Aachen Hbf,regional,long-distance,8–11,9,7
 2026-11,Aachen Hbf,regional,regional,12+,213,185
 2026-11,Aachen Hbf,regional,regional,1–2,73,43
 2026-11,Aachen Hbf,regional,regional,3–4,21,11
-2026-11,Aachen Hbf,regional,regional,5–7,26,11
-2026-11,Aachen Hbf,regional,regional,8–11,53,40
+2026-11,Aachen Hbf,regional,regional,5–7,25,10
+2026-11,Aachen Hbf,regional,regional,8–11,51,38
 2026-11,Aachen Schanz,regional,regional,12+,80,69
 2026-11,Aachen Schanz,regional,regional,1–2,58,36
 2026-11,Aachen Schanz,regional,regional,3–4,2,2
@@ -54973,12 +54978,12 @@
 2026-11,Berlin Gesundbrunnen,long-distance,regional,3–4,10,5
 2026-11,Berlin Gesundbrunnen,long-distance,regional,5–7,14,6
 2026-11,Berlin Gesundbrunnen,long-distance,regional,8–11,16,9
+2026-11,Berlin Gesundbrunnen,regional,long-distance,0,1,1
 2026-11,Berlin Gesundbrunnen,regional,long-distance,12+,48,47
 2026-11,Berlin Gesundbrunnen,regional,long-distance,1–2,15,13
 2026-11,Berlin Gesundbrunnen,regional,long-distance,3–4,12,8
 2026-11,Berlin Gesundbrunnen,regional,long-distance,5–7,8,7
 2026-11,Berlin Gesundbrunnen,regional,long-distance,8–11,6,6
-2026-11,Berlin Gesundbrunnen,regional,regional,0,1,1
 2026-11,Berlin Gesundbrunnen,regional,regional,12+,44,41
 2026-11,Berlin Gesundbrunnen,regional,regional,1–2,18,12
 2026-11,Berlin Gesundbrunnen,regional,regional,3–4,2,2
@@ -55089,20 +55094,20 @@
 2026-11,Berlin-Spandau,long-distance,long-distance,12+,9,9
 2026-11,Berlin-Spandau,long-distance,long-distance,3–4,4,3
 2026-11,Berlin-Spandau,long-distance,long-distance,5–7,8,3
-2026-11,Berlin-Spandau,long-distance,long-distance,8–11,2,2
+2026-11,Berlin-Spandau,long-distance,long-distance,8–11,3,3
 2026-11,Berlin-Spandau,long-distance,regional,0,10,3
 2026-11,Berlin-Spandau,long-distance,regional,12+,58,50
 2026-11,Berlin-Spandau,long-distance,regional,1–2,32,22
 2026-11,Berlin-Spandau,long-distance,regional,3–4,1,1
 2026-11,Berlin-Spandau,long-distance,regional,5–7,14,10
-2026-11,Berlin-Spandau,long-distance,regional,8–11,32,26
-2026-11,Berlin-Spandau,regional,long-distance,12+,77,76
+2026-11,Berlin-Spandau,long-distance,regional,8–11,31,25
+2026-11,Berlin-Spandau,regional,long-distance,12+,78,77
 2026-11,Berlin-Spandau,regional,long-distance,1–2,16,15
 2026-11,Berlin-Spandau,regional,long-distance,3–4,23,22
 2026-11,Berlin-Spandau,regional,long-distance,5–7,16,14
 2026-11,Berlin-Spandau,regional,long-distance,8–11,31,30
 2026-11,Berlin-Spandau,regional,regional,0,9,1
-2026-11,Berlin-Spandau,regional,regional,12+,179,175
+2026-11,Berlin-Spandau,regional,regional,12+,178,174
 2026-11,Berlin-Spandau,regional,regional,3–4,19,16
 2026-11,Berlin-Spandau,regional,regional,5–7,67,61
 2026-11,Berlin-Spandau,regional,regional,8–11,42,41
@@ -55672,11 +55677,11 @@
 2026-11,Drensteinfurt,regional,regional,8–11,23,18
 2026-11,Dresden Hbf,long-distance,long-distance,0,2,2
 2026-11,Dresden Hbf,long-distance,long-distance,12+,9,7
-2026-11,Dresden Hbf,long-distance,long-distance,5–7,4,3
+2026-11,Dresden Hbf,long-distance,long-distance,5–7,6,4
 2026-11,Dresden Hbf,long-distance,regional,0,13,7
 2026-11,Dresden Hbf,long-distance,regional,12+,59,49
 2026-11,Dresden Hbf,long-distance,regional,1–2,18,5
-2026-11,Dresden Hbf,long-distance,regional,5–7,14,10
+2026-11,Dresden Hbf,long-distance,regional,5–7,12,9
 2026-11,Dresden Hbf,long-distance,regional,8–11,1,0
 2026-11,Dresden Hbf,regional,long-distance,12+,49,47
 2026-11,Dresden Hbf,regional,long-distance,1–2,4,2
@@ -56646,26 +56651,26 @@
 2026-11,Hamburg-Altona,regional,regional,8–11,2,2
 2026-11,Hamburg-Harburg,long-distance,long-distance,0,6,2
 2026-11,Hamburg-Harburg,long-distance,long-distance,12+,52,44
-2026-11,Hamburg-Harburg,long-distance,long-distance,1–2,4,2
+2026-11,Hamburg-Harburg,long-distance,long-distance,1–2,5,3
 2026-11,Hamburg-Harburg,long-distance,long-distance,3–4,7,5
 2026-11,Hamburg-Harburg,long-distance,long-distance,5–7,7,4
 2026-11,Hamburg-Harburg,long-distance,long-distance,8–11,24,17
 2026-11,Hamburg-Harburg,long-distance,regional,0,2,1
 2026-11,Hamburg-Harburg,long-distance,regional,12+,84,54
-2026-11,Hamburg-Harburg,long-distance,regional,1–2,25,12
+2026-11,Hamburg-Harburg,long-distance,regional,1–2,24,11
 2026-11,Hamburg-Harburg,long-distance,regional,3–4,16,5
 2026-11,Hamburg-Harburg,long-distance,regional,5–7,18,14
 2026-11,Hamburg-Harburg,long-distance,regional,8–11,57,45
 2026-11,Hamburg-Harburg,regional,long-distance,0,5,2
-2026-11,Hamburg-Harburg,regional,long-distance,12+,50,47
+2026-11,Hamburg-Harburg,regional,long-distance,12+,52,47
 2026-11,Hamburg-Harburg,regional,long-distance,1–2,28,20
-2026-11,Hamburg-Harburg,regional,long-distance,3–4,3,3
+2026-11,Hamburg-Harburg,regional,long-distance,3–4,4,4
 2026-11,Hamburg-Harburg,regional,long-distance,5–7,31,26
 2026-11,Hamburg-Harburg,regional,long-distance,8–11,45,37
 2026-11,Hamburg-Harburg,regional,regional,0,4,1
-2026-11,Hamburg-Harburg,regional,regional,12+,108,94
+2026-11,Hamburg-Harburg,regional,regional,12+,106,94
 2026-11,Hamburg-Harburg,regional,regional,1–2,12,8
-2026-11,Hamburg-Harburg,regional,regional,3–4,3,3
+2026-11,Hamburg-Harburg,regional,regional,3–4,2,2
 2026-11,Hamburg-Harburg,regional,regional,5–7,47,28
 2026-11,Hamburg-Harburg,regional,regional,8–11,44,37
 2026-11,Hameln,regional,regional,12+,108,100
@@ -57293,7 +57298,7 @@
 2026-11,Köln Hbf,long-distance,regional,12+,118,79
 2026-11,Köln Hbf,long-distance,regional,1–2,36,14
 2026-11,Köln Hbf,long-distance,regional,3–4,41,19
-2026-11,Köln Hbf,long-distance,regional,5–7,35,16
+2026-11,Köln Hbf,long-distance,regional,5–7,36,16
 2026-11,Köln Hbf,long-distance,regional,8–11,72,40
 2026-11,Köln Hbf,regional,long-distance,0,8,4
 2026-11,Köln Hbf,regional,long-distance,12+,180,162
@@ -57305,7 +57310,7 @@
 2026-11,Köln Hbf,regional,regional,12+,351,303
 2026-11,Köln Hbf,regional,regional,1–2,54,32
 2026-11,Köln Hbf,regional,regional,3–4,69,50
-2026-11,Köln Hbf,regional,regional,5–7,80,60
+2026-11,Köln Hbf,regional,regional,5–7,79,60
 2026-11,Köln Hbf,regional,regional,8–11,167,134
 2026-11,Köln Messe/Deutz,long-distance,long-distance,0,2,1
 2026-11,Köln Messe/Deutz,long-distance,long-distance,12+,62,45
