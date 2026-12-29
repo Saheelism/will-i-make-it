@@ -18,7 +18,7 @@ with sync_playwright() as p:
             pg.goto(f'{URL}?lang={lang}'); pg.wait_for_selector('#go'); over = [wide()]
             pg.click('#go'); names = []; fits = True
             for i in range(10):
-                names.append(pg.inner_text('.walkinfo')); over.append(wide())
+                names.append(pg.inner_text('.round h2') + pg.inner_text('.posters')); over.append(wide())
                 box = pg.locator('[data-said="0"]').bounding_box()
                 if w == 390: fits &= box['y'] + box['height'] <= h
                 before = pg.inner_text('.board .row:first-child b')
@@ -35,7 +35,7 @@ with sync_playwright() as p:
             first.setdefault(lang, names); check(first[lang] == names, f'{lang} {w}: same daily game')
             total = pg.locator('.end td.ok').count(); score = sum(int(x) for x in pg.locator('.score b').all_inner_texts()); check(total == score, f'{lang} {w}: score agrees with the list')
             pg.reload(); check(pg.locator('.end tbody tr').count() == 10, f'{lang} {w}: finished game is remembered')
-            pg.click('#more'); check(pg.locator('[data-said]').count() == 2 and pg.inner_text('.walkinfo') not in names, f'{lang} {w}: another game has new changes')
+            pg.click('#more'); check(pg.locator('[data-said]').count() == 2 and pg.inner_text('.round h2') + pg.inner_text('.posters') not in names, f'{lang} {w}: another game has new changes')
             pg.goto(f'{URL}data.html?lang={lang}'); pg.wait_for_selector('.chart svg'); over.append(wide())
             text = pg.inner_text('body'); check(not re.search(r'NaN|undefined|Infinity', text), f'{lang} {w}: report has no broken numbers'); check(pg.locator('.chart svg').count() == 6, f'{lang} {w}: six charts')
             pg.locator('.bar').first.hover(); check(pg.locator('.tip:not([hidden])').count() == 1, f'{lang} {w}: chart answers to the mouse')

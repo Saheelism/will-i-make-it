@@ -22,7 +22,7 @@ The stated chances are reliable: changes given about 75% worked in 77% of cases.
 
 ## How it works
 
-1. **Collect.** A monthly job downloads the last 13 complete months of train records, about 93 million stops at all stations.
+1. **Collect.** A monthly job downloads up to 13 complete months of train records, about 93 million stops at all stations.
 2. **Clean, in SQL** ([`clean.sql`](pipeline/clean.sql)). Two traps in the source are handled: ride numbers repeat every day, and hours in which the collector was down look perfectly punctual.
 3. **Find changes, in SQL** ([`connections.sql`](pipeline/connections.sql)). A fixed random sample of arriving trains is paired with a train that leaves 3 to 25 minutes later to another place, about 2.1 million pairs.
 4. **Predict, in Python** ([`run.py`](pipeline/run.py)). Gradient boosting (scikit-learn) uses only what a passenger could know: timetable, delay at the previous stop, hour, weekday, kind of trains, usual delays at the station.
