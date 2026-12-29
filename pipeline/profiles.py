@@ -2,6 +2,7 @@
 The same small calculation runs in the browser (src/odds.ts); tests/odds.test.mjs compares the two."""
 import json, os, shutil
 import numpy as np, pandas as pd
+from sklearn.linear_model import LogisticRegression
 
 CLASSES = [range(0, 1), range(1, 2), range(2, 3), range(3, 4), range(4, 5), range(5, 6), range(6, 8), range(8, 11),
            range(11, 16), range(16, 21), range(21, 31), range(31, 61), range(61, 91)]
@@ -12,6 +13,17 @@ SHARDS, LEAST = 128, 40
 
 
 def read(con): return {t: con.execute(f'SELECT * FROM {t}').df() for t in ('dep_profile', 'arr_profile', 'development', 'gaps')}
+
+
+def one_station(parts):
+    """Big stations have several numbers, for example for the S-Bahn tunnel and the main hall. People see one station.
+    Returns new parts with one number per name, the map from old to new numbers and the numbers that had several parts."""
+    d = pd.concat([p['dep_profile'] for p in parts]).dropna(subset=['station'])
+    d = d.assign(main=d.n * np.where(d.kind == 'S', 1e-6, 1)).groupby(['station', 'eva']).main.sum().reset_index().sort_values('main', ascending=False)
+    first = d.drop_duplicates('station').set_index('station').eva
+    new = {e: first[s].lstrip('0') for s, e in zip(d.station, d.eva)}
+    move = lambda t: t.assign(eva=t.eva.map(new)).dropna(subset=['eva'])
+    return [{k: move(v) if 'eva' in v else v for k, v in p.items()} for p in parts], new, {new[e] for e in d[d.duplicated('station')].eva}
 
 
 def shares(parts, which):
@@ -50,7 +62,7 @@ def chance(arr, dep, change, walk):
     xa, pa = arr; xd, pd_ = dep
     stay = np.concatenate([np.cumsum(pd_[:, ::-1], axis=1)[:, ::-1], np.zeros((len(pd_), 1))], axis=1)     # chance the train leaves m minutes late or more
     need = (walk - change)[:, None] + np.arange(pa.shape[1])[None, :]
-    return (1 - xa) * (1 - xd) * (pa * np.take_along_axis(stay, np.clip(need, 0, 91), axis=1)).sum(axis=1)
+    return (1 - xa) * (1 - xd), (pa * np.take_along_axis(stay, np.clip(need, 0, 91), axis=1)).sum(axis=1)
 
 
 def lookup(tab, eva, kind, name):
@@ -69,26 +81,46 @@ def on_the_way(dev, kind, ahead, late):
     return x, p
 
 
+def straighten(cal, runs, p):
+    """Late trains wait for late trains, so real chances differ a little from the plain sum. Two numbers, learned from earlier months, correct that."""
+    p = np.clip(p, 1e-4, 1 - 1e-4)
+    return runs / (1 + np.exp(-(cal[0] + cal[1] * np.log(p / (1 - p)))))
+
+
 def measure(y, p):
     b = np.minimum((p * 10).astype(int), 9)
     return dict(brier=round(float(((p - y) ** 2).mean()), 4), right=round(float(((p >= .5) == y).mean()), 4), said=round(float(p.mean()), 4), happened=round(float(y.mean()), 4),
                 calibration=[dict(said=round(float(p[b == i].mean()), 3), happened=round(float(y[b == i].mean()), 3), n=int((b == i).sum())) for i in range(10) if (b == i).sum() >= 30])
 
 
-def test(parts, te):
-    te = te.sample(min(len(te), 200_000), random_state=1)
-    dep, arr, dev = shares(parts, 'dep_profile')[0], shares(parts, 'arr_profile')[0], development(parts)
-    walk = np.random.default_rng(1).choice([1, 2, 3, 5, 7, 10], len(te))                # the tool lets people set their own walk, so test many
+def ask(te, dep, arr, dev, seed):
+    """Real changes as questions to the tool, with a random walk because people can set their own. Returns both ways of asking and the truth."""
+    te = te.sample(min(len(te), 200_000), random_state=seed)
+    walk = np.random.default_rng(seed).choice([1, 2, 3, 5, 7, 10], len(te))
     real = (te.dep_real - te.arr_real).dt.total_seconds().to_numpy() / 60
-    y = (~te.arr_x & ~te.dep_x).to_numpy() & (np.nan_to_num(real, nan=-999) >= walk)
+    ran = (~te.arr_x & ~te.dep_x).to_numpy(); y = ran & (np.nan_to_num(real, nan=-999) >= walk)
     change, col = te.change_min.to_numpy(), lambda c: te[c].astype(str).to_numpy(dtype=object)
     d = lookup(dep, col('eva'), col('d_kind'), col('d_name'))
     plan = chance(lookup(arr, col('eva'), col('a_kind'), col('a_name')), d, change, walk)
     way = chance(on_the_way(dev, col('a_kind'), te.leg_min.to_numpy(), te.late_prev.to_numpy()), d, change, walk)
-    return dict(n=len(te), planning=measure(y, plan), on_the_way=measure(y, way), always=round(float((1 - y).mean()), 4))
+    return dict(plan=plan, way=way), y, ran
 
 
-def publish(parts, folder, out):
+def learn_and_test(parts, train, te):
+    """Learn from the earlier months, test on the later ones."""
+    parts, new, _ = one_station(parts)
+    move = lambda df: df.assign(eva=df.eva.map(new)).dropna(subset=['eva'])
+    dep, arr, dev = shares(parts, 'dep_profile')[0], shares(parts, 'arr_profile')[0], development(parts)
+    q, y, ran = ask(move(train), dep, arr, dev, 2); cal = {}
+    for k, (_, p) in q.items():
+        p = np.clip(p[ran], 1e-4, 1 - 1e-4)
+        m = LogisticRegression(C=1e6).fit(np.log(p / (1 - p))[:, None], y[ran]); cal[k] = [round(float(m.intercept_[0]), 4), round(float(m.coef_[0, 0]), 4)]
+    q, y, _ = ask(move(te), dep, arr, dev, 1)
+    return dict(n=len(y), planning=measure(y, straighten(cal['plan'], *q['plan'])), on_the_way=measure(y, straighten(cal['way'], *q['way'])), always=round(float((1 - y).mean()), 4)), cal
+
+
+def publish(parts, cal, folder, out):
+    parts, _, split = one_station(parts)
     (dep, dn), (arr, an), dev = shares(parts, 'dep_profile'), shares(parts, 'arr_profile'), development(parts)
     names = parts[-1]['dep_profile'].drop_duplicates('eva').set_index('eva').station
     gaps = parts[-1]['gaps']; gaps = gaps[gaps.n >= 8].sort_values('n', ascending=False)
@@ -109,15 +141,15 @@ def publish(parts, folder, out):
     shutil.rmtree(folder, ignore_errors=True); os.makedirs(folder)
     dump = lambda name, x: json.dump(x, open(f'{folder}/{name}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     for s in range(SHARDS): dump(s, {e: l for e, l in stations.items() if int(e, 36) % SHARDS == s})
-    index = sorted(((names[e], e, 5 if e in big else 3, int(traffic.get(e, 0))) for e in stations if any(not n.startswith('*') for n in stations[e])), key=lambda x: -x[3])
-    dump('index', [[n, e, w] for n, e, w, _ in index])
-    dump('development', {f'{k}{a}{l}': [int(round(x * 1000))] + [int(round(v * 1000)) for v in p] for (k, a, l), (x, p) in dev.items()})
+    index = sorted(((names[e], e, 5 if e in big or e in split else 3, int(traffic.get(e, 0))) for e in stations if any(not n.startswith('*') for n in stations[e])), key=lambda x: -x[3])
+    dump('index', [[n, e, w] + [1] * (e in split) for n, e, w, _ in index])        # 1: the station has separate parts
+    dump('development', {'cal': cal} | {f'{k}{a}{l}': [int(round(x * 1000))] + [int(round(v * 1000)) for v in p] for (k, a, l), (x, p) in dev.items()})
     # questions with answers, to check the calculation in the browser against this one
     rng, cases = np.random.default_rng(3), []
     ok = [(e, d, a) for e in list(stations)[:400] for d in stations[e] if 'd' in stations[e][d] for a in list(stations[e])[:2] if 'a' in stations[e][a]]
     for i in rng.choice(len(ok), min(40, len(ok)), replace=False):
         e, d, a = ok[i]; c, w = int(rng.integers(2, 25)), int(rng.integers(1, 9)); L = stations[e]
         tab = lambda v: (np.array([v[0] / sum(v)]), (np.array([v[1:]]) / sum(v[1:])) @ SPREAD)
-        cases.append(dict(eva=e, dep=d, arr=a, change=c, walk=w, p=round(float(chance(tab(L[a]['a']), tab(L[d]['d']), np.array([c]), np.array([w]))[0]), 4)))
+        cases.append(dict(eva=e, dep=d, arr=a, change=c, walk=w, p=round(float(straighten(cal['plan'], *chance(tab(L[a]['a']), tab(L[d]['d']), np.array([c]), np.array([w])))[0]), 4)))
     json.dump(cases, open(f'{out}/odds_cases.json', 'w'), indent=0)
     print(len(index), 'stations,', sum(len(l) for l in stations.values()), 'lines')

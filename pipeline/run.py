@@ -112,8 +112,8 @@ def main(src, out):
                   timetable=scores(y, np.ones(len(y))), simple_rule=scores(y, rule), calibration=calibration(y, te.p.to_numpy()),
                   outcomes={k: int(v) for k, v in te.outcome.value_counts().items()})
     # the tool: delay profiles, tested on the same later months, then published from all months
-    report['tool'] = profiles.test([p for m, p in zip(months, parts) if m not in test_m], te)
-    profiles.publish(list(parts), f'{out}/../public/stations' if out != '/tmp/fkout' else f'{out}/stations', out)
+    report['tool'], cal = profiles.learn_and_test([p for m, p in zip(months, parts) if m not in test_m], train, te)
+    profiles.publish(list(parts), cal, f'{out}/../public/stations' if out != '/tmp/fkout' else f'{out}/stations', out)
     df = features(df)
     df['spare_band'] = pd.cut(df.spare, [-1, 0, 2, 4, 7, 11, 30], labels=['0', '1–2', '3–4', '5–7', '8–11', '12+']).astype(str)
     agg = lambda by, least: (df.groupby(by).agg(n=('made', 'size'), made=('made', 'mean')).query('n >= @least').round(4).reset_index())
