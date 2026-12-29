@@ -18,7 +18,7 @@ Tested on 354,552 changes from October and November 2026, which the model had ne
 | Rule of thumb: is there enough time if the delay stays the same? | 89.2% | 0.108 |
 | Trust the timetable | 85.0% | 0.150 |
 
-The stated chances are reliable: changes given about 75% worked in 77% of cases. The data is updated every month, so the numbers on the website can be newer than this table.
+The stated chances are reliable: changes given about 75% worked in 76% of cases. The data is updated every month, so the numbers on the website can be newer than this table.
 
 ## How it works
 
