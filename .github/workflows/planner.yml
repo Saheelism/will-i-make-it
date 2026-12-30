@@ -1,0 +1,18 @@
+name: Planner data
+on: { push: { branches: [data-probe] } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install -q -r pipeline/requirements.txt
+      - run: python pipeline/download.py raw
+      - run: mkdir -p planner && python -u pipeline/planner.py raw/monthly_processed_data public/stations/index.json planner planner
+      - run: |
+          git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add planner && git commit -qm "Planner data" && git push -q
