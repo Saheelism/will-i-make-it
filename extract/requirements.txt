@@ -1,0 +1,6 @@
+duckdb
+huggingface-hub
+numpy
+pandas
+pyarrow
+openpyxl

@@ -1,0 +1,33 @@
+name: Extract train data
+on:
+  workflow_dispatch:
+  push:
+    branches: [data-probe]
+permissions: { contents: write }
+jobs:
+  month:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        month: ['2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q -r extract/requirements.txt
+      - run: python -u extract/extract.py ${{ matrix.month }} out
+      - uses: actions/upload-artifact@v4
+        with: { name: 'part-${{ matrix.month }}', path: out }
+  save:
+    needs: month
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: data/extract, merge-multiple: true }
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/extract && git commit -m "Extracted train data" && git push
