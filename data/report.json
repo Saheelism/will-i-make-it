@@ -95,10 +95,10 @@
  "tested_n": 354552,
  "made": 0.8501,
  "model": {
-  "right": 0.9195,
+  "right": 0.9194,
   "brier": 0.0631
  },
- "auc": 0.9044,
+ "auc": 0.904,
  "timetable": {
   "right": 0.8501,
   "brier": 0.1499
@@ -111,52 +111,52 @@
   {
    "said": 0.055,
    "happened": 0.051,
-   "n": 12952
+   "n": 12918
   },
   {
    "said": 0.147,
-   "happened": 0.156,
-   "n": 10350
+   "happened": 0.154,
+   "n": 10410
   },
   {
-   "said": 0.248,
+   "said": 0.249,
    "happened": 0.256,
-   "n": 7716
+   "n": 7649
   },
   {
    "said": 0.349,
-   "happened": 0.376,
-   "n": 6584
+   "happened": 0.375,
+   "n": 6562
   },
   {
    "said": 0.45,
-   "happened": 0.464,
-   "n": 5997
+   "happened": 0.468,
+   "n": 6117
   },
   {
    "said": 0.55,
-   "happened": 0.565,
-   "n": 5942
+   "happened": 0.569,
+   "n": 6012
   },
   {
    "said": 0.651,
-   "happened": 0.676,
-   "n": 7186
+   "happened": 0.674,
+   "n": 7107
   },
   {
    "said": 0.752,
-   "happened": 0.766,
-   "n": 8866
+   "happened": 0.764,
+   "n": 8850
   },
   {
    "said": 0.859,
-   "happened": 0.865,
-   "n": 16078
+   "happened": 0.87,
+   "n": 16003
   },
   {
    "said": 0.962,
    "happened": 0.964,
-   "n": 272881
+   "n": 272924
   }
  ],
  "outcomes": {
@@ -168,122 +168,122 @@
  "tool": {
   "n": 200000,
   "planning": {
-   "brier": 0.1163,
-   "right": 0.8476,
-   "said": 0.7643,
-   "happened": 0.7933,
+   "brier": 0.1168,
+   "right": 0.8471,
+   "said": 0.7633,
+   "happened": 0.7931,
    "calibration": [
     {
      "said": 0.056,
-     "happened": 0.06,
-     "n": 4572
+     "happened": 0.062,
+     "n": 4366
     },
     {
-     "said": 0.149,
-     "happened": 0.149,
-     "n": 4810
+     "said": 0.148,
+     "happened": 0.159,
+     "n": 4680
     },
     {
      "said": 0.251,
-     "happened": 0.251,
-     "n": 4044
+     "happened": 0.247,
+     "n": 4238
     },
     {
      "said": 0.352,
-     "happened": 0.358,
-     "n": 4323
+     "happened": 0.346,
+     "n": 4326
     },
     {
      "said": 0.453,
-     "happened": 0.482,
-     "n": 6012
+     "happened": 0.475,
+     "n": 5988
     },
     {
-     "said": 0.555,
-     "happened": 0.604,
-     "n": 9098
+     "said": 0.554,
+     "happened": 0.601,
+     "n": 9508
     },
     {
-     "said": 0.656,
-     "happened": 0.71,
-     "n": 17094
+     "said": 0.655,
+     "happened": 0.711,
+     "n": 17489
     },
     {
      "said": 0.755,
      "happened": 0.796,
-     "n": 30518
+     "n": 30738
     },
     {
      "said": 0.856,
-     "happened": 0.89,
-     "n": 58759
+     "happened": 0.892,
+     "n": 58864
     },
     {
      "said": 0.939,
-     "happened": 0.954,
-     "n": 60770
+     "happened": 0.955,
+     "n": 59803
     }
    ]
   },
   "on_the_way": {
-   "brier": 0.0706,
-   "right": 0.9071,
-   "said": 0.7852,
-   "happened": 0.7933,
+   "brier": 0.0711,
+   "right": 0.9065,
+   "said": 0.7848,
+   "happened": 0.7931,
    "calibration": [
     {
      "said": 0.042,
-     "happened": 0.061,
-     "n": 13474
+     "happened": 0.057,
+     "n": 13352
     },
     {
-     "said": 0.148,
-     "happened": 0.167,
-     "n": 8134
+     "said": 0.149,
+     "happened": 0.168,
+     "n": 8148
     },
     {
-     "said": 0.249,
-     "happened": 0.257,
-     "n": 6540
+     "said": 0.247,
+     "happened": 0.262,
+     "n": 6499
     },
     {
      "said": 0.349,
-     "happened": 0.348,
-     "n": 5593
+     "happened": 0.351,
+     "n": 5811
     },
     {
      "said": 0.449,
-     "happened": 0.435,
-     "n": 4801
+     "happened": 0.434,
+     "n": 4738
     },
     {
-     "said": 0.55,
-     "happened": 0.523,
-     "n": 4478
+     "said": 0.549,
+     "happened": 0.554,
+     "n": 4446
     },
     {
-     "said": 0.652,
-     "happened": 0.671,
-     "n": 4144
+     "said": 0.651,
+     "happened": 0.657,
+     "n": 4370
     },
     {
-     "said": 0.753,
-     "happened": 0.777,
-     "n": 5752
+     "said": 0.754,
+     "happened": 0.764,
+     "n": 5795
     },
     {
      "said": 0.866,
-     "happened": 0.889,
-     "n": 16686
+     "happened": 0.884,
+     "n": 16725
     },
     {
      "said": 0.963,
      "happened": 0.969,
-     "n": 130398
+     "n": 130116
     }
    ]
   },
-  "always": 0.2067
+  "always": 0.2069
  },
  "by_spare": [
   {
