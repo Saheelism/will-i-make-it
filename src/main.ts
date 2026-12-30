@@ -8,7 +8,7 @@ const icon = { check: '<path d="M3 7h9.5a3 3 0 0 1 3 3v1M21 17h-9.5a3 3 0 0 1-3-
 const tabs = [['check', t('Check', 'Prüfen')], ['mine', t('My changes', 'Meine Umstiege')], ['play', t('Daily ten', 'Tägliche zehn')]] as const;
 document.title = t('Will I make it? Check your change of trains', 'Schaff ich das? Prüfe deinen Umstieg');
 document.getElementById('app')!.innerHTML = `<header class="top"><a class="name" href="#check">${t('Will I make it?', 'Schaff ich das?')}</a><nav class="tabs" aria-label="${t('Main', 'Hauptmenü')}">${tabs.map(([id, name]) => `<a href="#${id}" data-tab="${id}"><svg viewBox="0 0 24 24" aria-hidden="true">${icon[id]}</svg><span>${name}</span></a>`).join('')}</nav></header>
-<main></main>${footer(`<a href="./data.html">${t('What the data shows', 'Was die Daten zeigen')}</a>`)}`;
+<main></main>${footer(`<a href="./data.html">${t('What the data shows', 'Was die Daten zeigen')}</a><a href="./planner.html">${t('For planners', 'Für die Planung')}</a>`)}`;
 wireFooter();
 
 let turn = 0;

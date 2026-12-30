@@ -14,7 +14,18 @@ It answers the questions people have about a change of trains:
 - **If it goes wrong:** how long is the usual gap until the next train of that line?
 - **Commuting:** save a change, open it later with one tap, also without internet. How many do I miss in a month?
 
+**For planners:** [which connections are missed most](https://saheelism.github.io/will-i-make-it/planner.html). About 19,000 regular connections, line by line: how often each was missed, how long people then waited, and what one to five more minutes would change, either in the timetable or by letting the train wait. The table can be downloaded for Excel or Power BI.
+
 There is a small daily game too: ten changes that really happened, and a prediction model to beat. And a page about [what the data shows](https://saheelism.github.io/will-i-make-it/data.html).
+
+## What is different from similar tools
+
+[Bahn-Vorhersage](https://bahnvorhersage.de) already rates whole journeys by the chance of catching each connection, and it does that well. This project looks at the single change of trains instead:
+
+- it works while you sit in a late train, with the delay you have right now,
+- it shows how sure the answer is, tested on months the tool had not seen,
+- it works offline for saved changes and sends nothing anywhere,
+- it has a view for the other side: planners who decide whether a train should wait.
 
 ## Can you trust the number?
 
@@ -34,7 +45,8 @@ When the tool said about 75 of 100 while planning, it was 80 in reality; at 94 i
 2. **Clean, in SQL with DuckDB** ([`clean.sql`](pipeline/clean.sql)). Ride numbers repeat every day, and hours in which the collector was down look perfectly punctual. Both are handled.
 3. **Delay profiles** ([`profiles.sql`](pipeline/profiles.sql), [`profiles.py`](pipeline/profiles.py)). For about 5,150 stations and all their lines: how late trains arrive and leave and how often they are cancelled. Lines with few trains lean towards the average of their kind. Another table says how a delay develops during the journey.
 4. **Combine, in the browser** ([`odds.ts`](src/odds.ts)). The chance that the second train leaves after you have reached its platform, summed over all delays of both trains. Two numbers learned from earlier months correct for late trains often meeting late trains.
-5. **Check.** The browser calculation is compared with the Python one, and a visitor's whole path is tested in Chrome in eight combinations of language and screen size before anything goes online.
+5. **Regular connections** ([`planner.sql`](pipeline/planner.sql), [`planner.py`](pipeline/planner.py)). Every arrival at the 500 busiest stations is matched with the first onward train of each line within 15 minutes. For each pair of lines the pipeline counts missed and cancelled cases and repeats the count with one to five minutes more. A small made-up timetable with known answers tests it.
+6. **Check.** The browser calculation is compared with the Python one, and a visitor's whole path is tested in Chrome in eight combinations of language and screen size before anything goes online.
 
 The daily game has its own opponent, a gradient boosting model (scikit-learn, [`run.py`](pipeline/run.py)). It is right in 92% of 354,552 unseen changes; a rule of thumb reaches 89.2%.
 
@@ -44,12 +56,15 @@ Built with SQL, Python, TypeScript and Vite. It runs on GitHub Pages: no server,
 
 [`data/connections_for_powerbi.csv`](data/connections_for_powerbi.csv) has one row per month, station, kind of trains and minutes to spare. Share of successful changes = sum of `made` / sum of `connections`.
 
+[`data/regular_connections.csv`](data/regular_connections.csv) has one row per regular connection, with the results for zero to five extra minutes.
+
 ## Limits
 
 - The walking time is a guess (5 minutes at big stations, 3 elsewhere, 2 more between S-Bahn and other trains at divided stations). You can set your own.
 - A train without any report counts as on time, as in the source, so real delays can be slightly higher.
 - The records are from before the newest timetable change. Lines and gaps can differ.
 - Weather and roadworks are not included.
+- Planner page: nobody publishes how many people change where, so every connection counts the same. Waiting can pass a delay on to later stops, which is not calculated.
 
 ## Run it yourself
 

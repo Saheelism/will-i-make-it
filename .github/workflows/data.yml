@@ -20,7 +20,9 @@ jobs:
       - run: pip install -q -r pipeline/requirements.txt
       - name: Download the last 13 complete months
         run: python pipeline/download.py raw && du -sh raw && df -h . | tail -1
+      - run: python tests/planner_test.py
       - run: python -u pipeline/run.py raw/monthly_processed_data data
+      - run: python -u pipeline/planner.py raw/monthly_processed_data public/stations/index.json public data
       - name: Save the results and publish the site
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
