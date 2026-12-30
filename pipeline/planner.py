@@ -12,10 +12,11 @@ def month(path, walks):
     folder = tempfile.mkdtemp(); con = duckdb.connect(f'{folder}/work.db')
     con.execute(f"CREATE VIEW raw AS SELECT * FROM read_parquet('{path}')")
     con.execute(open(f'{HERE}/clean.sql', encoding='utf8').read())
-    con.register('w', walks); con.execute('CREATE TABLE walk_of AS SELECT eva, walk FROM w')
+    con.register('w', walks); con.execute('CREATE TABLE walk_of AS SELECT * FROM w')
     con.execute(open(f'{HERE}/planner.sql', encoding='utf8').read())
     df = con.sql('SELECT * FROM regular').df()
     con.close(); shutil.rmtree(folder)
+    if df.empty: raise SystemExit(f'{path}: no connections found')
     print(path, len(df), 'pairs,', int(df.n.sum()), 'cases', flush=True)
     return df
 
@@ -23,7 +24,7 @@ def month(path, walks):
 def main(src, index, out, data):
     files = sorted(glob.glob(f'{src}/data-*.parquet'))
     top = json.load(open(index, encoding='utf8'))[:STATIONS]
-    walks = pd.DataFrame([(s[1], s[2]) for s in top], columns=['eva', 'walk'])
+    walks = pd.DataFrame([(s[0], s[1], s[2]) for s in top], columns=['station', 'main', 'walk'])
     df = pd.concat([month(f, walks) for f in files], ignore_index=True)
     dest = df.sort_values('n').drop_duplicates(KEY, keep='last')[KEY + ['dest']]       # the usual last stop
     g = df.groupby(KEY, as_index=False)[SUMS].sum().merge(dest, on=KEY)
