@@ -2,17 +2,18 @@
 -- Needs clean.sql and a table walk_of(station, main, walk): main is the station number the tool uses, walk with its walking time.
 CREATE OR REPLACE TABLE regular AS
 WITH arr AS (
-  SELECT s.id, s.ride, s.eva, s.name, s.dest, s.arr_plan, s.arr_real, s.arr_x, p.eva AS prev_eva, p.station AS prev, n.eva AS next_eva, w.main, w.walk
+  SELECT s.id, s.ride, s.eva, s.name, s.dest, s.arr_plan, s.arr_real, s.arr_x, p.eva AS prev_eva, p.station AS prev, n.eva AS next_eva, w.main, w.walk,
+         unnest([0, 1]) + epoch(s.arr_plan)::BIGINT // 1800 AS half_hour       -- compare only trains of the same or the next half hour
   FROM stops s JOIN walk_of w ON w.station = s.station JOIN stops p ON p.ride = s.ride AND p.num = s.num - 1 LEFT JOIN stops n ON n.ride = s.ride AND n.num = s.num + 1
   WHERE s.arr_plan IS NOT NULL AND date_trunc('hour', s.arr_plan) NOT IN (SELECT hour FROM bad_hours)
 ), dep AS (
-  SELECT s.ride, s.eva, s.name, s.dest, s.dep_plan, s.dep_real, s.dep_x, n.eva AS next_eva
+  SELECT s.ride, s.eva, s.name, s.dest, s.dep_plan, s.dep_real, s.dep_x, n.eva AS next_eva, epoch(s.dep_plan)::BIGINT // 1800 AS half_hour
   FROM stops s JOIN walk_of w ON w.station = s.station JOIN stops n ON n.ride = s.ride AND n.num = s.num + 1
   WHERE s.dep_plan IS NOT NULL AND s.dest IS NOT NULL AND date_trunc('hour', s.dep_plan) NOT IN (SELECT hour FROM bad_hours)
 ), pairs AS (
   SELECT a.id, a.eva, a.main, a.name AS a, a.prev, a.arr_real, a.arr_x, a.walk, d.name AS d, d.next_eva, d.dest, d.dep_plan, d.dep_real, d.dep_x,
          date_diff('minute', a.arr_plan, d.dep_plan) AS change_min
-  FROM arr a JOIN dep d ON d.eva = a.eva AND d.ride <> a.ride AND d.dep_plan BETWEEN a.arr_plan + INTERVAL 3 MINUTE AND a.arr_plan + INTERVAL 15 MINUTE
+  FROM arr a JOIN dep d ON d.eva = a.eva AND d.half_hour = a.half_hour AND d.ride <> a.ride AND d.dep_plan BETWEEN a.arr_plan + INTERVAL 3 MINUTE AND a.arr_plan + INTERVAL 15 MINUTE
   WHERE date_diff('minute', a.arr_plan, d.dep_plan) >= a.walk
     AND d.next_eva <> a.prev_eva AND d.next_eva IS DISTINCT FROM a.next_eva       -- neither straight back nor the way the first train goes anyway
     AND d.dest IS DISTINCT FROM a.dest AND d.dest <> a.prev
