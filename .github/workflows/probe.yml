@@ -9,5 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
-      - run: pip install -q duckdb pyarrow huggingface-hub
+      - run: pip install -q duckdb pyarrow huggingface-hub numpy pandas
       - run: python -u probe/probe.py
