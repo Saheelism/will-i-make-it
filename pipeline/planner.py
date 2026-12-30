@@ -28,11 +28,17 @@ def main(src, index, out, data):
     df = pd.concat([month(f, walks) for f in files], ignore_index=True)
     dest = df.sort_values('n').drop_duplicates(KEY, keep='last')[KEY + ['dest']]       # the usual last stop
     g = df.groupby(KEY, as_index=False)[SUMS].sum().merge(dest, on=KEY)
-    g = g[g.n >= LEAST].copy()
+    # the same line to the same last stop, even if a few trains take another way there
+    g = g.sort_values('n', ascending=False).groupby(['eva', 'a', 'prev', 'd', 'dest', 'change_min'], as_index=False)[SUMS].sum()
+    g = g[(g.n >= LEAST) & ~g.a.str.match(r'S ?\d') & ~g.d.str.match(r'S ?\d')].copy()       # some S-Bahn lines are filed under other types
+    g['ran'] = g.n - g.arr_x - g.dep_x
+    g['missed'] = g.ran - g.m0
+    # not a connection anyone could plan with: mostly cancelled, or trains that ran at other times than planned for months (works)
+    odd = (g.ran < g.n / 2) | (g.m0 < 0.1 * g.ran)
+    print('left out:', int(odd.sum()), 'connections with', int(g.n[odd].sum()), 'cases'); g = g[~odd].copy()
     assert (g.m0 <= g.m1).all() and (g.m4 <= g.m5).all() and (g.m5 + g.arr_x + g.dep_x <= g.n).all()
     g['wait'] = (g.lost / g.lost_n.where(g.lost_n > 0)).round(1)
-    g['broken'] = g.n - g.m0
-    g = g.sort_values('broken', ascending=False)
+    g = g.sort_values('missed', ascending=False)
     months = [re.search(r'data-(\d{4}-\d{2})', f).group(1) for f in files]
     totals = {k: int(g[k].sum()) for k in SUMS}
     kept = g.groupby('eva').head(PER_STATION)
@@ -42,7 +48,7 @@ def main(src, index, out, data):
         if len(rows) < 3: continue
         stations.append(dict(s=name, w=walk, r=[[r.a, r.prev, r.d, r.dest, int(r.change_min), int(r.n), int(r.arr_x), int(r.dep_x), int(r.m0), int(r.m1), int(r.m2), int(r.m3), int(r.m4), int(r.m5),
                                                   None if pd.isna(r.wait) else round(float(r.wait))] for r in rows.itertuples()]))
-    json.dump(dict(months=months, connections=len(g), stations_seen=int(g.eva.nunique()), totals=totals, stations=stations), open(f'{out}/planner.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(dict(months=months, left_out=int(odd.sum()), connections=len(g), stations_seen=int(g.eva.nunique()), totals=totals, stations=stations), open(f'{out}/planner.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     names = {s[1]: s[0] for s in top}
     table = g.assign(station=g.eva.map(names)).rename(columns=dict(a='arriving', prev='coming_from', d='departing', dest='towards', change_min='minutes', n='cases', arr_x='arrival_cancelled', dep_x='departure_cancelled', m0='made', wait='extra_wait_if_missed'))
     table = table.rename(columns={f'm{k}': f'made_plus_{k}' for k in range(1, 6)})
